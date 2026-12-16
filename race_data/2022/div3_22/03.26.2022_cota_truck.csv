@@ -1,0 +1,1489 @@
+driver_name,driver_id,manufacturer,car_number,lap_number,running_position,lap_speed,lap_time,team,playoffs,points_ineligible,starting_position,finish_position,statuses
+Alex Bowman,4045,Chv,7,20,2,90.299,135.948,Spire Motorsports,False,True,3,25,pitting in
+Ty Majeski,4235,Tyt,66,29,33,90.258,136.010,ThorSport Racing,False,False,19,30,caution
+Ty Majeski,4235,Tyt,66,32,31,90.118,136.221,ThorSport Racing,False,False,19,30,caution
+Zane Smith,4272,Frd,38,24,1,90.089,136.266,Front Row Motorsports,False,False,2,1,green
+Kyle Busch,454,Tyt,51,37,1,90.001,136.399,Kyle Busch Motorsports,False,True,5,3,green
+Alex Bowman,4045,Chv,7,37,3,89.976,136.436,Spire Motorsports,False,True,3,25,green
+Zane Smith,4272,Frd,38,25,1,89.920,136.522,Front Row Motorsports,False,False,2,1,green
+Kyle Busch,454,Tyt,51,38,1,89.870,136.598,Kyle Busch Motorsports,False,True,5,3,green
+Kyle Busch,454,Tyt,51,3,1,89.837,136.648,Kyle Busch Motorsports,False,True,5,3,green
+Ty Majeski,4235,Tyt,66,30,32,89.834,136.652,ThorSport Racing,False,False,19,30,restart
+Parker Kligerman,3914,Chv,75,39,4,89.747,136.785,Henderson Motorsports,False,False,4,19,green
+Kyle Busch,454,Tyt,51,6,1,89.734,136.804,Kyle Busch Motorsports,False,True,5,3,green
+Parker Kligerman,3914,Chv,75,4,2,89.717,136.830,Henderson Motorsports,False,False,4,19,green
+Parker Kligerman,3914,Chv,75,5,2,89.691,136.870,Henderson Motorsports,False,False,4,19,green
+Kyle Busch,454,Tyt,51,39,1,89.670,136.902,Kyle Busch Motorsports,False,True,5,3,green
+Kyle Busch,454,Tyt,51,5,1,89.665,136.909,Kyle Busch Motorsports,False,True,5,3,green
+Ty Majeski,4235,Tyt,66,39,30,89.650,136.933,ThorSport Racing,False,False,19,30,green
+Alex Bowman,4045,Chv,7,39,2,89.618,136.982,Spire Motorsports,False,True,3,25,green
+Kyle Busch,454,Tyt,51,4,1,89.614,136.987,Kyle Busch Motorsports,False,True,5,3,green
+Alex Bowman,4045,Chv,7,38,2,89.607,136.998,Spire Motorsports,False,True,3,25,green
+Kyle Busch,454,Tyt,51,2,1,89.576,137.046,Kyle Busch Motorsports,False,True,5,3,green
+Parker Kligerman,3914,Chv,75,38,4,89.556,137.076,Henderson Motorsports,False,False,4,19,green
+Kyle Busch,454,Tyt,51,20,1,89.550,137.086,Kyle Busch Motorsports,False,True,5,3,pitting in
+Ben Rhodes,4107,Tyt,99,25,2,89.532,137.113,ThorSport Racing,False,False,13,4,green
+Kyle Busch,454,Tyt,51,25,5,89.528,137.119,Kyle Busch Motorsports,False,True,5,3,green
+Parker Kligerman,3914,Chv,75,3,3,89.514,137.141,Henderson Motorsports,False,False,4,19,green
+Ty Majeski,4235,Tyt,66,18,33,89.510,137.147,ThorSport Racing,False,False,19,30,restart
+Alex Bowman,4045,Chv,7,6,3,89.493,137.172,Spire Motorsports,False,True,3,25,green
+Chandler Smith,4312,Tyt,18,25,4,89.484,137.187,Kyle Busch Motorsports,False,False,12,5,green
+Alex Bowman,4045,Chv,7,8,3,89.447,137.243,Spire Motorsports,False,True,3,25,pitting in
+Zane Smith,4272,Frd,38,38,9,89.425,137.277,Front Row Motorsports,False,False,2,1,green
+Stewart Friesen,4205,Tyt,52,37,2,89.422,137.281,Halmar Friesen Racing,False,False,7,9,green
+Kyle Busch,454,Tyt,51,7,1,89.406,137.306,Kyle Busch Motorsports,False,True,5,3,green
+Ty Majeski,4235,Tyt,66,8,31,89.385,137.338,ThorSport Racing,False,False,19,30,green
+Stewart Friesen,4205,Tyt,52,10,2,89.370,137.361,Halmar Friesen Racing,False,False,7,9,green
+Zane Smith,4272,Frd,38,19,9,89.350,137.393,Front Row Motorsports,False,False,2,1,green
+Zane Smith,4272,Frd,38,46,1,89.331,137.421,Front Row Motorsports,False,False,2,1,green
+Parker Kligerman,3914,Chv,75,8,2,89.327,137.427,Henderson Motorsports,False,False,4,19,green
+Stewart Friesen,4205,Tyt,52,9,3,89.301,137.467,Halmar Friesen Racing,False,False,7,9,green
+Alex Bowman,4045,Chv,7,3,2,89.290,137.484,Spire Motorsports,False,True,3,25,green
+Ty Majeski,4235,Tyt,66,7,31,89.285,137.492,ThorSport Racing,False,False,19,30,green
+Kyle Busch,454,Tyt,51,19,1,89.274,137.510,Kyle Busch Motorsports,False,True,5,3,green
+Matt DiBenedetto,3916,Chv,25,26,6,89.271,137.514,Rackley W.A.R.,False,False,36,31,pitting in
+Zane Smith,4272,Frd,38,11,1,89.270,137.515,Front Row Motorsports,False,False,2,1,green
+Parker Kligerman,3914,Chv,75,9,1,89.263,137.526,Henderson Motorsports,False,False,4,19,pitting in
+Kyle Busch,454,Tyt,51,26,4,89.244,137.555,Kyle Busch Motorsports,False,True,5,3,green
+Stewart Friesen,4205,Tyt,52,4,5,89.238,137.564,Halmar Friesen Racing,False,False,7,9,green
+Stewart Friesen,4205,Tyt,52,11,2,89.218,137.595,Halmar Friesen Racing,False,False,7,9,green
+Ben Rhodes,4107,Tyt,99,24,2,89.205,137.616,ThorSport Racing,False,False,13,4,green
+Matt DiBenedetto,3916,Chv,25,25,6,89.198,137.627,Rackley W.A.R.,False,False,36,31,green
+Zane Smith,4272,Frd,38,5,4,89.198,137.627,Front Row Motorsports,False,False,2,1,green
+Parker Kligerman,3914,Chv,75,7,2,89.184,137.648,Henderson Motorsports,False,False,4,19,green
+Carson Hocevar,4326,Chv,42,25,9,89.176,137.661,Niece Motorsports,False,False,6,8,green
+Ty Majeski,4235,Tyt,66,26,33,89.157,137.690,ThorSport Racing,False,False,19,30,green
+John Hunter Nemechek,4092,Tyt,4,38,6,89.152,137.697,Kyle Busch Motorsports,False,False,11,2,green
+Zane Smith,4272,Frd,38,6,4,89.150,137.701,Front Row Motorsports,False,False,2,1,green
+Alex Bowman,4045,Chv,7,11,12,89.111,137.761,Spire Motorsports,False,True,3,25,green
+John Hunter Nemechek,4092,Tyt,4,20,3,89.110,137.763,Kyle Busch Motorsports,False,False,11,2,green
+Chandler Smith,4312,Tyt,18,46,5,89.106,137.769,Kyle Busch Motorsports,False,False,12,5,pitting in
+Ty Majeski,4235,Tyt,66,1,35,89.103,137.773,ThorSport Racing,False,False,19,30,start
+Stewart Friesen,4205,Tyt,52,39,3,89.101,137.776,Halmar Friesen Racing,False,False,7,9,green
+Ben Rhodes,4107,Tyt,99,37,7,89.101,137.776,ThorSport Racing,False,False,13,4,green
+Alex Bowman,4045,Chv,7,19,2,89.084,137.802,Spire Motorsports,False,True,3,25,green
+Ben Rhodes,4107,Tyt,99,26,2,89.082,137.806,ThorSport Racing,False,False,13,4,pitting in
+John Hunter Nemechek,4092,Tyt,4,37,8,89.065,137.832,Kyle Busch Motorsports,False,False,11,2,green
+Parker Kligerman,3914,Chv,75,37,4,89.062,137.836,Henderson Motorsports,False,False,4,19,green
+Alex Bowman,4045,Chv,7,5,3,89.051,137.853,Spire Motorsports,False,True,3,25,green
+Stewart Friesen,4205,Tyt,52,25,8,89.033,137.881,Halmar Friesen Racing,False,False,7,9,green
+Zane Smith,4272,Frd,38,45,1,89.031,137.885,Front Row Motorsports,False,False,2,1,restart
+Parker Kligerman,3914,Chv,75,25,10,89.030,137.886,Henderson Motorsports,False,False,4,19,green
+Zane Smith,4272,Frd,38,8,4,89.022,137.898,Front Row Motorsports,False,False,2,1,green
+Parker Kligerman,3914,Chv,75,6,2,89.009,137.919,Henderson Motorsports,False,False,4,19,green
+Carson Hocevar,4326,Chv,42,20,4,89.008,137.920,Niece Motorsports,False,False,6,8,pitting in
+Alex Bowman,4045,Chv,7,7,3,89.002,137.929,Spire Motorsports,False,True,3,25,green
+Stewart Friesen,4205,Tyt,52,5,5,88.998,137.936,Halmar Friesen Racing,False,False,7,9,green
+Ben Rhodes,4107,Tyt,99,6,7,88.964,137.988,ThorSport Racing,False,False,13,4,green
+Stewart Friesen,4205,Tyt,52,19,8,88.960,137.994,Halmar Friesen Racing,False,False,7,9,green
+Carson Hocevar,4326,Chv,42,5,6,88.955,138.002,Niece Motorsports,False,False,6,8,green
+Stewart Friesen,4205,Tyt,52,6,5,88.953,138.006,Halmar Friesen Racing,False,False,7,9,green
+Derek Kraus,4297,Chv,19,7,8,88.950,138.010,McAnally Hilgemann Racing,False,False,14,12,green
+Stewart Friesen,4205,Tyt,52,24,8,88.947,138.014,Halmar Friesen Racing,False,False,7,9,green
+Kyle Busch,454,Tyt,51,33,1,88.929,138.042,Kyle Busch Motorsports,False,True,5,3,restart
+Zane Smith,4272,Frd,38,9,2,88.927,138.046,Front Row Motorsports,False,False,2,1,green
+Kaz Grala,4191,Chv,02,37,6,88.906,138.079,Young's Motorsports,False,False,18,14,green
+Zane Smith,4272,Frd,38,4,4,88.888,138.106,Front Row Motorsports,False,False,2,1,green
+Zane Smith,4272,Frd,38,37,10,88.881,138.117,Front Row Motorsports,False,False,2,1,green
+Zane Smith,4272,Frd,38,7,4,88.870,138.135,Front Row Motorsports,False,False,2,1,green
+Ty Majeski,4235,Tyt,66,3,33,88.865,138.142,ThorSport Racing,False,False,19,30,green
+Kyle Busch,454,Tyt,51,36,1,88.862,138.147,Kyle Busch Motorsports,False,True,5,3,restart
+Matt DiBenedetto,3916,Chv,25,12,6,88.858,138.153,Rackley W.A.R.,False,False,36,31,pitting in
+Ty Majeski,4235,Tyt,66,5,31,88.848,138.168,ThorSport Racing,False,False,19,30,green
+Derek Kraus,4297,Chv,19,25,3,88.848,138.168,McAnally Hilgemann Racing,False,False,14,12,green
+Carson Hocevar,4326,Chv,42,6,6,88.848,138.169,Niece Motorsports,False,False,6,8,green
+Ty Majeski,4235,Tyt,66,6,31,88.845,138.173,ThorSport Racing,False,False,19,30,green
+Chandler Smith,4312,Tyt,18,5,10,88.838,138.184,Kyle Busch Motorsports,False,False,12,5,green
+Zane Smith,4272,Frd,38,26,1,88.832,138.193,Front Row Motorsports,False,False,2,1,pitting in
+Carson Hocevar,4326,Chv,42,7,6,88.831,138.195,Niece Motorsports,False,False,6,8,green
+Taylor Gray,4406,Frd,17,39,20,88.824,138.206,Team DGR,False,False,9,26,green
+Ben Rhodes,4107,Tyt,99,8,7,88.817,138.217,ThorSport Racing,False,False,13,4,green
+Kyle Busch,454,Tyt,51,8,1,88.806,138.234,Kyle Busch Motorsports,False,True,5,3,pitting in
+Zane Smith,4272,Frd,38,10,1,88.805,138.236,Front Row Motorsports,False,False,2,1,green
+Kyle Busch,454,Tyt,51,18,1,88.794,138.253,Kyle Busch Motorsports,False,True,5,3,restart
+Ty Majeski,4235,Tyt,66,9,31,88.786,138.265,ThorSport Racing,False,False,19,30,green
+Ben Rhodes,4107,Tyt,99,10,4,88.774,138.283,ThorSport Racing,False,False,13,4,green
+Carson Hocevar,4326,Chv,42,19,4,88.768,138.293,Niece Motorsports,False,False,6,8,green
+Chase Purdy,4295,Tyt,61,25,29,88.762,138.303,Hattori Racing Enterprises,False,False,22,16,green
+Derek Kraus,4297,Chv,19,5,9,88.762,138.303,McAnally Hilgemann Racing,False,False,14,12,green
+Chandler Smith,4312,Tyt,18,26,5,88.757,138.310,Kyle Busch Motorsports,False,False,12,5,green
+Stewart Friesen,4205,Tyt,52,8,5,88.756,138.312,Halmar Friesen Racing,False,False,7,9,green
+Stewart Friesen,4205,Tyt,52,36,2,88.756,138.312,Halmar Friesen Racing,False,False,7,9,restart
+Ben Rhodes,4107,Tyt,99,46,4,88.756,138.312,ThorSport Racing,False,False,13,4,pitting in
+Tyler Ankrum,4296,Tyt,16,10,6,88.755,138.313,Hattori Racing Enterprises,False,False,10,7,green
+Chandler Smith,4312,Tyt,18,11,20,88.753,138.316,Kyle Busch Motorsports,False,False,12,5,green
+Chandler Smith,4312,Tyt,18,19,6,88.751,138.319,Kyle Busch Motorsports,False,False,12,5,green
+Derek Kraus,4297,Chv,19,24,3,88.751,138.319,McAnally Hilgemann Racing,False,False,14,12,green
+Matt DiBenedetto,3916,Chv,25,7,14,88.744,138.330,Rackley W.A.R.,False,False,36,31,green
+Kris Wright,4364,Chv,44,37,18,88.734,138.346,Niece Motorsports,False,False,17,15,green
+Stewart Friesen,4205,Tyt,52,7,5,88.731,138.351,Halmar Friesen Racing,False,False,7,9,green
+Ben Rhodes,4107,Tyt,99,7,7,88.730,138.353,ThorSport Racing,False,False,13,4,green
+Ty Majeski,4235,Tyt,66,4,32,88.727,138.357,ThorSport Racing,False,False,19,30,green
+Ty Majeski,4235,Tyt,66,2,34,88.726,138.358,ThorSport Racing,False,False,19,30,green
+Parker Kligerman,3914,Chv,75,12,10,88.712,138.380,Henderson Motorsports,False,False,4,19,green
+Stewart Friesen,4205,Tyt,52,12,2,88.705,138.391,Halmar Friesen Racing,False,False,7,9,pitting in
+Timmy Hill,3984,Tyt,56,25,7,88.703,138.394,Hill Motorsports,False,False,25,22,green
+Parker Kligerman,3914,Chv,75,2,4,88.703,138.395,Henderson Motorsports,False,False,4,19,green
+Stewart Friesen,4205,Tyt,52,3,5,88.689,138.416,Halmar Friesen Racing,False,False,7,9,green
+Derek Kraus,4297,Chv,19,20,12,88.683,138.425,McAnally Hilgemann Racing,False,False,14,12,green
+Chandler Smith,4312,Tyt,18,37,5,88.681,138.429,Kyle Busch Motorsports,False,False,12,5,green
+Tyler Ankrum,4296,Tyt,16,12,5,88.676,138.436,Hattori Racing Enterprises,False,False,10,7,pitting in
+Matt DiBenedetto,3916,Chv,25,10,8,88.667,138.451,Rackley W.A.R.,False,False,36,31,green
+Kyle Busch,454,Tyt,51,24,5,88.665,138.453,Kyle Busch Motorsports,False,True,5,3,green
+Zane Smith,4272,Frd,38,12,1,88.644,138.486,Front Row Motorsports,False,False,2,1,pitting in
+Stewart Friesen,4205,Tyt,52,38,3,88.643,138.488,Halmar Friesen Racing,False,False,7,9,green
+John Hunter Nemechek,4092,Tyt,4,39,5,88.630,138.509,Kyle Busch Motorsports,False,False,11,2,green
+Ben Rhodes,4107,Tyt,99,11,3,88.626,138.514,ThorSport Racing,False,False,13,4,green
+Kaz Grala,4191,Chv,02,26,12,88.621,138.523,Young's Motorsports,False,False,18,14,green
+Alex Bowman,4045,Chv,7,2,2,88.617,138.529,Spire Motorsports,False,True,3,25,green
+Matt Crafton,694,Tyt,88,11,26,88.616,138.530,ThorSport Racing,False,False,20,13,green
+John Hunter Nemechek,4092,Tyt,4,46,2,88.610,138.540,Kyle Busch Motorsports,False,False,11,2,pitting in
+Zane Smith,4272,Frd,38,2,3,88.607,138.545,Front Row Motorsports,False,False,2,1,green
+Ben Rhodes,4107,Tyt,99,19,12,88.605,138.548,ThorSport Racing,False,False,13,4,green
+Carson Hocevar,4326,Chv,42,24,9,88.604,138.549,Niece Motorsports,False,False,6,8,green
+John Hunter Nemechek,4092,Tyt,4,5,11,88.569,138.604,Kyle Busch Motorsports,False,False,11,2,green
+John Hunter Nemechek,4092,Tyt,4,6,11,88.566,138.609,Kyle Busch Motorsports,False,False,11,2,green
+John Hunter Nemechek,4092,Tyt,4,4,12,88.548,138.636,Kyle Busch Motorsports,False,False,11,2,green
+Chandler Smith,4312,Tyt,18,4,10,88.532,138.661,Kyle Busch Motorsports,False,False,12,5,green
+Zane Smith,4272,Frd,38,39,8,88.519,138.682,Front Row Motorsports,False,False,2,1,green
+Parker Kligerman,3914,Chv,75,26,10,88.509,138.697,Henderson Motorsports,False,False,4,19,green
+Derek Kraus,4297,Chv,19,4,9,88.507,138.701,McAnally Hilgemann Racing,False,False,14,12,green
+Christian Eckes,4268,Tyt,98,39,11,88.490,138.728,ThorSport Racing,False,False,8,6,green
+John Hunter Nemechek,4092,Tyt,4,8,9,88.488,138.731,Kyle Busch Motorsports,False,False,11,2,pitting in
+Matt Crafton,694,Tyt,88,3,31,88.482,138.740,ThorSport Racing,False,False,20,13,green
+Parker Kligerman,3914,Chv,75,24,11,88.480,138.743,Henderson Motorsports,False,False,4,19,green
+Alex Bowman,4045,Chv,7,4,3,88.470,138.759,Spire Motorsports,False,True,3,25,green
+Chandler Smith,4312,Tyt,18,24,4,88.469,138.761,Kyle Busch Motorsports,False,False,12,5,green
+Chase Purdy,4295,Tyt,61,19,10,88.467,138.763,Hattori Racing Enterprises,False,False,22,16,green
+Derek Kraus,4297,Chv,19,3,9,88.465,138.767,McAnally Hilgemann Racing,False,False,14,12,green
+John Hunter Nemechek,4092,Tyt,4,3,12,88.453,138.786,Kyle Busch Motorsports,False,False,11,2,green
+Christian Eckes,4268,Tyt,98,19,13,88.451,138.789,ThorSport Racing,False,False,8,6,green
+Ben Rhodes,4107,Tyt,99,9,4,88.448,138.794,ThorSport Racing,False,False,13,4,green
+Tyler Ankrum,4296,Tyt,16,11,5,88.443,138.802,Hattori Racing Enterprises,False,False,10,7,green
+Carson Hocevar,4326,Chv,42,39,10,88.438,138.809,Niece Motorsports,False,False,6,8,green
+Kyle Busch,454,Tyt,51,12,9,88.437,138.811,Kyle Busch Motorsports,False,True,5,3,green
+Kris Wright,4364,Chv,44,26,13,88.437,138.811,Niece Motorsports,False,False,17,15,pitting in
+Carson Hocevar,4326,Chv,42,38,10,88.429,138.824,Niece Motorsports,False,False,6,8,green
+Carson Hocevar,4326,Chv,42,33,2,88.412,138.850,Niece Motorsports,False,False,6,8,restart
+Lawless Alan,4371,Chv,45,37,17,88.397,138.874,Niece Motorsports,False,False,24,11,green
+Colby Howard,4344,Chv,91,39,12,88.393,138.880,McAnally Hilgemann Racing,False,False,26,24,green
+John Hunter Nemechek,4092,Tyt,4,11,19,88.390,138.885,Kyle Busch Motorsports,False,False,11,2,green
+Chandler Smith,4312,Tyt,18,6,10,88.376,138.906,Kyle Busch Motorsports,False,False,12,5,green
+Ben Rhodes,4107,Tyt,99,12,3,88.372,138.912,ThorSport Racing,False,False,13,4,pitting in
+Stewart Friesen,4205,Tyt,52,20,6,88.362,138.929,Halmar Friesen Racing,False,False,7,9,pitting in
+Kyle Busch,454,Tyt,51,46,3,88.353,138.942,Kyle Busch Motorsports,False,True,5,3,pitting in
+Ben Rhodes,4107,Tyt,99,2,8,88.352,138.945,ThorSport Racing,False,False,13,4,green
+Colby Howard,4344,Chv,91,26,14,88.350,138.948,McAnally Hilgemann Racing,False,False,26,24,green
+John Hunter Nemechek,4092,Tyt,4,19,3,88.344,138.957,Kyle Busch Motorsports,False,False,11,2,green
+Matt DiBenedetto,3916,Chv,25,11,6,88.344,138.957,Rackley W.A.R.,False,False,36,31,green
+Parker Kligerman,3914,Chv,75,19,5,88.341,138.961,Henderson Motorsports,False,False,4,19,green
+Tyler Ankrum,4296,Tyt,16,19,11,88.334,138.973,Hattori Racing Enterprises,False,False,10,7,green
+John Hunter Nemechek,4092,Tyt,4,7,9,88.333,138.974,Kyle Busch Motorsports,False,False,11,2,green
+Zane Smith,4272,Frd,38,23,1,88.321,138.993,Front Row Motorsports,False,False,2,1,restart
+Ty Majeski,4235,Tyt,66,10,30,88.320,138.994,ThorSport Racing,False,False,19,30,green
+Carson Hocevar,4326,Chv,42,2,7,88.317,139.000,Niece Motorsports,False,False,6,8,green
+Matt Crafton,694,Tyt,88,19,7,88.315,139.002,ThorSport Racing,False,False,20,13,pitting in
+Christian Eckes,4268,Tyt,98,38,11,88.306,139.016,ThorSport Racing,False,False,8,6,green
+Christian Eckes,4268,Tyt,98,20,11,88.304,139.019,ThorSport Racing,False,False,8,6,pitting in
+Chase Purdy,4295,Tyt,61,38,18,88.301,139.024,Hattori Racing Enterprises,False,False,22,16,green
+Timmy Hill,3984,Tyt,56,5,13,88.288,139.045,Hill Motorsports,False,False,25,22,green
+Derek Kraus,4297,Chv,19,8,8,88.264,139.083,McAnally Hilgemann Racing,False,False,14,12,green
+Tyler Ankrum,4296,Tyt,16,6,12,88.259,139.091,Hattori Racing Enterprises,False,False,10,7,green
+Ben Rhodes,4107,Tyt,99,3,8,88.257,139.093,ThorSport Racing,False,False,13,4,green
+Kaz Grala,4191,Chv,02,5,19,88.251,139.103,Young's Motorsports,False,False,18,14,green
+Matt Crafton,694,Tyt,88,7,25,88.251,139.103,ThorSport Racing,False,False,20,13,green
+Derek Kraus,4297,Chv,19,26,3,88.246,139.111,McAnally Hilgemann Racing,False,False,14,12,pitting in
+Derek Kraus,4297,Chv,19,10,5,88.242,139.117,McAnally Hilgemann Racing,False,False,14,12,green
+Ben Rhodes,4107,Tyt,99,39,7,88.242,139.118,ThorSport Racing,False,False,13,4,green
+Logan Bearden,4394,Chv,37,10,33,88.241,139.119,AM Racing,False,False,21,28,green
+Chandler Smith,4312,Tyt,18,3,11,88.226,139.143,Kyle Busch Motorsports,False,False,12,5,green
+Tyler Ankrum,4296,Tyt,16,20,9,88.223,139.148,Hattori Racing Enterprises,False,False,10,7,pitting in
+Ben Rhodes,4107,Tyt,99,20,10,88.222,139.149,ThorSport Racing,False,False,13,4,green
+Grant Enfinger,3978,Chv,23,7,15,88.213,139.163,GMS Racing,False,False,16,10,green
+Christian Eckes,4268,Tyt,98,25,11,88.211,139.167,ThorSport Racing,False,False,8,6,green
+Matt DiBenedetto,3916,Chv,25,9,9,88.209,139.170,Rackley W.A.R.,False,False,36,31,green
+Tyler Ankrum,4296,Tyt,16,7,12,88.202,139.181,Hattori Racing Enterprises,False,False,10,7,green
+Grant Enfinger,3978,Chv,23,4,15,88.190,139.199,GMS Racing,False,False,16,10,green
+Chandler Smith,4312,Tyt,18,38,5,88.185,139.208,Kyle Busch Motorsports,False,False,12,5,green
+Chase Purdy,4295,Tyt,61,4,16,88.178,139.219,Hattori Racing Enterprises,False,False,22,16,green
+Matt DiBenedetto,3916,Chv,25,5,16,88.174,139.224,Rackley W.A.R.,False,False,36,31,green
+Ben Rhodes,4107,Tyt,99,5,7,88.169,139.233,ThorSport Racing,False,False,13,4,green
+Tanner Gray,4342,Frd,15,38,19,88.166,139.238,Team DGR,False,False,28,17,green
+Kyle Busch,454,Tyt,51,11,9,88.164,139.240,Kyle Busch Motorsports,False,True,5,3,green
+Matt DiBenedetto,3916,Chv,25,8,14,88.152,139.260,Rackley W.A.R.,False,False,36,31,green
+Carson Hocevar,4326,Chv,42,4,6,88.145,139.270,Niece Motorsports,False,False,6,8,green
+Derek Kraus,4297,Chv,19,9,5,88.143,139.273,McAnally Hilgemann Racing,False,False,14,12,green
+Ben Rhodes,4107,Tyt,99,38,7,88.133,139.289,ThorSport Racing,False,False,13,4,green
+Matt DiBenedetto,3916,Chv,25,4,17,88.128,139.297,Rackley W.A.R.,False,False,36,31,green
+Alex Bowman,4045,Chv,7,1,1,88.117,139.314,Spire Motorsports,False,True,3,25,start
+Grant Enfinger,3978,Chv,23,8,15,88.114,139.319,GMS Racing,False,False,16,10,pitting in
+Lawless Alan,4371,Chv,45,5,24,88.114,139.319,Niece Motorsports,False,False,24,11,green
+Tanner Gray,4342,Frd,15,19,27,88.105,139.334,Team DGR,False,False,28,17,green
+Carson Hocevar,4326,Chv,42,8,6,88.093,139.353,Niece Motorsports,False,False,6,8,pitting in
+Chandler Smith,4312,Tyt,18,20,5,88.088,139.360,Kyle Busch Motorsports,False,False,12,5,pitting in
+Matt Crafton,694,Tyt,88,5,29,88.085,139.366,ThorSport Racing,False,False,20,13,green
+Kaz Grala,4191,Chv,02,39,9,88.083,139.368,Young's Motorsports,False,False,18,14,green
+Timmy Hill,3984,Tyt,56,7,13,88.083,139.369,Hill Motorsports,False,False,25,22,green
+Derek Kraus,4297,Chv,19,23,2,88.082,139.370,McAnally Hilgemann Racing,False,False,14,12,restart
+Christian Eckes,4268,Tyt,98,2,6,88.078,139.376,ThorSport Racing,False,False,8,6,green
+John Hunter Nemechek,4092,Tyt,4,18,2,88.078,139.377,Kyle Busch Motorsports,False,False,11,2,restart
+Lawless Alan,4371,Chv,45,8,22,88.075,139.381,Niece Motorsports,False,False,24,11,green
+Stewart Friesen,4205,Tyt,52,26,7,88.075,139.382,Halmar Friesen Racing,False,False,7,9,green
+Chase Purdy,4295,Tyt,61,11,25,88.055,139.413,Hattori Racing Enterprises,False,False,22,16,green
+Carson Hocevar,4326,Chv,42,37,9,88.055,139.413,Niece Motorsports,False,False,6,8,green
+Matt Crafton,694,Tyt,88,8,23,88.045,139.428,ThorSport Racing,False,False,20,13,pitting in
+Timmy Hill,3984,Tyt,56,6,13,88.041,139.435,Hill Motorsports,False,False,25,22,green
+Zane Smith,4272,Frd,38,3,4,88.036,139.443,Front Row Motorsports,False,False,2,1,green
+Stewart Friesen,4205,Tyt,52,33,3,88.030,139.452,Halmar Friesen Racing,False,False,7,9,restart
+Ben Rhodes,4107,Tyt,99,4,8,88.025,139.460,ThorSport Racing,False,False,13,4,green
+Kaz Grala,4191,Chv,02,3,19,88.017,139.473,Young's Motorsports,False,False,18,14,green
+Matt Crafton,694,Tyt,88,4,29,87.998,139.503,ThorSport Racing,False,False,20,13,green
+Taylor Gray,4406,Frd,17,7,21,87.997,139.505,Team DGR,False,False,9,26,green
+Taylor Gray,4406,Frd,17,11,10,87.991,139.514,Team DGR,False,False,9,26,green
+Austin Wayne Self,4189,Chv,22,37,27,87.989,139.518,AM Racing,False,False,15,27,green
+Zane Smith,4272,Frd,38,1,2,87.980,139.531,Front Row Motorsports,False,False,2,1,start
+Kris Wright,4364,Chv,44,7,20,87.977,139.536,Niece Motorsports,False,False,17,15,green
+Stewart Friesen,4205,Tyt,52,2,5,87.962,139.561,Halmar Friesen Racing,False,False,7,9,green
+Carson Hocevar,4326,Chv,42,26,8,87.955,139.571,Niece Motorsports,False,False,6,8,green
+Taylor Gray,4406,Frd,17,6,21,87.950,139.579,Team DGR,False,False,9,26,green
+Hailie Deegan,4366,Frd,1,4,18,87.945,139.587,Team DGR,False,False,23,34,green
+Tyler Ankrum,4296,Tyt,16,37,15,87.943,139.591,Hattori Racing Enterprises,False,False,10,7,green
+Timmy Hill,3984,Tyt,56,11,7,87.939,139.597,Hill Motorsports,False,False,25,22,green
+Kaz Grala,4191,Chv,02,4,19,87.926,139.618,Young's Motorsports,False,False,18,14,green
+Colby Howard,4344,Chv,91,38,12,87.915,139.635,McAnally Hilgemann Racing,False,False,26,24,green
+Parker Kligerman,3914,Chv,75,33,4,87.910,139.643,Henderson Motorsports,False,False,4,19,restart
+Derek Kraus,4297,Chv,19,11,4,87.909,139.644,McAnally Hilgemann Racing,False,False,14,12,green
+Lawless Alan,4371,Chv,45,19,20,87.908,139.646,Niece Motorsports,False,False,24,11,green
+Matt DiBenedetto,3916,Chv,25,6,14,87.905,139.651,Rackley W.A.R.,False,False,36,31,green
+Grant Enfinger,3978,Chv,23,5,14,87.895,139.667,GMS Racing,False,False,16,10,green
+Zane Smith,4272,Frd,38,20,8,87.887,139.680,Front Row Motorsports,False,False,2,1,green
+Taylor Gray,4406,Frd,17,10,11,87.877,139.695,Team DGR,False,False,9,26,green
+Timmy Hill,3984,Tyt,56,4,13,87.874,139.700,Hill Motorsports,False,False,25,22,green
+Timmy Hill,3984,Tyt,56,37,14,87.863,139.718,Hill Motorsports,False,False,25,22,green
+Hailie Deegan,4366,Frd,1,5,18,87.861,139.720,Team DGR,False,False,23,34,pitting in
+Alex Bowman,4045,Chv,7,36,3,87.856,139.728,Spire Motorsports,False,True,3,25,restart
+Kyle Busch,454,Tyt,51,1,3,87.855,139.730,Kyle Busch Motorsports,False,True,5,3,start
+Kris Wright,4364,Chv,44,6,20,87.851,139.736,Niece Motorsports,False,False,17,15,green
+Timmy Hill,3984,Tyt,56,8,13,87.848,139.741,Hill Motorsports,False,False,25,22,green
+Derek Kraus,4297,Chv,19,6,9,87.846,139.744,McAnally Hilgemann Racing,False,False,14,12,green
+Ty Majeski,4235,Tyt,66,11,30,87.844,139.747,ThorSport Racing,False,False,19,30,green
+Timmy Hill,3984,Tyt,56,10,9,87.835,139.762,Hill Motorsports,False,False,25,22,green
+Timmy Hill,3984,Tyt,56,24,7,87.831,139.768,Hill Motorsports,False,False,25,22,green
+Taylor Gray,4406,Frd,17,8,21,87.812,139.799,Team DGR,False,False,9,26,green
+Kaz Grala,4191,Chv,02,25,12,87.792,139.830,Young's Motorsports,False,False,18,14,green
+Kris Wright,4364,Chv,44,10,12,87.790,139.834,Niece Motorsports,False,False,17,15,green
+Colby Howard,4344,Chv,91,5,20,87.787,139.839,McAnally Hilgemann Racing,False,False,26,24,green
+Carson Hocevar,4326,Chv,42,3,7,87.784,139.843,Niece Motorsports,False,False,6,8,green
+Kris Wright,4364,Chv,44,20,14,87.773,139.861,Niece Motorsports,False,False,17,15,pitting in
+Tanner Gray,4342,Frd,15,39,19,87.767,139.871,Team DGR,False,False,28,17,green
+Kris Wright,4364,Chv,44,25,13,87.762,139.879,Niece Motorsports,False,False,17,15,green
+Christian Eckes,4268,Tyt,98,10,7,87.762,139.879,ThorSport Racing,False,False,8,6,green
+Tyler Ankrum,4296,Tyt,16,5,12,87.760,139.882,Hattori Racing Enterprises,False,False,10,7,green
+Ben Rhodes,4107,Tyt,99,23,3,87.757,139.887,ThorSport Racing,False,False,13,4,restart
+Colby Howard,4344,Chv,91,6,19,87.752,139.895,McAnally Hilgemann Racing,False,False,26,24,green
+Taylor Gray,4406,Frd,17,38,20,87.751,139.896,Team DGR,False,False,9,26,green
+Colby Howard,4344,Chv,91,4,20,87.746,139.904,McAnally Hilgemann Racing,False,False,26,24,green
+Alex Bowman,4045,Chv,7,18,3,87.740,139.914,Spire Motorsports,False,True,3,25,restart
+Christian Eckes,4268,Tyt,98,6,8,87.739,139.915,ThorSport Racing,False,False,8,6,green
+Christian Eckes,4268,Tyt,98,3,6,87.717,139.950,ThorSport Racing,False,False,8,6,green
+Taylor Gray,4406,Frd,17,19,21,87.705,139.970,Team DGR,False,False,9,26,green
+Kaz Grala,4191,Chv,02,38,8,87.698,139.980,Young's Motorsports,False,False,18,14,green
+Lawless Alan,4371,Chv,45,9,16,87.678,140.013,Niece Motorsports,False,False,24,11,green
+Taylor Gray,4406,Frd,17,12,11,87.672,140.022,Team DGR,False,False,9,26,pitting in
+Timmy Hill,3984,Tyt,56,12,7,87.664,140.034,Hill Motorsports,False,False,25,22,pitting in
+Derek Kraus,4297,Chv,19,19,14,87.663,140.036,McAnally Hilgemann Racing,False,False,14,12,green
+Tyler Ankrum,4296,Tyt,16,3,10,87.660,140.041,Hattori Racing Enterprises,False,False,10,7,green
+Logan Bearden,4394,Chv,37,39,28,87.658,140.045,AM Racing,False,False,21,28,green
+Colby Howard,4344,Chv,91,7,19,87.653,140.053,McAnally Hilgemann Racing,False,False,26,24,green
+Matt DiBenedetto,3916,Chv,25,24,6,87.644,140.067,Rackley W.A.R.,False,False,36,31,green
+Lawless Alan,4371,Chv,45,6,23,87.643,140.068,Niece Motorsports,False,False,24,11,green
+Kris Wright,4364,Chv,44,5,21,87.634,140.082,Niece Motorsports,False,False,17,15,green
+Christian Eckes,4268,Tyt,98,24,10,87.624,140.099,ThorSport Racing,False,False,8,6,green
+Tanner Gray,4342,Frd,15,4,14,87.617,140.109,Team DGR,False,False,28,17,green
+Derek Kraus,4297,Chv,19,37,16,87.614,140.114,McAnally Hilgemann Racing,False,False,14,12,green
+Kaz Grala,4191,Chv,02,19,26,87.608,140.124,Young's Motorsports,False,False,18,14,green
+Tyler Ankrum,4296,Tyt,16,4,11,87.607,140.126,Hattori Racing Enterprises,False,False,10,7,green
+Chase Purdy,4295,Tyt,61,37,19,87.597,140.141,Hattori Racing Enterprises,False,False,22,16,green
+Kris Wright,4364,Chv,44,4,22,87.581,140.168,Niece Motorsports,False,False,17,15,green
+Tanner Gray,4342,Frd,15,3,14,87.572,140.182,Team DGR,False,False,28,17,green
+Timmy Hill,3984,Tyt,56,3,13,87.566,140.191,Hill Motorsports,False,False,25,22,green
+Matt Crafton,694,Tyt,88,38,13,87.563,140.196,ThorSport Racing,False,False,20,13,green
+Kaz Grala,4191,Chv,02,6,18,87.554,140.211,Young's Motorsports,False,False,18,14,green
+Derek Kraus,4297,Chv,19,12,4,87.551,140.215,McAnally Hilgemann Racing,False,False,14,12,pitting in
+Colby Howard,4344,Chv,91,8,18,87.548,140.220,McAnally Hilgemann Racing,False,False,26,24,pitting in
+Chase Purdy,4295,Tyt,61,39,17,87.543,140.228,Hattori Racing Enterprises,False,False,22,16,green
+Christian Eckes,4268,Tyt,98,37,11,87.539,140.234,ThorSport Racing,False,False,8,6,green
+Chandler Smith,4312,Tyt,18,8,11,87.527,140.254,Kyle Busch Motorsports,False,False,12,5,pitting in
+Alex Bowman,4045,Chv,7,45,2,87.526,140.256,Spire Motorsports,False,True,3,25,restart
+Stewart Friesen,4205,Tyt,52,1,4,87.516,140.271,Halmar Friesen Racing,False,False,7,9,start
+Lawless Alan,4371,Chv,45,10,13,87.515,140.273,Niece Motorsports,False,False,24,11,green
+Kris Wright,4364,Chv,44,8,20,87.515,140.273,Niece Motorsports,False,False,17,15,green
+John Hunter Nemechek,4092,Tyt,4,12,17,87.512,140.278,Kyle Busch Motorsports,False,False,11,2,green
+Tate Fogleman,4271,Tyt,30,39,21,87.505,140.289,On Point Motorsports,False,False,31,18,green
+Christian Eckes,4268,Tyt,98,26,11,87.504,140.290,ThorSport Racing,False,False,8,6,green
+Chase Purdy,4295,Tyt,61,8,16,87.501,140.295,Hattori Racing Enterprises,False,False,22,16,pitting in
+Hailie Deegan,4366,Frd,1,20,13,87.492,140.310,Team DGR,False,False,23,34,pitting in
+Chandler Smith,4312,Tyt,18,12,18,87.492,140.310,Kyle Busch Motorsports,False,False,12,5,green
+Timmy Hill,3984,Tyt,56,9,8,87.491,140.312,Hill Motorsports,False,False,25,22,green
+Carson Hocevar,4326,Chv,42,11,16,87.486,140.320,Niece Motorsports,False,False,6,8,green
+John Hunter Nemechek,4092,Tyt,4,45,3,87.481,140.328,Kyle Busch Motorsports,False,False,11,2,restart
+Chandler Smith,4312,Tyt,18,23,5,87.480,140.330,Kyle Busch Motorsports,False,False,12,5,restart
+Tyler Ankrum,4296,Tyt,16,26,17,87.476,140.335,Hattori Racing Enterprises,False,False,10,7,pitting in
+Chandler Smith,4312,Tyt,18,33,5,87.475,140.338,Kyle Busch Motorsports,False,False,12,5,restart
+Tyler Ankrum,4296,Tyt,16,8,12,87.471,140.343,Hattori Racing Enterprises,False,False,10,7,green
+Christian Eckes,4268,Tyt,98,8,10,87.461,140.359,ThorSport Racing,False,False,8,6,green
+Chase Purdy,4295,Tyt,61,3,16,87.454,140.371,Hattori Racing Enterprises,False,False,22,16,green
+Matt DiBenedetto,3916,Chv,25,23,4,87.451,140.376,Rackley W.A.R.,False,False,36,31,restart
+Christian Eckes,4268,Tyt,98,9,6,87.435,140.401,ThorSport Racing,False,False,8,6,green
+Chase Purdy,4295,Tyt,61,6,17,87.434,140.403,Hattori Racing Enterprises,False,False,22,16,green
+Kaz Grala,4191,Chv,02,24,12,87.430,140.410,Young's Motorsports,False,False,18,14,green
+Colby Howard,4344,Chv,91,3,20,87.420,140.425,McAnally Hilgemann Racing,False,False,26,24,green
+Alex Bowman,4045,Chv,7,12,12,87.415,140.434,Spire Motorsports,False,True,3,25,green
+Kaz Grala,4191,Chv,02,7,17,87.413,140.436,Young's Motorsports,False,False,18,14,green
+Christian Eckes,4268,Tyt,98,46,6,87.412,140.438,ThorSport Racing,False,False,8,6,pitting in
+Jack Wood,4391,Chv,24,6,22,87.410,140.442,GMS Racing,False,False,27,32,green
+Chase Purdy,4295,Tyt,61,5,17,87.394,140.467,Hattori Racing Enterprises,False,False,22,16,green
+Jack Wood,4391,Chv,24,26,15,87.384,140.483,GMS Racing,False,False,27,32,pitting in
+Chandler Smith,4312,Tyt,18,39,6,87.368,140.509,Kyle Busch Motorsports,False,False,12,5,green
+Taylor Gray,4406,Frd,17,5,22,87.357,140.526,Team DGR,False,False,9,26,green
+Lawless Alan,4371,Chv,45,39,15,87.354,140.531,Niece Motorsports,False,False,24,11,green
+Christian Eckes,4268,Tyt,98,4,7,87.347,140.543,ThorSport Racing,False,False,8,6,green
+Colby Howard,4344,Chv,91,37,12,87.336,140.560,McAnally Hilgemann Racing,False,False,26,24,green
+Colby Howard,4344,Chv,91,25,14,87.335,140.562,McAnally Hilgemann Racing,False,False,26,24,green
+Tyler Ankrum,4296,Tyt,16,9,7,87.326,140.576,Hattori Racing Enterprises,False,False,10,7,green
+Kris Wright,4364,Chv,44,19,19,87.321,140.585,Niece Motorsports,False,False,17,15,green
+Matt DiBenedetto,3916,Chv,25,20,15,87.311,140.601,Rackley W.A.R.,False,False,36,31,green
+Tate Fogleman,4271,Tyt,30,7,24,87.311,140.601,On Point Motorsports,False,False,31,18,green
+Derek Kraus,4297,Chv,19,39,14,87.304,140.612,McAnally Hilgemann Racing,False,False,14,12,green
+Austin Wayne Self,4189,Chv,22,17,30,87.298,140.621,AM Racing,False,False,15,27,caution
+Kris Wright,4364,Chv,44,12,14,87.289,140.637,Niece Motorsports,False,False,17,15,pitting in
+Parker Kligerman,3914,Chv,75,18,4,87.287,140.640,Henderson Motorsports,False,False,4,19,restart
+Carson Hocevar,4326,Chv,42,18,5,87.287,140.639,Niece Motorsports,False,False,6,8,restart
+Grant Enfinger,3978,Chv,23,3,15,87.266,140.674,GMS Racing,False,False,16,10,green
+Alex Bowman,4045,Chv,7,33,6,87.264,140.676,Spire Motorsports,False,True,3,25,restart
+Tanner Gray,4342,Frd,15,37,20,87.223,140.743,Team DGR,False,False,28,17,green
+Parker Kligerman,3914,Chv,75,36,4,87.222,140.744,Henderson Motorsports,False,False,4,19,restart
+Lawless Alan,4371,Chv,45,12,13,87.218,140.750,Niece Motorsports,False,False,24,11,pitting in
+Tanner Gray,4342,Frd,15,5,15,87.217,140.752,Team DGR,False,False,28,17,green
+Kaz Grala,4191,Chv,02,20,25,87.213,140.759,Young's Motorsports,False,False,18,14,pitting in
+Matt Crafton,694,Tyt,88,6,27,87.198,140.783,ThorSport Racing,False,False,20,13,green
+Christian Eckes,4268,Tyt,98,5,8,87.196,140.786,ThorSport Racing,False,False,8,6,green
+Jack Wood,4391,Chv,24,3,21,87.196,140.786,GMS Racing,False,False,27,32,green
+Dean Thompson,4414,Chv,40,33,29,87.191,140.794,Niece Motorsports,False,False,33,29,restart
+Tate Fogleman,4271,Tyt,30,26,20,87.186,140.803,On Point Motorsports,False,False,31,18,green
+Kyle Busch,454,Tyt,51,23,7,87.183,140.807,Kyle Busch Motorsports,False,True,5,3,restart
+Jack Wood,4391,Chv,24,24,17,87.177,140.817,GMS Racing,False,False,27,32,green
+Matt DiBenedetto,3916,Chv,25,3,17,87.170,140.829,Rackley W.A.R.,False,False,36,31,green
+Kaz Grala,4191,Chv,02,8,17,87.162,140.841,Young's Motorsports,False,False,18,14,pitting in
+Tyler Ankrum,4296,Tyt,16,2,9,87.152,140.858,Hattori Racing Enterprises,False,False,10,7,green
+Parker Kligerman,3914,Chv,75,1,5,87.142,140.873,Henderson Motorsports,False,False,4,19,start
+Logan Bearden,4394,Chv,37,36,28,87.132,140.890,AM Racing,False,False,21,28,restart
+Taylor Gray,4406,Frd,17,25,19,87.126,140.900,Team DGR,False,False,9,26,green
+Matt Crafton,694,Tyt,88,18,7,87.122,140.906,ThorSport Racing,False,False,20,13,restart
+Derek Kraus,4297,Chv,19,2,10,87.118,140.913,McAnally Hilgemann Racing,False,False,14,12,green
+Parker Kligerman,3914,Chv,75,20,7,87.118,140.913,Henderson Motorsports,False,False,4,19,pitting in
+Matt DiBenedetto,3916,Chv,25,2,18,87.111,140.924,Rackley W.A.R.,False,False,36,31,green
+Chase Purdy,4295,Tyt,61,7,16,87.111,140.923,Hattori Racing Enterprises,False,False,22,16,green
+Chandler Smith,4312,Tyt,18,36,5,87.102,140.938,Kyle Busch Motorsports,False,False,12,5,restart
+Jack Wood,4391,Chv,24,4,21,87.092,140.954,GMS Racing,False,False,27,32,green
+Taylor Gray,4406,Frd,17,37,22,87.082,140.970,Team DGR,False,False,9,26,green
+Tate Fogleman,4271,Tyt,30,3,25,87.069,140.992,On Point Motorsports,False,False,31,18,green
+Grant Enfinger,3978,Chv,23,6,15,87.064,140.999,GMS Racing,False,False,16,10,green
+Tanner Gray,4342,Frd,15,6,16,87.043,141.033,Team DGR,False,False,28,17,green
+Lawless Alan,4371,Chv,45,38,16,87.030,141.055,Niece Motorsports,False,False,24,11,green
+Lawless Alan,4371,Chv,45,4,24,87.024,141.064,Niece Motorsports,False,False,24,11,green
+John Hunter Nemechek,4092,Tyt,4,2,14,87.020,141.071,Kyle Busch Motorsports,False,False,11,2,green
+Taylor Gray,4406,Frd,17,4,23,87.019,141.072,Team DGR,False,False,9,26,green
+Tanner Gray,4342,Frd,15,2,13,87.015,141.079,Team DGR,False,False,28,17,green
+Lawless Alan,4371,Chv,45,3,26,87.006,141.093,Niece Motorsports,False,False,24,11,green
+Lawless Alan,4371,Chv,45,11,13,87.002,141.100,Niece Motorsports,False,False,24,11,green
+Kris Wright,4364,Chv,44,24,15,86.992,141.116,Niece Motorsports,False,False,17,15,green
+Lawless Alan,4371,Chv,45,7,23,86.990,141.119,Niece Motorsports,False,False,24,11,green
+Tate Fogleman,4271,Tyt,30,8,24,86.981,141.135,On Point Motorsports,False,False,31,18,green
+Chandler Smith,4312,Tyt,18,18,6,86.944,141.194,Kyle Busch Motorsports,False,False,12,5,restart
+Tanner Gray,4342,Frd,15,26,18,86.941,141.199,Team DGR,False,False,28,17,green
+Austin Wayne Self,4189,Chv,22,18,30,86.939,141.202,AM Racing,False,False,15,27,restart
+Hailie Deegan,4366,Frd,1,8,28,86.939,141.202,Team DGR,False,False,23,34,pitting in
+Kris Wright,4364,Chv,44,38,17,86.937,141.205,Niece Motorsports,False,False,17,15,green
+Tyler Ankrum,4296,Tyt,16,39,16,86.931,141.216,Hattori Racing Enterprises,False,False,10,7,green
+Derek Kraus,4297,Chv,19,38,15,86.923,141.228,McAnally Hilgemann Racing,False,False,14,12,green
+Tyler Ankrum,4296,Tyt,16,46,7,86.921,141.231,Hattori Racing Enterprises,False,False,10,7,pitting in
+Matt Crafton,694,Tyt,88,39,13,86.913,141.244,ThorSport Racing,False,False,20,13,green
+Matt DiBenedetto,3916,Chv,25,19,18,86.909,141.252,Rackley W.A.R.,False,False,36,31,green
+Zane Smith,4272,Frd,38,33,8,86.907,141.254,Front Row Motorsports,False,False,2,1,pitting in
+Jack Wood,4391,Chv,24,7,22,86.896,141.273,GMS Racing,False,False,27,32,pitting in
+Christian Eckes,4268,Tyt,98,12,8,86.893,141.278,ThorSport Racing,False,False,8,6,pitting in
+Timmy Hill,3984,Tyt,56,26,9,86.891,141.281,Hill Motorsports,False,False,25,22,pitting in
+Tyler Ankrum,4296,Tyt,16,38,14,86.887,141.287,Hattori Racing Enterprises,False,False,10,7,green
+Spencer Boyd,4192,Chv,12,7,28,86.848,141.350,Young's Motorsports,False,False,30,23,green
+Matt Crafton,694,Tyt,88,37,13,86.830,141.379,ThorSport Racing,False,False,20,13,green
+Tate Fogleman,4271,Tyt,30,11,15,86.824,141.390,On Point Motorsports,False,False,31,18,green
+Colby Howard,4344,Chv,91,19,17,86.822,141.393,McAnally Hilgemann Racing,False,False,26,24,green
+Timmy Hill,3984,Tyt,56,23,6,86.819,141.397,Hill Motorsports,False,False,25,22,restart
+Tate Fogleman,4271,Tyt,30,12,15,86.810,141.413,On Point Motorsports,False,False,31,18,pitting in
+Chandler Smith,4312,Tyt,18,7,11,86.807,141.417,Kyle Busch Motorsports,False,False,12,5,green
+Will Rodgers,4321,Tyt,33,7,27,86.803,141.424,Reaume Brothers Racing,False,True,34,21,green
+Tyler Ankrum,4296,Tyt,16,24,19,86.801,141.427,Hattori Racing Enterprises,False,False,10,7,green
+Chandler Smith,4312,Tyt,18,2,11,86.790,141.445,Kyle Busch Motorsports,False,False,12,5,green
+Logan Bearden,4394,Chv,37,2,19,86.784,141.455,AM Racing,False,False,21,28,green
+Hailie Deegan,4366,Frd,1,3,18,86.776,141.468,Team DGR,False,False,23,34,green
+Taylor Gray,4406,Frd,17,26,19,86.776,141.468,Team DGR,False,False,9,26,green
+Tate Fogleman,4271,Tyt,30,6,24,86.771,141.476,On Point Motorsports,False,False,31,18,green
+Chase Purdy,4295,Tyt,61,2,17,86.764,141.487,Hattori Racing Enterprises,False,False,22,16,green
+Tate Fogleman,4271,Tyt,30,25,22,86.754,141.503,On Point Motorsports,False,False,31,18,green
+Kris Wright,4364,Chv,44,39,18,86.749,141.512,Niece Motorsports,False,False,17,15,green
+Stewart Friesen,4205,Tyt,52,18,8,86.749,141.511,Halmar Friesen Racing,False,False,7,9,restart
+Christian Eckes,4268,Tyt,98,1,6,86.749,141.511,ThorSport Racing,False,False,8,6,start
+Tate Fogleman,4271,Tyt,30,9,18,86.747,141.515,On Point Motorsports,False,False,31,18,green
+Taylor Gray,4406,Frd,17,3,22,86.741,141.524,Team DGR,False,False,9,26,green
+Austin Wayne Self,4189,Chv,22,8,32,86.738,141.530,AM Racing,False,False,15,27,green
+Dean Thompson,4414,Chv,40,7,26,86.734,141.536,Niece Motorsports,False,False,33,29,green
+Will Rodgers,4321,Tyt,33,11,17,86.728,141.546,Reaume Brothers Racing,False,True,34,21,green
+Tate Fogleman,4271,Tyt,30,20,22,86.724,141.552,On Point Motorsports,False,False,31,18,pitting in
+Dean Thompson,4414,Chv,40,3,29,86.707,141.581,Niece Motorsports,False,False,33,29,green
+Kaz Grala,4191,Chv,02,33,7,86.703,141.587,Young's Motorsports,False,False,18,14,restart
+Logan Bearden,4394,Chv,37,21,31,86.700,141.591,AM Racing,False,False,21,28,green
+Tanner Gray,4342,Frd,15,7,18,86.700,141.591,Team DGR,False,False,28,17,green
+Timmy Hill,3984,Tyt,56,2,12,86.692,141.604,Hill Motorsports,False,False,25,22,green
+Colby Howard,4344,Chv,91,20,16,86.690,141.608,McAnally Hilgemann Racing,False,False,26,24,pitting in
+Dean Thompson,4414,Chv,40,19,32,86.689,141.610,Niece Motorsports,False,False,33,29,green
+Austin Wayne Self,4189,Chv,22,38,25,86.685,141.616,AM Racing,False,False,15,27,pitting in
+Kyle Busch,454,Tyt,51,45,4,86.682,141.621,Kyle Busch Motorsports,False,True,5,3,restart
+Christian Eckes,4268,Tyt,98,7,10,86.678,141.627,ThorSport Racing,False,False,8,6,green
+Spencer Boyd,4192,Chv,12,39,23,86.666,141.648,Young's Motorsports,False,False,30,23,green
+Kris Wright,4364,Chv,44,3,23,86.658,141.661,Niece Motorsports,False,False,17,15,green
+Taylor Gray,4406,Frd,17,20,17,86.658,141.660,Team DGR,False,False,9,26,pitting in
+Tyler Ankrum,4296,Tyt,16,25,18,86.636,141.696,Hattori Racing Enterprises,False,False,10,7,green
+Hailie Deegan,4366,Frd,1,2,16,86.628,141.710,Team DGR,False,False,23,34,green
+Tate Fogleman,4271,Tyt,30,10,15,86.627,141.711,On Point Motorsports,False,False,31,18,green
+Will Rodgers,4321,Tyt,33,8,26,86.612,141.736,Reaume Brothers Racing,False,True,34,21,green
+Will Rodgers,4321,Tyt,33,9,20,86.611,141.737,Reaume Brothers Racing,False,True,34,21,green
+Christian Eckes,4268,Tyt,98,11,8,86.610,141.739,ThorSport Racing,False,False,8,6,green
+Tate Fogleman,4271,Tyt,30,38,22,86.609,141.741,On Point Motorsports,False,False,31,18,green
+Dean Thompson,4414,Chv,40,8,25,86.607,141.743,Niece Motorsports,False,False,33,29,green
+Spencer Boyd,4192,Chv,12,8,27,86.605,141.747,Young's Motorsports,False,False,30,23,green
+Austin Wayne Self,4189,Chv,22,7,32,86.596,141.762,AM Racing,False,False,15,27,green
+Taylor Gray,4406,Frd,17,24,21,86.596,141.761,Team DGR,False,False,9,26,green
+Hailie Deegan,4366,Frd,1,19,16,86.589,141.774,Team DGR,False,False,23,34,green
+Tate Fogleman,4271,Tyt,30,37,23,86.584,141.781,On Point Motorsports,False,False,31,18,green
+Austin Wayne Self,4189,Chv,22,24,30,86.576,141.794,AM Racing,False,False,15,27,green
+Spencer Boyd,4192,Chv,12,9,21,86.567,141.810,Young's Motorsports,False,False,30,23,green
+Tanner Gray,4342,Frd,15,33,10,86.551,141.836,Team DGR,False,False,28,17,restart
+Will Rodgers,4321,Tyt,33,19,23,86.532,141.866,Reaume Brothers Racing,False,True,34,21,green
+Jack Wood,4391,Chv,24,25,16,86.519,141.888,GMS Racing,False,False,27,32,green
+Tanner Gray,4342,Frd,15,24,16,86.510,141.903,Team DGR,False,False,28,17,green
+Kaz Grala,4191,Chv,02,46,14,86.509,141.904,Young's Motorsports,False,False,18,14,pitting in
+Dean Thompson,4414,Chv,40,5,26,86.507,141.908,Niece Motorsports,False,False,33,29,green
+Jack Wood,4391,Chv,24,5,23,86.485,141.944,GMS Racing,False,False,27,32,green
+Kris Wright,4364,Chv,44,2,24,86.483,141.947,Niece Motorsports,False,False,17,15,green
+Spencer Boyd,4192,Chv,12,11,18,86.482,141.948,Young's Motorsports,False,False,30,23,green
+Ben Rhodes,4107,Tyt,99,45,5,86.474,141.962,ThorSport Racing,False,False,13,4,restart
+Grant Enfinger,3978,Chv,23,11,22,86.469,141.970,GMS Racing,False,False,16,10,green
+Colby Howard,4344,Chv,91,24,18,86.459,141.987,McAnally Hilgemann Racing,False,False,26,24,green
+Christian Eckes,4268,Tyt,98,33,9,86.456,141.992,ThorSport Racing,False,False,8,6,restart
+Kaz Grala,4191,Chv,02,36,6,86.451,142.000,Young's Motorsports,False,False,18,14,restart
+Spencer Boyd,4192,Chv,12,38,24,86.449,142.002,Young's Motorsports,False,False,30,23,green
+Blaine Perkins,4376,Chv,9,2,25,86.443,142.012,CR7 Motorsports,False,False,29,35,green
+Grant Enfinger,3978,Chv,23,39,22,86.435,142.026,GMS Racing,False,False,16,10,green
+Dean Thompson,4414,Chv,40,6,26,86.427,142.039,Niece Motorsports,False,False,33,29,green
+Spencer Boyd,4192,Chv,12,25,24,86.416,142.057,Young's Motorsports,False,False,30,23,green
+Spencer Boyd,4192,Chv,12,5,28,86.406,142.074,Young's Motorsports,False,False,30,23,green
+Will Rodgers,4321,Tyt,33,4,26,86.388,142.103,Reaume Brothers Racing,False,True,34,21,green
+Will Rodgers,4321,Tyt,33,3,27,86.388,142.103,Reaume Brothers Racing,False,True,34,21,green
+Tate Fogleman,4271,Tyt,30,5,25,86.386,142.107,On Point Motorsports,False,False,31,18,green
+Tanner Gray,4342,Frd,15,20,26,86.377,142.121,Team DGR,False,False,28,17,pitting in
+Grant Enfinger,3978,Chv,23,37,21,86.374,142.126,GMS Racing,False,False,16,10,green
+Grant Enfinger,3978,Chv,23,26,16,86.370,142.132,GMS Racing,False,False,16,10,pitting in
+Blaine Perkins,4376,Chv,9,3,24,86.367,142.137,CR7 Motorsports,False,False,29,35,pitting in
+Austin Wayne Self,4189,Chv,22,23,30,86.358,142.153,AM Racing,False,False,15,27,restart
+Lawless Alan,4371,Chv,45,24,14,86.349,142.167,Niece Motorsports,False,False,24,11,green
+Timmy Hill,3984,Tyt,56,20,18,86.344,142.175,Hill Motorsports,False,False,25,22,green
+Grant Enfinger,3978,Chv,23,19,15,86.316,142.222,GMS Racing,False,False,16,10,green
+Logan Bearden,4394,Chv,37,20,31,86.305,142.239,AM Racing,False,False,21,28,green
+Tate Fogleman,4271,Tyt,30,2,26,86.282,142.277,On Point Motorsports,False,False,31,18,green
+Will Rodgers,4321,Tyt,33,10,17,86.276,142.288,Reaume Brothers Racing,False,True,34,21,green
+Christian Eckes,4268,Tyt,98,45,7,86.276,142.288,ThorSport Racing,False,False,8,6,restart
+Colby Howard,4344,Chv,91,11,23,86.271,142.295,McAnally Hilgemann Racing,False,False,26,24,green
+Timmy Hill,3984,Tyt,56,19,22,86.259,142.315,Hill Motorsports,False,False,25,22,green
+Lawless Alan,4371,Chv,45,26,21,86.256,142.321,Niece Motorsports,False,False,24,11,pitting in
+Ben Rhodes,4107,Tyt,99,33,11,86.252,142.327,ThorSport Racing,False,False,13,4,restart
+Spencer Boyd,4192,Chv,12,6,29,86.235,142.356,Young's Motorsports,False,False,30,23,green
+Grant Enfinger,3978,Chv,23,2,15,86.223,142.375,GMS Racing,False,False,16,10,green
+Dean Thompson,4414,Chv,40,4,27,86.217,142.385,Niece Motorsports,False,False,33,29,green
+Lawless Alan,4371,Chv,45,2,28,86.216,142.386,Niece Motorsports,False,False,24,11,green
+Jack Wood,4391,Chv,24,2,22,86.213,142.391,GMS Racing,False,False,27,32,green
+Tanner Gray,4342,Frd,15,11,24,86.211,142.395,Team DGR,False,False,28,17,green
+Carson Hocevar,4326,Chv,42,1,7,86.195,142.422,Niece Motorsports,False,False,6,8,start
+Taylor Gray,4406,Frd,17,9,14,86.185,142.437,Team DGR,False,False,9,26,green
+Will Rodgers,4321,Tyt,33,25,23,86.182,142.443,Reaume Brothers Racing,False,True,34,21,green
+Spencer Boyd,4192,Chv,12,10,18,86.169,142.464,Young's Motorsports,False,False,30,23,green
+Tanner Gray,4342,Frd,15,8,19,86.156,142.485,Team DGR,False,False,28,17,pitting in
+Logan Bearden,4394,Chv,37,15,32,86.151,142.494,AM Racing,False,False,21,28,restart
+Ben Rhodes,4107,Tyt,99,36,7,86.150,142.496,ThorSport Racing,False,False,13,4,restart
+Grant Enfinger,3978,Chv,23,38,21,86.143,142.508,GMS Racing,False,False,16,10,green
+Derek Kraus,4297,Chv,19,46,12,86.143,142.507,McAnally Hilgemann Racing,False,False,14,12,pitting in
+Parker Kligerman,3914,Chv,75,45,6,86.131,142.527,Henderson Motorsports,False,False,4,19,restart
+Will Rodgers,4321,Tyt,33,6,28,86.114,142.555,Reaume Brothers Racing,False,True,34,21,green
+Carson Hocevar,4326,Chv,42,12,16,86.088,142.598,Niece Motorsports,False,False,6,8,green
+Spencer Boyd,4192,Chv,12,26,23,86.068,142.632,Young's Motorsports,False,False,30,23,pitting in
+Zane Smith,4272,Frd,38,18,9,86.063,142.639,Front Row Motorsports,False,False,2,1,restart
+Hailie Deegan,4366,Frd,1,25,21,86.060,142.644,Team DGR,False,False,23,34,green
+Grant Enfinger,3978,Chv,23,46,10,86.049,142.663,GMS Racing,False,False,16,10,pitting in
+Dean Thompson,4414,Chv,40,10,19,86.044,142.672,Niece Motorsports,False,False,33,29,green
+Brad Perez,4421,Tyt,43,39,24,86.036,142.684,Reaume Brothers Racing,False,False,32,20,green
+Brad Perez,4421,Tyt,43,24,26,86.034,142.688,Reaume Brothers Racing,False,False,32,20,green
+Taylor Gray,4406,Frd,17,2,23,86.033,142.689,Team DGR,False,False,9,26,green
+Colby Howard,4344,Chv,91,2,20,86.030,142.695,McAnally Hilgemann Racing,False,False,26,24,green
+Austin Wayne Self,4189,Chv,22,25,30,86.026,142.701,AM Racing,False,False,15,27,green
+John Hunter Nemechek,4092,Tyt,4,36,9,86.002,142.741,Kyle Busch Motorsports,False,False,11,2,restart
+Dean Thompson,4414,Chv,40,32,30,85.996,142.751,Niece Motorsports,False,False,33,29,caution
+Logan Bearden,4394,Chv,37,16,31,85.992,142.757,AM Racing,False,False,21,28,pitting in
+Will Rodgers,4321,Tyt,33,20,20,85.984,142.770,Reaume Brothers Racing,False,True,34,21,pitting in
+Chandler Smith,4312,Tyt,18,45,10,85.965,142.803,Kyle Busch Motorsports,False,False,12,5,restart
+Logan Bearden,4394,Chv,37,35,28,85.947,142.832,AM Racing,False,False,21,28,caution
+Austin Wayne Self,4189,Chv,22,4,33,85.944,142.837,AM Racing,False,False,15,27,pitting in
+Dean Thompson,4414,Chv,40,18,32,85.935,142.852,Niece Motorsports,False,False,33,29,restart
+Dean Thompson,4414,Chv,40,20,32,85.927,142.865,Niece Motorsports,False,False,33,29,pitting in
+Grant Enfinger,3978,Chv,23,25,15,85.922,142.874,GMS Racing,False,False,16,10,green
+Spencer Boyd,4192,Chv,12,19,24,85.897,142.915,Young's Motorsports,False,False,30,23,green
+Dean Thompson,4414,Chv,40,11,21,85.875,142.952,Niece Motorsports,False,False,33,29,green
+Alex Bowman,4045,Chv,7,23,8,85.864,142.971,Spire Motorsports,False,True,3,25,pitting in
+Spencer Boyd,4192,Chv,12,24,24,85.861,142.975,Young's Motorsports,False,False,30,23,green
+Tate Fogleman,4271,Tyt,30,19,25,85.853,142.989,On Point Motorsports,False,False,31,18,green
+Matt Crafton,694,Tyt,88,33,12,85.819,143.046,ThorSport Racing,False,False,20,13,restart
+Austin Wayne Self,4189,Chv,22,3,34,85.814,143.054,AM Racing,False,False,15,27,green
+Carson Hocevar,4326,Chv,42,45,8,85.807,143.066,Niece Motorsports,False,False,6,8,restart
+Hailie Deegan,4366,Frd,1,26,22,85.763,143.138,Team DGR,False,False,23,34,pitting in
+Christian Eckes,4268,Tyt,98,23,11,85.755,143.152,ThorSport Racing,False,False,8,6,restart
+Tanner Gray,4342,Frd,15,25,17,85.753,143.155,Team DGR,False,False,28,17,green
+Tyler Ankrum,4296,Tyt,16,45,13,85.749,143.162,Hattori Racing Enterprises,False,False,10,7,restart
+Tate Fogleman,4271,Tyt,30,4,25,85.735,143.185,On Point Motorsports,False,False,31,18,green
+Tyler Ankrum,4296,Tyt,16,18,11,85.732,143.191,Hattori Racing Enterprises,False,False,10,7,restart
+Carson Hocevar,4326,Chv,42,46,8,85.722,143.207,Niece Motorsports,False,False,6,8,pitting in
+Zane Smith,4272,Frd,38,36,13,85.720,143.211,Front Row Motorsports,False,False,2,1,restart
+Kris Wright,4364,Chv,44,11,14,85.720,143.211,Niece Motorsports,False,False,17,15,green
+Tanner Gray,4342,Frd,15,46,17,85.716,143.217,Team DGR,False,False,28,17,pitting in
+Matt Crafton,694,Tyt,88,2,33,85.696,143.251,ThorSport Racing,False,False,20,13,green
+Grant Enfinger,3978,Chv,23,24,13,85.693,143.255,GMS Racing,False,False,16,10,green
+Kris Wright,4364,Chv,44,9,15,85.683,143.272,Niece Motorsports,False,False,17,15,green
+Spencer Boyd,4192,Chv,12,2,27,85.675,143.285,Young's Motorsports,False,False,30,23,green
+Will Rodgers,4321,Tyt,33,2,29,85.675,143.285,Reaume Brothers Racing,False,True,34,21,green
+Jack Wood,4391,Chv,24,10,28,85.671,143.292,GMS Racing,False,False,27,32,green
+Kaz Grala,4191,Chv,02,2,21,85.660,143.310,Young's Motorsports,False,False,18,14,green
+Spencer Boyd,4192,Chv,12,37,24,85.623,143.373,Young's Motorsports,False,False,30,23,green
+Brad Perez,4421,Tyt,43,25,26,85.616,143.385,Reaume Brothers Racing,False,False,32,20,green
+Spencer Boyd,4192,Chv,12,20,23,85.608,143.398,Young's Motorsports,False,False,30,23,pitting in
+Matt Crafton,694,Tyt,88,36,11,85.607,143.400,ThorSport Racing,False,False,20,13,restart
+Stewart Friesen,4205,Tyt,52,23,10,85.604,143.405,Halmar Friesen Racing,False,False,7,9,restart
+Carson Hocevar,4326,Chv,42,36,8,85.586,143.435,Niece Motorsports,False,False,6,8,restart
+Grant Enfinger,3978,Chv,23,23,9,85.573,143.456,GMS Racing,False,False,16,10,restart
+Ben Rhodes,4107,Tyt,99,18,12,85.554,143.489,ThorSport Racing,False,False,13,4,restart
+Matt Crafton,694,Tyt,88,45,12,85.553,143.490,ThorSport Racing,False,False,20,13,restart
+Will Rodgers,4321,Tyt,33,39,25,85.549,143.496,Reaume Brothers Racing,False,True,34,21,green
+Chase Purdy,4295,Tyt,61,18,10,85.544,143.505,Hattori Racing Enterprises,False,False,22,16,restart
+Will Rodgers,4321,Tyt,33,26,24,85.542,143.508,Reaume Brothers Racing,False,True,34,21,pitting in
+Lawless Alan,4371,Chv,45,45,11,85.527,143.534,Niece Motorsports,False,False,24,11,restart
+Chase Purdy,4295,Tyt,61,46,16,85.518,143.549,Hattori Racing Enterprises,False,False,22,16,pitting in
+Kyle Busch,454,Tyt,51,30,1,85.516,143.552,Kyle Busch Motorsports,False,True,5,3,restart
+Stewart Friesen,4205,Tyt,52,45,9,85.511,143.561,Halmar Friesen Racing,False,False,7,9,restart
+Will Rodgers,4321,Tyt,33,5,27,85.504,143.572,Reaume Brothers Racing,False,True,34,21,green
+Grant Enfinger,3978,Chv,23,45,14,85.435,143.689,GMS Racing,False,False,16,10,restart
+Matt Crafton,694,Tyt,88,24,25,85.433,143.691,ThorSport Racing,False,False,20,13,green
+Brad Perez,4421,Tyt,43,19,28,85.430,143.697,Reaume Brothers Racing,False,False,32,20,green
+Carson Hocevar,4326,Chv,42,23,12,85.427,143.702,Niece Motorsports,False,False,6,8,restart
+Kris Wright,4364,Chv,44,46,15,85.409,143.732,Niece Motorsports,False,False,17,15,pitting in
+Dean Thompson,4414,Chv,40,2,30,85.396,143.753,Niece Motorsports,False,False,33,29,green
+Tate Fogleman,4271,Tyt,30,24,22,85.393,143.759,On Point Motorsports,False,False,31,18,green
+Spencer Boyd,4192,Chv,12,3,28,85.389,143.766,Young's Motorsports,False,False,30,23,green
+Matt Crafton,694,Tyt,88,26,25,85.377,143.785,ThorSport Racing,False,False,20,13,pitting in
+Logan Bearden,4394,Chv,37,22,31,85.347,143.836,AM Racing,False,False,21,28,pitting in
+Christian Eckes,4268,Tyt,98,36,10,85.334,143.858,ThorSport Racing,False,False,8,6,restart
+Ben Rhodes,4107,Tyt,99,1,8,85.316,143.889,ThorSport Racing,False,False,13,4,start
+Brad Perez,4421,Tyt,43,20,27,85.304,143.909,Reaume Brothers Racing,False,False,32,20,green
+Sheldon Creed,4204,Chv,20,1,10,85.296,143.923,Young's Motorsports,False,True,1,36,pitting in
+Stewart Friesen,4205,Tyt,52,46,9,85.273,143.961,Halmar Friesen Racing,False,False,7,9,pitting in
+Spencer Boyd,4192,Chv,12,4,28,85.270,143.966,Young's Motorsports,False,False,30,23,green
+Colby Howard,4344,Chv,91,36,12,85.269,143.968,McAnally Hilgemann Racing,False,False,26,24,restart
+Chandler Smith,4312,Tyt,18,30,2,85.236,144.023,Kyle Busch Motorsports,False,False,12,5,restart
+Derek Kraus,4297,Chv,19,33,13,85.236,144.023,McAnally Hilgemann Racing,False,False,14,12,restart
+Dean Thompson,4414,Chv,40,9,22,85.210,144.067,Niece Motorsports,False,False,33,29,green
+Logan Bearden,4394,Chv,37,34,28,85.203,144.079,AM Racing,False,False,21,28,green
+Will Rodgers,4321,Tyt,33,24,23,85.185,144.110,Reaume Brothers Racing,False,True,34,21,green
+Lawless Alan,4371,Chv,45,46,11,85.149,144.170,Niece Motorsports,False,False,24,11,pitting in
+Matt Jaskol,4381,Tyt,46,10,34,85.081,144.286,G2G Racing,False,False,35,33,green
+Kris Wright,4364,Chv,44,45,16,85.055,144.330,Niece Motorsports,False,False,17,15,restart
+Brad Perez,4421,Tyt,43,6,30,85.037,144.360,Reaume Brothers Racing,False,False,32,20,green
+Timmy Hill,3984,Tyt,56,36,15,85.021,144.388,Hill Motorsports,False,False,25,22,restart
+Matt Crafton,694,Tyt,88,46,13,85.004,144.416,ThorSport Racing,False,False,20,13,pitting in
+Dean Thompson,4414,Chv,40,31,31,84.993,144.435,Niece Motorsports,False,False,33,29,caution
+Matt Jaskol,4381,Tyt,46,29,34,84.981,144.455,G2G Racing,False,False,35,33,caution
+Brad Perez,4421,Tyt,43,38,26,84.970,144.475,Reaume Brothers Racing,False,False,32,20,green
+Will Rodgers,4321,Tyt,33,33,27,84.947,144.514,Reaume Brothers Racing,False,True,34,21,restart
+Brad Perez,4421,Tyt,43,9,27,84.941,144.523,Reaume Brothers Racing,False,False,32,20,green
+Brad Perez,4421,Tyt,43,26,26,84.939,144.527,Reaume Brothers Racing,False,False,32,20,pitting in
+Brad Perez,4421,Tyt,43,37,25,84.891,144.609,Reaume Brothers Racing,False,False,32,20,green
+Brad Perez,4421,Tyt,43,5,30,84.876,144.635,Reaume Brothers Racing,False,False,32,20,green
+Carson Hocevar,4326,Chv,42,30,3,84.843,144.691,Niece Motorsports,False,False,6,8,restart
+Parker Kligerman,3914,Chv,75,23,14,84.834,144.706,Henderson Motorsports,False,False,4,19,restart
+Matt Crafton,694,Tyt,88,12,26,84.821,144.729,ThorSport Racing,False,False,20,13,green
+Alex Bowman,4045,Chv,7,10,14,84.808,144.751,Spire Motorsports,False,True,3,25,green
+Kaz Grala,4191,Chv,02,23,17,84.798,144.767,Young's Motorsports,False,False,18,14,restart
+Matt Jaskol,4381,Tyt,46,2,31,84.785,144.790,G2G Racing,False,False,35,33,"pitting in,pitting in"
+Tanner Gray,4342,Frd,15,23,16,84.760,144.832,Team DGR,False,False,28,17,restart
+Brad Perez,4421,Tyt,43,8,30,84.735,144.876,Reaume Brothers Racing,False,False,32,20,green
+Kaz Grala,4191,Chv,02,45,19,84.724,144.894,Young's Motorsports,False,False,18,14,restart
+Hailie Deegan,4366,Frd,1,24,20,84.722,144.898,Team DGR,False,False,23,34,green
+Christian Eckes,4268,Tyt,98,18,14,84.717,144.906,ThorSport Racing,False,False,8,6,restart
+Taylor Gray,4406,Frd,17,23,24,84.694,144.946,Team DGR,False,False,9,26,restart
+Tyler Ankrum,4296,Tyt,16,1,9,84.650,145.021,Hattori Racing Enterprises,False,False,10,7,start
+Derek Kraus,4297,Chv,19,1,11,84.643,145.032,McAnally Hilgemann Racing,False,False,14,12,start
+Lawless Alan,4371,Chv,45,23,13,84.638,145.041,Niece Motorsports,False,False,24,11,restart
+Will Rodgers,4321,Tyt,33,12,19,84.615,145.080,Reaume Brothers Racing,False,True,34,21,pitting in
+Hailie Deegan,4366,Frd,1,23,15,84.613,145.084,Team DGR,False,False,23,34,restart
+Colby Howard,4344,Chv,91,45,20,84.588,145.127,McAnally Hilgemann Racing,False,False,26,24,restart
+Colby Howard,4344,Chv,91,33,14,84.587,145.129,McAnally Hilgemann Racing,False,False,26,24,restart
+Tyler Ankrum,4296,Tyt,16,36,16,84.586,145.131,Hattori Racing Enterprises,False,False,10,7,restart
+Grant Enfinger,3978,Chv,23,20,19,84.561,145.173,GMS Racing,False,False,16,10,green
+Brad Perez,4421,Tyt,43,18,29,84.545,145.201,Reaume Brothers Racing,False,False,32,20,restart
+Derek Kraus,4297,Chv,19,36,14,84.541,145.207,McAnally Hilgemann Racing,False,False,14,12,restart
+Chase Purdy,4295,Tyt,61,45,18,84.536,145.217,Hattori Racing Enterprises,False,False,22,16,restart
+Tate Fogleman,4271,Tyt,30,45,17,84.513,145.256,On Point Motorsports,False,False,31,18,restart
+Brad Perez,4421,Tyt,43,7,30,84.508,145.264,Reaume Brothers Racing,False,False,32,20,green
+John Hunter Nemechek,4092,Tyt,4,33,16,84.493,145.291,Kyle Busch Motorsports,False,False,11,2,restart
+Tate Fogleman,4271,Tyt,30,46,18,84.483,145.307,On Point Motorsports,False,False,31,18,pitting in
+Derek Kraus,4297,Chv,19,18,16,84.479,145.315,McAnally Hilgemann Racing,False,False,14,12,restart
+Grant Enfinger,3978,Chv,23,33,15,84.460,145.347,GMS Racing,False,False,16,10,restart
+Colby Howard,4344,Chv,91,12,23,84.458,145.350,McAnally Hilgemann Racing,False,False,26,24,green
+Kris Wright,4364,Chv,44,23,18,84.458,145.351,Niece Motorsports,False,False,17,15,restart
+Tanner Gray,4342,Frd,15,45,21,84.451,145.363,Team DGR,False,False,28,17,restart
+Kyle Busch,454,Tyt,51,10,10,84.436,145.389,Kyle Busch Motorsports,False,True,5,3,green
+Brad Perez,4421,Tyt,43,4,30,84.428,145.402,Reaume Brothers Racing,False,False,32,20,green
+Grant Enfinger,3978,Chv,23,12,22,84.407,145.438,GMS Racing,False,False,16,10,green
+Brad Perez,4421,Tyt,43,11,28,84.406,145.440,Reaume Brothers Racing,False,False,32,20,green
+Matt Crafton,694,Tyt,88,25,25,84.404,145.443,ThorSport Racing,False,False,20,13,green
+Stewart Friesen,4205,Tyt,52,30,4,84.362,145.515,Halmar Friesen Racing,False,False,7,9,restart
+Lawless Alan,4371,Chv,45,25,20,84.361,145.517,Niece Motorsports,False,False,24,11,green
+Matt Crafton,694,Tyt,88,10,29,84.351,145.535,ThorSport Racing,False,False,20,13,green
+Derek Kraus,4297,Chv,19,45,15,84.347,145.542,McAnally Hilgemann Racing,False,False,14,12,restart
+Timmy Hill,3984,Tyt,56,1,13,84.327,145.577,Hill Motorsports,False,False,25,22,start
+Will Rodgers,4321,Tyt,33,37,26,84.324,145.581,Reaume Brothers Racing,False,True,34,21,green
+Tanner Gray,4342,Frd,15,1,15,84.317,145.594,Team DGR,False,False,28,17,start
+Grant Enfinger,3978,Chv,23,18,13,84.310,145.605,GMS Racing,False,False,16,10,restart
+Will Rodgers,4321,Tyt,33,38,27,84.295,145.631,Reaume Brothers Racing,False,True,34,21,green
+Brad Perez,4421,Tyt,43,3,32,84.291,145.638,Reaume Brothers Racing,False,False,32,20,green
+Austin Wayne Self,4189,Chv,22,33,20,84.290,145.640,AM Racing,False,False,15,27,restart
+Matt Jaskol,4381,Tyt,46,30,33,84.287,145.645,G2G Racing,False,False,35,33,restart
+Jack Wood,4391,Chv,24,23,20,84.277,145.662,GMS Racing,False,False,27,32,restart
+Hailie Deegan,4366,Frd,1,18,15,84.255,145.700,Team DGR,False,False,23,34,restart
+Colby Howard,4344,Chv,91,23,19,84.214,145.771,McAnally Hilgemann Racing,False,False,26,24,restart
+Chandler Smith,4312,Tyt,18,1,12,84.212,145.775,Kyle Busch Motorsports,False,False,12,5,start
+Brad Perez,4421,Tyt,43,2,32,84.170,145.847,Reaume Brothers Racing,False,False,32,20,green
+John Hunter Nemechek,4092,Tyt,4,1,16,84.153,145.877,Kyle Busch Motorsports,False,False,11,2,start
+Matt DiBenedetto,3916,Chv,25,18,18,84.144,145.893,Rackley W.A.R.,False,False,36,31,restart
+Austin Wayne Self,4189,Chv,22,14,32,84.137,145.905,AM Racing,False,False,15,27,caution
+Kris Wright,4364,Chv,44,33,23,84.121,145.933,Niece Motorsports,False,False,17,15,restart
+Grant Enfinger,3978,Chv,23,1,14,84.097,145.975,GMS Racing,False,False,16,10,start
+Matt Jaskol,4381,Tyt,46,16,34,84.093,145.982,G2G Racing,False,False,35,33,caution
+Tyler Ankrum,4296,Tyt,16,33,18,84.091,145.984,Hattori Racing Enterprises,False,False,10,7,restart
+John Hunter Nemechek,4092,Tyt,4,40,5,84.083,145.999,Kyle Busch Motorsports,False,False,11,2,green
+Chase Purdy,4295,Tyt,61,33,17,84.057,146.043,Hattori Racing Enterprises,False,False,22,16,restart
+Zane Smith,4272,Frd,38,40,6,84.011,146.124,Front Row Motorsports,False,False,2,1,green
+Kris Wright,4364,Chv,44,36,18,83.995,146.151,Niece Motorsports,False,False,17,15,restart
+Lawless Alan,4371,Chv,45,36,17,83.985,146.169,Niece Motorsports,False,False,24,11,restart
+Kaz Grala,4191,Chv,02,11,27,83.936,146.255,Young's Motorsports,False,False,18,14,green
+Tanner Gray,4342,Frd,15,10,24,83.914,146.292,Team DGR,False,False,28,17,green
+Tyler Ankrum,4296,Tyt,16,23,22,83.902,146.314,Hattori Racing Enterprises,False,False,10,7,restart
+Stewart Friesen,4205,Tyt,52,40,3,83.893,146.329,Halmar Friesen Racing,False,False,7,9,green
+Dean Thompson,4414,Chv,40,12,21,83.893,146.330,Niece Motorsports,False,False,33,29,pitting in
+Parker Kligerman,3914,Chv,75,30,5,83.890,146.334,Henderson Motorsports,False,False,4,19,restart
+Colby Howard,4344,Chv,91,18,17,83.886,146.341,McAnally Hilgemann Racing,False,False,26,24,restart
+Jack Wood,4391,Chv,24,11,29,83.874,146.362,GMS Racing,False,False,27,32,green
+Taylor Gray,4406,Frd,17,18,23,83.835,146.430,Team DGR,False,False,9,26,restart
+Lawless Alan,4371,Chv,45,33,21,83.822,146.453,Niece Motorsports,False,False,24,11,restart
+Timmy Hill,3984,Tyt,56,33,22,83.809,146.476,Hill Motorsports,False,False,25,22,restart
+Matt Jaskol,4381,Tyt,46,28,34,83.800,146.491,G2G Racing,False,False,35,33,caution
+Alex Bowman,4045,Chv,7,40,2,83.796,146.499,Spire Motorsports,False,True,3,25,green
+Colby Howard,4344,Chv,91,40,11,83.793,146.504,McAnally Hilgemann Racing,False,False,26,24,green
+Logan Bearden,4394,Chv,37,28,31,83.789,146.511,AM Racing,False,False,21,28,caution
+Matt Crafton,694,Tyt,88,23,26,83.746,146.586,ThorSport Racing,False,False,20,13,restart
+Chase Purdy,4295,Tyt,61,12,25,83.742,146.593,Hattori Racing Enterprises,False,False,22,16,green
+Lawless Alan,4371,Chv,45,40,13,83.736,146.604,Niece Motorsports,False,False,24,11,green
+Kaz Grala,4191,Chv,02,30,7,83.735,146.606,Young's Motorsports,False,False,18,14,restart
+Timmy Hill,3984,Tyt,56,18,19,83.726,146.621,Hill Motorsports,False,False,25,22,restart
+Kris Wright,4364,Chv,44,18,20,83.707,146.654,Niece Motorsports,False,False,17,15,restart
+Ty Majeski,4235,Tyt,66,38,30,83.706,146.656,ThorSport Racing,False,False,19,30,green
+Christian Eckes,4268,Tyt,98,30,6,83.693,146.679,ThorSport Racing,False,False,8,6,restart
+Carson Hocevar,4326,Chv,42,10,16,83.662,146.734,Niece Motorsports,False,False,6,8,green
+Brad Perez,4421,Tyt,43,46,20,83.633,146.785,Reaume Brothers Racing,False,False,32,20,pitting in
+Matt Crafton,694,Tyt,88,40,12,83.615,146.816,ThorSport Racing,False,False,20,13,green
+Tanner Gray,4342,Frd,15,12,24,83.599,146.843,Team DGR,False,False,28,17,green
+Spencer Boyd,4192,Chv,12,33,25,83.592,146.856,Young's Motorsports,False,False,30,23,restart
+Tate Fogleman,4271,Tyt,30,23,21,83.558,146.916,On Point Motorsports,False,False,31,18,restart
+Will Rodgers,4321,Tyt,33,23,23,83.554,146.923,Reaume Brothers Racing,False,True,34,21,restart
+Parker Kligerman,3914,Chv,75,40,4,83.489,147.037,Henderson Motorsports,False,False,4,19,green
+Grant Enfinger,3978,Chv,23,10,22,83.482,147.049,GMS Racing,False,False,16,10,green
+Ben Rhodes,4107,Tyt,99,40,7,83.482,147.049,ThorSport Racing,False,False,13,4,green
+Taylor Gray,4406,Frd,17,33,19,83.429,147.143,Team DGR,False,False,9,26,pitting in
+Kaz Grala,4191,Chv,02,1,20,83.411,147.175,Young's Motorsports,False,False,18,14,start
+Kyle Busch,454,Tyt,51,40,1,83.405,147.186,Kyle Busch Motorsports,False,True,5,3,green
+Brad Perez,4421,Tyt,43,10,27,83.396,147.202,Reaume Brothers Racing,False,False,32,20,green
+Chase Purdy,4295,Tyt,61,10,26,83.352,147.279,Hattori Racing Enterprises,False,False,22,16,green
+Matt DiBenedetto,3916,Chv,25,1,19,83.278,147.410,Rackley W.A.R.,False,False,36,31,start
+Brad Perez,4421,Tyt,43,33,26,83.277,147.411,Reaume Brothers Racing,False,False,32,20,restart
+Tate Fogleman,4271,Tyt,30,33,24,83.275,147.416,On Point Motorsports,False,False,31,18,restart
+Will Rodgers,4321,Tyt,33,18,21,83.268,147.427,Reaume Brothers Racing,False,True,34,21,restart
+Dean Thompson,4414,Chv,40,40,29,83.234,147.487,Niece Motorsports,False,False,33,29,pitting in
+Colby Howard,4344,Chv,91,30,8,83.215,147.521,McAnally Hilgemann Racing,False,False,26,24,restart
+Chase Purdy,4295,Tyt,61,24,29,83.189,147.568,Hattori Racing Enterprises,False,False,22,16,green
+Spencer Boyd,4192,Chv,12,12,20,83.171,147.600,Young's Motorsports,False,False,30,23,pitting in
+Chase Purdy,4295,Tyt,61,1,18,83.158,147.622,Hattori Racing Enterprises,False,False,22,16,start
+Matt Jaskol,4381,Tyt,46,15,34,83.140,147.655,G2G Racing,False,False,35,33,restart
+Timmy Hill,3984,Tyt,56,45,22,83.131,147.671,Hill Motorsports,False,False,25,22,restart
+Kaz Grala,4191,Chv,02,40,8,83.101,147.724,Young's Motorsports,False,False,18,14,green
+Alex Bowman,4045,Chv,7,30,9,83.087,147.749,Spire Motorsports,False,True,3,25,restart
+Hailie Deegan,4366,Frd,1,1,17,83.072,147.775,Team DGR,False,False,23,34,start
+Jack Wood,4391,Chv,24,1,24,83.054,147.807,GMS Racing,False,False,27,32,start
+Austin Wayne Self,4189,Chv,22,22,30,83.033,147.844,AM Racing,False,False,15,27,caution
+Austin Wayne Self,4189,Chv,22,6,32,82.988,147.925,AM Racing,False,False,15,27,green
+Logan Bearden,4394,Chv,37,1,22,82.967,147.963,AM Racing,False,False,21,28,start
+Ty Majeski,4235,Tyt,66,19,33,82.935,148.020,ThorSport Racing,False,False,19,30,green
+Dean Thompson,4414,Chv,40,27,32,82.889,148.102,Niece Motorsports,False,False,33,29,green
+Chase Purdy,4295,Tyt,61,36,19,82.883,148.113,Hattori Racing Enterprises,False,False,22,16,restart
+Lawless Alan,4371,Chv,45,18,22,82.874,148.128,Niece Motorsports,False,False,24,11,restart
+Matt Jaskol,4381,Tyt,46,11,34,82.837,148.195,G2G Racing,False,False,35,33,pitting in
+Ty Majeski,4235,Tyt,66,17,33,82.813,148.237,ThorSport Racing,False,False,19,30,caution
+Will Rodgers,4321,Tyt,33,46,21,82.698,148.444,Reaume Brothers Racing,False,True,34,21,pitting in
+Carson Hocevar,4326,Chv,42,40,10,82.697,148.445,Niece Motorsports,False,False,6,8,green
+Grant Enfinger,3978,Chv,23,36,20,82.681,148.475,GMS Racing,False,False,16,10,restart
+Colby Howard,4344,Chv,91,1,21,82.531,148.744,McAnally Hilgemann Racing,False,False,26,24,start
+Spencer Boyd,4192,Chv,12,23,25,82.501,148.799,Young's Motorsports,False,False,30,23,restart
+Tate Fogleman,4271,Tyt,30,36,22,82.498,148.803,On Point Motorsports,False,False,31,18,restart
+Will Rodgers,4321,Tyt,33,45,24,82.479,148.838,Reaume Brothers Racing,False,True,34,21,restart
+Taylor Gray,4406,Frd,17,36,25,82.467,148.859,Team DGR,False,False,9,26,restart
+Dean Thompson,4414,Chv,40,39,29,82.466,148.861,Niece Motorsports,False,False,33,29,green
+Alex Bowman,4045,Chv,7,26,27,82.440,148.908,Spire Motorsports,False,True,3,25,green
+Will Rodgers,4321,Tyt,33,36,24,82.397,148.986,Reaume Brothers Racing,False,True,34,21,restart
+Chandler Smith,4312,Tyt,18,40,9,82.366,149.042,Kyle Busch Motorsports,False,False,12,5,pitting in
+Colby Howard,4344,Chv,91,10,23,82.340,149.090,McAnally Hilgemann Racing,False,False,26,24,green
+Spencer Boyd,4192,Chv,12,45,23,82.328,149.111,Young's Motorsports,False,False,30,23,restart
+Brad Perez,4421,Tyt,43,45,25,82.323,149.120,Reaume Brothers Racing,False,False,32,20,restart
+Taylor Gray,4406,Frd,17,30,10,82.303,149.157,Team DGR,False,False,9,26,restart
+Tanner Gray,4342,Frd,15,36,21,82.212,149.322,Team DGR,False,False,28,17,restart
+Austin Wayne Self,4189,Chv,22,16,30,82.190,149.362,AM Racing,False,False,15,27,caution
+Lawless Alan,4371,Chv,45,20,24,82.182,149.375,Niece Motorsports,False,False,24,11,green
+Hailie Deegan,4366,Frd,1,7,29,82.160,149.416,Team DGR,False,False,23,34,green
+Matt Crafton,694,Tyt,88,22,29,82.160,149.416,ThorSport Racing,False,False,20,13,caution
+Logan Bearden,4394,Chv,37,19,31,82.144,149.444,AM Racing,False,False,21,28,green
+Zane Smith,4272,Frd,38,30,11,82.113,149.501,Front Row Motorsports,False,False,2,1,restart
+Logan Bearden,4394,Chv,37,30,30,82.047,149.622,AM Racing,False,False,21,28,restart
+Blaine Perkins,4376,Chv,9,1,26,82.045,149.626,CR7 Motorsports,False,False,29,35,start
+Spencer Boyd,4192,Chv,12,36,23,82.043,149.629,Young's Motorsports,False,False,30,23,restart
+Kris Wright,4364,Chv,44,1,25,82.035,149.644,Niece Motorsports,False,False,17,15,start
+Matt Jaskol,4381,Tyt,46,17,34,82.025,149.662,G2G Racing,False,False,35,33,pitting in
+Spencer Boyd,4192,Chv,12,18,25,82.003,149.702,Young's Motorsports,False,False,30,23,restart
+Parker Kligerman,3914,Chv,75,10,3,81.989,149.728,Henderson Motorsports,False,False,4,19,pitting out
+Logan Bearden,4394,Chv,37,33,28,81.945,149.807,AM Racing,False,False,21,28,restart
+Tyler Ankrum,4296,Tyt,16,40,15,81.934,149.827,Hattori Racing Enterprises,False,False,10,7,green
+Logan Bearden,4394,Chv,37,14,33,81.873,149.940,AM Racing,False,False,21,28,caution
+Ty Majeski,4235,Tyt,66,12,28,81.866,149.952,ThorSport Racing,False,False,19,30,pitting in
+Matt Jaskol,4381,Tyt,46,27,34,81.841,149.999,G2G Racing,False,False,35,33,green
+Logan Bearden,4394,Chv,37,7,33,81.833,150.012,AM Racing,False,False,21,28,green
+Brad Perez,4421,Tyt,43,36,26,81.830,150.019,Reaume Brothers Racing,False,False,32,20,restart
+Tate Fogleman,4271,Tyt,30,18,26,81.797,150.078,On Point Motorsports,False,False,31,18,restart
+Jack Wood,4391,Chv,24,18,24,81.714,150.232,GMS Racing,False,False,27,32,pitting in
+Timmy Hill,3984,Tyt,56,38,23,81.696,150.264,Hill Motorsports,False,False,25,22,green
+Dean Thompson,4414,Chv,40,30,31,81.679,150.296,Niece Motorsports,False,False,33,29,restart
+Logan Bearden,4394,Chv,37,3,30,81.678,150.297,AM Racing,False,False,21,28,pitting in
+Matt Jaskol,4381,Tyt,46,24,34,81.585,150.468,G2G Racing,False,False,35,33,green
+Matt Jaskol,4381,Tyt,46,9,34,81.536,150.560,G2G Racing,False,False,35,33,green
+Austin Wayne Self,4189,Chv,22,2,35,81.477,150.668,AM Racing,False,False,15,27,green
+Tate Fogleman,4271,Tyt,30,1,28,81.386,150.837,On Point Motorsports,False,False,31,18,start
+Matt DiBenedetto,3916,Chv,25,30,13,81.357,150.890,Rackley W.A.R.,False,False,36,31,restart
+Tanner Gray,4342,Frd,15,30,12,81.346,150.910,Team DGR,False,False,28,17,restart
+Will Rodgers,4321,Tyt,33,1,29,81.318,150.962,Reaume Brothers Racing,False,True,34,21,start
+Will Rodgers,4321,Tyt,33,40,25,81.318,150.963,Reaume Brothers Racing,False,True,34,21,pitting in
+John Hunter Nemechek,4092,Tyt,4,9,11,81.260,151.070,Kyle Busch Motorsports,False,False,11,2,pitting out
+Taylor Gray,4406,Frd,17,1,23,81.252,151.085,Team DGR,False,False,9,26,start
+Alex Bowman,4045,Chv,7,25,27,81.244,151.101,Spire Motorsports,False,True,3,25,green
+Dean Thompson,4414,Chv,40,34,29,81.219,151.146,Niece Motorsports,False,False,33,29,green
+Brad Perez,4421,Tyt,43,23,27,81.190,151.201,Reaume Brothers Racing,False,False,32,20,restart
+Lawless Alan,4371,Chv,45,1,30,81.128,151.317,Niece Motorsports,False,False,24,11,start
+Ben Rhodes,4107,Tyt,99,30,14,81.090,151.388,ThorSport Racing,False,False,13,4,restart
+Kaz Grala,4191,Chv,02,9,17,81.081,151.405,Young's Motorsports,False,False,18,14,pitting out
+Will Rodgers,4321,Tyt,33,32,28,81.032,151.495,Reaume Brothers Racing,False,True,34,21,caution
+Matt Jaskol,4381,Tyt,46,14,34,80.951,151.647,G2G Racing,False,False,35,33,caution
+Austin Wayne Self,4189,Chv,22,20,30,80.935,151.678,AM Racing,False,False,15,27,green
+Logan Bearden,4394,Chv,37,37,28,80.901,151.741,AM Racing,False,False,21,28,green
+Chase Purdy,4295,Tyt,61,40,16,80.873,151.794,Hattori Racing Enterprises,False,False,22,16,green
+Spencer Boyd,4192,Chv,12,1,27,80.873,151.794,Young's Motorsports,False,False,30,23,start
+Dean Thompson,4414,Chv,40,1,31,80.822,151.890,Niece Motorsports,False,False,33,29,start
+Hailie Deegan,4366,Frd,1,11,31,80.785,151.959,Team DGR,False,False,23,34,green
+Ty Majeski,4235,Tyt,66,23,33,80.780,151.968,ThorSport Racing,False,False,19,30,restart
+Parker Kligerman,3914,Chv,75,46,19,80.768,151.990,Henderson Motorsports,False,False,4,19,green
+Brad Perez,4421,Tyt,43,40,24,80.754,152.017,Reaume Brothers Racing,False,False,32,20,pitting in
+Tanner Gray,4342,Frd,15,40,17,80.701,152.117,Team DGR,False,False,28,17,green
+Chase Purdy,4295,Tyt,61,30,15,80.635,152.242,Hattori Racing Enterprises,False,False,22,16,restart
+Chase Purdy,4295,Tyt,61,20,21,80.602,152.304,Hattori Racing Enterprises,False,False,22,16,pitting in
+Austin Wayne Self,4189,Chv,22,40,26,80.581,152.344,AM Racing,False,False,15,27,green
+Spencer Boyd,4192,Chv,12,40,22,80.577,152.351,Young's Motorsports,False,False,30,23,green
+Grant Enfinger,3978,Chv,23,40,21,80.552,152.398,GMS Racing,False,False,16,10,pitting in
+Matt Jaskol,4381,Tyt,46,1,32,80.537,152.426,G2G Racing,False,False,35,33,start
+Dean Thompson,4414,Chv,40,17,32,80.441,152.609,Niece Motorsports,False,False,33,29,caution
+Timmy Hill,3984,Tyt,56,46,22,80.376,152.732,Hill Motorsports,False,False,25,22,pitting in
+Tate Fogleman,4271,Tyt,30,30,16,80.345,152.791,On Point Motorsports,False,False,31,18,restart
+Taylor Gray,4406,Frd,17,40,18,80.344,152.793,Team DGR,False,False,9,26,green
+Brad Perez,4421,Tyt,43,17,29,80.239,152.993,Reaume Brothers Racing,False,False,32,20,caution
+Brad Perez,4421,Tyt,43,1,33,80.055,153.344,Reaume Brothers Racing,False,False,32,20,start
+Derek Kraus,4297,Chv,19,30,17,80.000,153.450,McAnally Hilgemann Racing,False,False,14,12,restart
+Chandler Smith,4312,Tyt,18,9,13,79.993,153.463,Kyle Busch Motorsports,False,False,12,5,pitting out
+Chase Purdy,4295,Tyt,61,27,17,79.990,153.469,Hattori Racing Enterprises,False,False,22,16,green
+Tate Fogleman,4271,Tyt,30,40,20,79.957,153.533,On Point Motorsports,False,False,31,18,green
+Christian Eckes,4268,Tyt,98,40,14,79.910,153.622,ThorSport Racing,False,False,8,6,pitting in
+Spencer Boyd,4192,Chv,12,46,23,79.897,153.648,Young's Motorsports,False,False,30,23,pitting in
+Jack Wood,4391,Chv,24,9,29,79.753,153.926,GMS Racing,False,False,27,32,green
+Matt Crafton,694,Tyt,88,30,18,79.634,154.155,ThorSport Racing,False,False,20,13,restart
+Hailie Deegan,4366,Frd,1,6,25,79.319,154.767,Team DGR,False,False,23,34,pitting out
+John Hunter Nemechek,4092,Tyt,4,25,28,79.261,154.880,Kyle Busch Motorsports,False,False,11,2,green
+Matt Crafton,694,Tyt,88,28,30,79.192,155.016,ThorSport Racing,False,False,20,13,caution
+Grant Enfinger,3978,Chv,23,30,19,79.034,155.325,GMS Racing,False,False,16,10,restart
+Jack Wood,4391,Chv,24,20,28,78.879,155.630,GMS Racing,False,False,27,32,pitting in
+Tyler Ankrum,4296,Tyt,16,30,20,78.608,156.168,Hattori Racing Enterprises,False,False,10,7,restart
+Kaz Grala,4191,Chv,02,12,27,78.445,156.492,Young's Motorsports,False,False,18,14,green
+Jack Wood,4391,Chv,24,12,30,78.419,156.543,GMS Racing,False,False,27,32,green
+Austin Wayne Self,4189,Chv,22,36,27,78.411,156.559,AM Racing,False,False,15,27,restart
+Kris Wright,4364,Chv,44,40,19,78.279,156.824,Niece Motorsports,False,False,17,15,green
+Hailie Deegan,4366,Frd,1,10,31,78.250,156.881,Team DGR,False,False,23,34,green
+John Hunter Nemechek,4092,Tyt,4,30,21,78.246,156.889,Kyle Busch Motorsports,False,False,11,2,restart
+Taylor Gray,4406,Frd,17,45,26,78.153,157.076,Team DGR,False,False,9,26,restart
+Timmy Hill,3984,Tyt,56,42,27,78.077,157.229,Hill Motorsports,False,False,25,22,pitting in
+Brad Perez,4421,Tyt,43,12,29,77.979,157.427,Reaume Brothers Racing,False,False,32,20,pitting in
+Kyle Busch,454,Tyt,51,15,1,77.955,157.476,Kyle Busch Motorsports,False,True,5,3,restart
+Matt Crafton,694,Tyt,88,21,29,77.835,157.719,ThorSport Racing,False,False,20,13,green
+Lawless Alan,4371,Chv,45,30,22,77.822,157.744,Niece Motorsports,False,False,24,11,restart
+Colby Howard,4344,Chv,91,46,24,77.763,157.865,McAnally Hilgemann Racing,False,False,26,24,pitting in
+Logan Bearden,4394,Chv,37,11,33,77.740,157.910,AM Racing,False,False,21,28,pitting in
+Parker Kligerman,3914,Chv,75,15,2,77.701,157.990,Henderson Motorsports,False,False,4,19,restart
+Hailie Deegan,4366,Frd,1,12,31,77.675,158.044,Team DGR,False,False,23,34,green
+Kaz Grala,4191,Chv,02,18,27,77.562,158.273,Young's Motorsports,False,False,18,14,restart
+Timmy Hill,3984,Tyt,56,39,26,77.334,158.741,Hill Motorsports,False,False,25,22,green
+Alex Bowman,4045,Chv,7,15,3,77.208,158.999,Spire Motorsports,False,True,3,25,restart
+John Hunter Nemechek,4092,Tyt,4,26,28,77.102,159.217,Kyle Busch Motorsports,False,False,11,2,pitting in
+Ty Majeski,4235,Tyt,66,33,30,77.010,159.407,ThorSport Racing,False,False,19,30,restart
+Spencer Boyd,4192,Chv,12,30,23,77.007,159.414,Young's Motorsports,False,False,30,23,restart
+Carson Hocevar,4326,Chv,42,15,4,76.941,159.550,Niece Motorsports,False,False,6,8,restart
+Austin Wayne Self,4189,Chv,22,30,25,76.482,160.509,AM Racing,False,False,15,27,restart
+John Hunter Nemechek,4092,Tyt,4,15,5,76.436,160.606,Kyle Busch Motorsports,False,False,11,2,restart
+Timmy Hill,3984,Tyt,56,30,24,76.414,160.652,Hill Motorsports,False,False,25,22,restart
+Chandler Smith,4312,Tyt,18,15,6,76.218,161.065,Kyle Busch Motorsports,False,False,12,5,restart
+Tanner Gray,4342,Frd,15,18,28,76.177,161.150,Team DGR,False,False,28,17,restart
+Matt Crafton,694,Tyt,88,15,7,76.177,161.151,ThorSport Racing,False,False,20,13,restart
+Will Rodgers,4321,Tyt,33,30,26,76.117,161.279,Reaume Brothers Racing,False,True,34,21,pitting in
+Austin Wayne Self,4189,Chv,22,39,27,76.009,161.507,AM Racing,False,False,15,27,pitting out
+Zane Smith,4272,Frd,38,15,12,75.854,161.838,Front Row Motorsports,False,False,2,1,restart
+Chase Purdy,4295,Tyt,61,22,28,75.847,161.852,Hattori Racing Enterprises,False,False,22,16,pitting in
+Logan Bearden,4394,Chv,37,26,31,75.839,161.870,AM Racing,False,False,21,28,green
+Kaz Grala,4191,Chv,02,15,11,75.794,161.966,Young's Motorsports,False,False,18,14,restart
+Brad Perez,4421,Tyt,43,30,27,75.769,162.019,Reaume Brothers Racing,False,False,32,20,restart
+Chase Purdy,4295,Tyt,61,15,8,75.744,162.073,Hattori Racing Enterprises,False,False,22,16,restart
+Tanner Gray,4342,Frd,15,15,9,75.730,162.103,Team DGR,False,False,28,17,restart
+Grant Enfinger,3978,Chv,23,15,10,75.641,162.294,GMS Racing,False,False,16,10,restart
+Chase Purdy,4295,Tyt,61,26,29,75.562,162.462,Hattori Racing Enterprises,False,False,22,16,green
+Matt Crafton,694,Tyt,88,1,34,75.437,162.731,ThorSport Racing,False,False,20,13,pitting out
+Alex Bowman,4045,Chv,7,24,27,75.397,162.819,Spire Motorsports,False,True,3,25,pitting out
+Timmy Hill,3984,Tyt,56,40,27,75.351,162.918,Hill Motorsports,False,False,25,22,pitting in
+Chandler Smith,4312,Tyt,18,10,21,75.077,163.512,Kyle Busch Motorsports,False,False,12,5,green
+Dean Thompson,4414,Chv,40,24,32,75.034,163.605,Niece Motorsports,False,False,33,29,green
+Stewart Friesen,4205,Tyt,52,15,13,74.998,163.685,Halmar Friesen Racing,False,False,7,9,restart
+Will Rodgers,4321,Tyt,33,28,29,74.955,163.778,Reaume Brothers Racing,False,True,34,21,caution
+Logan Bearden,4394,Chv,37,38,28,74.821,164.072,AM Racing,False,False,21,28,green
+Tyler Ankrum,4296,Tyt,16,15,15,74.610,164.535,Hattori Racing Enterprises,False,False,10,7,restart
+Hailie Deegan,4366,Frd,1,15,14,74.540,164.689,Team DGR,False,False,23,34,restart
+Christian Eckes,4268,Tyt,98,15,16,74.493,164.795,ThorSport Racing,False,False,8,6,restart
+Derek Kraus,4297,Chv,19,40,23,74.143,165.573,McAnally Hilgemann Racing,False,False,14,12,pitting in
+Colby Howard,4344,Chv,91,15,17,74.134,165.591,McAnally Hilgemann Racing,False,False,26,24,restart
+Ben Rhodes,4107,Tyt,99,15,18,74.130,165.601,ThorSport Racing,False,False,13,4,restart
+Austin Wayne Self,4189,Chv,22,26,30,74.087,165.696,AM Racing,False,False,15,27,pitting in
+Jack Wood,4391,Chv,24,30,28,73.987,165.921,GMS Racing,False,False,27,32,pitting in
+Alex Bowman,4045,Chv,7,46,25,73.634,166.717,Spire Motorsports,False,True,3,25,green
+Derek Kraus,4297,Chv,19,15,19,73.557,166.890,McAnally Hilgemann Racing,False,False,14,12,restart
+Matt Jaskol,4381,Tyt,46,21,34,73.227,167.644,G2G Racing,False,False,35,33,green
+John Hunter Nemechek,4092,Tyt,4,10,20,73.195,167.716,Kyle Busch Motorsports,False,False,11,2,green
+John Hunter Nemechek,4092,Tyt,4,23,28,73.054,168.041,Kyle Busch Motorsports,False,False,11,2,pitting out
+Parker Kligerman,3914,Chv,75,11,11,72.905,168.384,Henderson Motorsports,False,False,4,19,green
+Lawless Alan,4371,Chv,45,15,21,72.740,168.765,Niece Motorsports,False,False,24,11,restart
+Jack Wood,4391,Chv,24,15,20,72.689,168.883,GMS Racing,False,False,27,32,restart
+Austin Wayne Self,4189,Chv,22,19,30,72.550,169.208,AM Racing,False,False,15,27,green
+Timmy Hill,3984,Tyt,56,15,22,72.316,169.756,Hill Motorsports,False,False,25,22,restart
+Logan Bearden,4394,Chv,37,42,28,72.239,169.937,AM Racing,False,False,21,28,pitting out
+Ty Majeski,4235,Tyt,66,15,23,72.075,170.322,ThorSport Racing,False,False,19,30,pitting in
+Kyle Busch,454,Tyt,51,9,10,72.000,170.500,Kyle Busch Motorsports,False,True,5,3,pitting out
+Matt DiBenedetto,3916,Chv,25,15,24,71.982,170.542,Rackley W.A.R.,False,False,36,31,restart
+Taylor Gray,4406,Frd,17,15,26,71.796,170.985,Team DGR,False,False,9,26,pitting in
+Ty Majeski,4235,Tyt,66,31,32,71.735,171.129,ThorSport Racing,False,False,19,30,caution
+Jack Wood,4391,Chv,24,8,29,71.598,171.458,GMS Racing,False,False,27,32,pitting out
+Kris Wright,4364,Chv,44,15,25,71.561,171.547,Niece Motorsports,False,False,17,15,restart
+Matt Jaskol,4381,Tyt,46,5,34,71.514,171.659,G2G Racing,False,False,35,33,green
+Grant Enfinger,3978,Chv,23,9,23,71.511,171.667,GMS Racing,False,False,16,10,pitting out
+Tate Fogleman,4271,Tyt,30,15,27,71.414,171.899,On Point Motorsports,False,False,31,18,restart
+Will Rodgers,4321,Tyt,33,15,29,71.345,172.066,Reaume Brothers Racing,False,True,34,21,restart
+Spencer Boyd,4192,Chv,12,15,28,71.264,172.261,Young's Motorsports,False,False,30,23,restart
+Matt Jaskol,4381,Tyt,46,6,34,71.085,172.695,G2G Racing,False,False,35,33,pitting in
+Alex Bowman,4045,Chv,7,9,12,71.069,172.734,Spire Motorsports,False,True,3,25,pitting out
+Austin Wayne Self,4189,Chv,22,11,32,70.894,173.161,AM Racing,False,False,15,27,green
+Carson Hocevar,4326,Chv,42,9,19,70.701,173.632,Niece Motorsports,False,False,6,8,pitting out
+Austin Wayne Self,4189,Chv,22,12,32,70.586,173.915,AM Racing,False,False,15,27,green
+Colby Howard,4344,Chv,91,9,24,70.010,175.347,McAnally Hilgemann Racing,False,False,26,24,pitting out
+John Hunter Nemechek,4092,Tyt,4,24,28,69.887,175.654,Kyle Busch Motorsports,False,False,11,2,green
+Hailie Deegan,4366,Frd,1,9,30,69.842,175.769,Team DGR,False,False,23,34,pitting out
+Brad Perez,4421,Tyt,43,15,30,69.714,176.091,Reaume Brothers Racing,False,False,32,20,pitting in
+Kaz Grala,4191,Chv,02,10,25,69.698,176.131,Young's Motorsports,False,False,18,14,green
+Matt Crafton,694,Tyt,88,9,28,69.482,176.679,ThorSport Racing,False,False,20,13,pitting out
+Kris Wright,4364,Chv,44,30,29,68.959,178.019,Niece Motorsports,False,False,17,15,pitting in
+Tanner Gray,4342,Frd,15,9,25,68.952,178.037,Team DGR,False,False,28,17,pitting out
+Austin Wayne Self,4189,Chv,22,13,32,67.367,182.225,AM Racing,False,False,15,27,green
+Chase Purdy,4295,Tyt,61,9,26,66.742,183.931,Hattori Racing Enterprises,False,False,22,16,pitting out
+Austin Wayne Self,4189,Chv,22,21,30,66.394,184.897,AM Racing,False,False,15,27,green
+Kris Wright,4364,Chv,44,32,27,65.982,186.052,Niece Motorsports,False,False,17,15,caution
+Austin Wayne Self,4189,Chv,22,10,32,65.981,186.054,AM Racing,False,False,15,27,pitting out
+Logan Bearden,4394,Chv,37,29,31,65.834,186.468,AM Racing,False,False,21,28,caution
+Logan Bearden,4394,Chv,37,41,28,65.657,186.971,AM Racing,False,False,21,28,pitting in
+Logan Bearden,4394,Chv,37,40,28,64.467,190.422,AM Racing,False,False,21,28,green
+Matt Jaskol,4381,Tyt,46,4,34,63.902,192.106,G2G Racing,False,False,35,33,pitting out
+Austin Wayne Self,4189,Chv,22,45,27,63.092,194.572,AM Racing,False,False,15,27,pitting in
+Logan Bearden,4394,Chv,37,9,33,62.978,194.925,AM Racing,False,False,21,28,green
+Austin Wayne Self,4189,Chv,22,27,28,62.702,195.784,AM Racing,False,False,15,27,pitting out
+Taylor Gray,4406,Frd,17,46,26,61.867,198.426,Team DGR,False,False,9,26,green
+Logan Bearden,4394,Chv,37,5,32,61.472,199.702,AM Racing,False,False,21,28,"pitting in,pitting out"
+Ty Majeski,4235,Tyt,66,20,33,60.833,201.799,ThorSport Racing,False,False,19,30,pitting in
+Logan Bearden,4394,Chv,37,27,31,60.763,202.030,AM Racing,False,False,21,28,green
+Logan Bearden,4394,Chv,37,4,31,60.547,202.752,AM Racing,False,False,21,28,"pitting in,pitting out"
+Hailie Deegan,4366,Frd,1,13,16,60.529,202.813,Team DGR,False,False,23,34,green
+Timmy Hill,3984,Tyt,56,44,27,60.005,204.583,Hill Motorsports,False,False,25,22,caution
+Jack Wood,4391,Chv,24,19,29,59.830,205.180,GMS Racing,False,False,27,32,pitting out
+Jack Wood,4391,Chv,24,21,25,59.779,205.357,GMS Racing,False,False,27,32,pitting out
+Austin Wayne Self,4189,Chv,22,15,31,59.728,205.533,AM Racing,False,False,15,27,restart
+Ty Majeski,4235,Tyt,66,34,30,59.352,206.834,ThorSport Racing,False,False,19,30,green
+Austin Wayne Self,4189,Chv,22,28,26,58.400,210.207,AM Racing,False,False,15,27,caution
+John Hunter Nemechek,4092,Tyt,4,27,19,58.285,210.619,Kyle Busch Motorsports,False,False,11,2,"pitting in,pitting out"
+Brad Perez,4421,Tyt,43,42,25,57.543,213.335,Reaume Brothers Racing,False,False,32,20,caution
+Will Rodgers,4321,Tyt,33,22,24,57.307,214.215,Reaume Brothers Racing,False,True,34,21,caution
+Dean Thompson,4414,Chv,40,16,32,57.056,215.156,Niece Motorsports,False,False,33,29,caution
+Logan Bearden,4394,Chv,37,18,31,56.968,215.489,AM Racing,False,False,21,28,restart
+Colby Howard,4344,Chv,91,44,25,55.974,219.315,McAnally Hilgemann Racing,False,False,26,24,caution
+Matt Jaskol,4381,Tyt,46,13,34,55.888,219.652,G2G Racing,False,False,35,33,green
+Spencer Boyd,4192,Chv,12,22,23,55.855,219.782,Young's Motorsports,False,False,30,23,caution
+Kris Wright,4364,Chv,44,44,23,55.631,220.669,Niece Motorsports,False,False,17,15,caution
+Austin Wayne Self,4189,Chv,22,41,21,55.623,220.699,AM Racing,False,False,15,27,caution
+Will Rodgers,4321,Tyt,33,42,26,55.524,221.092,Reaume Brothers Racing,False,True,34,21,caution
+Jack Wood,4391,Chv,24,22,22,55.444,221.411,GMS Racing,False,False,27,32,caution
+Kaz Grala,4191,Chv,02,44,26,54.680,224.505,Young's Motorsports,False,False,18,14,caution
+Matt Crafton,694,Tyt,88,29,23,54.321,225.992,ThorSport Racing,False,False,20,13,caution
+Tate Fogleman,4271,Tyt,30,22,20,54.057,227.094,On Point Motorsports,False,False,31,18,caution
+Tanner Gray,4342,Frd,15,22,18,53.924,227.654,Team DGR,False,False,28,17,caution
+Derek Kraus,4297,Chv,19,42,22,53.596,229.047,McAnally Hilgemann Racing,False,False,14,12,caution
+Kris Wright,4364,Chv,44,22,19,53.426,229.777,Niece Motorsports,False,False,17,15,caution
+Ty Majeski,4235,Tyt,66,36,30,53.212,230.702,ThorSport Racing,False,False,19,30,"pitting out,pitting in"
+Kyle Busch,454,Tyt,51,43,1,53.193,230.782,Kyle Busch Motorsports,False,True,5,3,restart
+Logan Bearden,4394,Chv,37,13,33,53.078,231.281,AM Racing,False,False,21,28,green
+Alex Bowman,4045,Chv,7,43,2,52.942,231.877,Spire Motorsports,False,True,3,25,restart
+Stewart Friesen,4205,Tyt,52,43,3,52.815,232.436,Halmar Friesen Racing,False,False,7,9,restart
+Grant Enfinger,3978,Chv,23,42,23,52.792,232.534,GMS Racing,False,False,16,10,caution
+John Hunter Nemechek,4092,Tyt,4,43,4,52.673,233.060,Kyle Busch Motorsports,False,False,11,2,restart
+Brad Perez,4421,Tyt,43,14,31,52.651,233.156,Reaume Brothers Racing,False,False,32,20,caution
+Parker Kligerman,3914,Chv,75,43,5,52.625,233.274,Henderson Motorsports,False,False,4,19,restart
+Zane Smith,4272,Frd,38,43,6,52.547,233.618,Front Row Motorsports,False,False,2,1,restart
+Will Rodgers,4321,Tyt,33,29,25,52.542,233.643,Reaume Brothers Racing,False,True,34,21,caution
+Ben Rhodes,4107,Tyt,99,43,7,52.474,233.945,ThorSport Racing,False,False,13,4,restart
+Carson Hocevar,4326,Chv,42,43,8,52.464,233.988,Niece Motorsports,False,False,6,8,restart
+Colby Howard,4344,Chv,91,22,17,52.460,234.006,McAnally Hilgemann Racing,False,False,26,24,caution
+Matt Jaskol,4381,Tyt,46,8,34,52.435,234.120,G2G Racing,False,False,35,33,green
+Lawless Alan,4371,Chv,45,43,9,52.432,234.130,Niece Motorsports,False,False,24,11,restart
+Jack Wood,4391,Chv,24,13,17,52.346,234.517,GMS Racing,False,False,27,32,green
+Christian Eckes,4268,Tyt,98,43,10,52.327,234.601,ThorSport Racing,False,False,8,6,restart
+Derek Kraus,4297,Chv,19,43,11,52.264,234.886,McAnally Hilgemann Racing,False,False,14,12,restart
+Matt Jaskol,4381,Tyt,46,23,34,52.233,235.025,G2G Racing,False,False,35,33,restart
+Brad Perez,4421,Tyt,43,21,13,51.934,236.377,Reaume Brothers Racing,False,False,32,20,green
+Matt Crafton,694,Tyt,88,43,12,51.881,236.619,ThorSport Racing,False,False,20,13,restart
+Austin Wayne Self,4189,Chv,22,43,13,51.841,236.803,AM Racing,False,False,15,27,restart
+Kaz Grala,4191,Chv,02,13,15,51.686,237.509,Young's Motorsports,False,False,18,14,green
+Dean Thompson,4414,Chv,40,23,32,51.612,237.850,Niece Motorsports,False,False,33,29,restart
+Taylor Gray,4406,Frd,17,43,14,51.610,237.859,Team DGR,False,False,9,26,restart
+Brad Perez,4421,Tyt,43,29,30,51.471,238.501,Reaume Brothers Racing,False,False,32,20,caution
+Tyler Ankrum,4296,Tyt,16,43,15,51.448,238.608,Hattori Racing Enterprises,False,False,10,7,restart
+Chandler Smith,4312,Tyt,18,43,17,51.419,238.746,Kyle Busch Motorsports,False,False,12,5,restart
+Tate Fogleman,4271,Tyt,30,43,16,51.409,238.790,On Point Motorsports,False,False,31,18,restart
+Grant Enfinger,3978,Chv,23,43,18,51.306,239.269,GMS Racing,False,False,16,10,restart
+Lawless Alan,4371,Chv,45,29,27,51.261,239.479,Niece Motorsports,False,False,24,11,caution
+Spencer Boyd,4192,Chv,12,43,19,51.183,239.845,Young's Motorsports,False,False,30,23,restart
+Will Rodgers,4321,Tyt,33,43,20,51.170,239.904,Reaume Brothers Racing,False,True,34,21,restart
+Will Rodgers,4321,Tyt,33,35,26,51.121,240.138,Reaume Brothers Racing,False,True,34,21,caution
+Christian Eckes,4268,Tyt,98,42,20,51.047,240.484,ThorSport Racing,False,False,8,6,caution
+Austin Wayne Self,4189,Chv,22,29,29,51.017,240.627,AM Racing,False,False,15,27,caution
+Hailie Deegan,4366,Frd,1,22,15,51.009,240.665,Team DGR,False,False,23,34,caution
+Spencer Boyd,4192,Chv,12,41,20,50.991,240.749,Young's Motorsports,False,False,30,23,caution
+Dean Thompson,4414,Chv,40,35,29,50.959,240.899,Niece Motorsports,False,False,33,29,caution
+John Hunter Nemechek,4092,Tyt,4,29,28,50.929,241.042,Kyle Busch Motorsports,False,False,11,2,caution
+Brad Perez,4421,Tyt,43,28,28,50.924,241.064,Reaume Brothers Racing,False,False,32,20,caution
+Brad Perez,4421,Tyt,43,43,22,50.893,241.211,Reaume Brothers Racing,False,False,32,20,restart
+Grant Enfinger,3978,Chv,23,29,26,50.875,241.299,GMS Racing,False,False,16,10,caution
+Chase Purdy,4295,Tyt,61,43,21,50.855,241.390,Hattori Racing Enterprises,False,False,22,16,restart
+Carson Hocevar,4326,Chv,42,22,12,50.818,241.569,Niece Motorsports,False,False,6,8,caution
+Kris Wright,4364,Chv,44,35,25,50.786,241.719,Niece Motorsports,False,False,17,15,caution
+Ty Majeski,4235,Tyt,66,27,33,50.780,241.750,ThorSport Racing,False,False,19,30,green
+Dean Thompson,4414,Chv,40,26,32,50.766,241.817,Niece Motorsports,False,False,33,29,green
+Tanner Gray,4342,Frd,15,44,24,50.698,242.141,Team DGR,False,False,28,17,caution
+Tate Fogleman,4271,Tyt,30,41,19,50.683,242.210,On Point Motorsports,False,False,31,18,caution
+Christian Eckes,4268,Tyt,98,22,14,50.604,242.589,ThorSport Racing,False,False,8,6,caution
+Brad Perez,4421,Tyt,43,32,26,50.590,242.656,Reaume Brothers Racing,False,False,32,20,caution
+Kris Wright,4364,Chv,44,41,18,50.573,242.738,Niece Motorsports,False,False,17,15,caution
+Timmy Hill,3984,Tyt,56,29,21,50.356,243.783,Hill Motorsports,False,False,25,22,caution
+Austin Wayne Self,4189,Chv,22,32,24,50.344,243.844,AM Racing,False,False,15,27,caution
+Matt Jaskol,4381,Tyt,46,20,34,50.213,244.480,G2G Racing,False,False,35,33,green
+Timmy Hill,3984,Tyt,56,32,23,50.185,244.614,Hill Motorsports,False,False,25,22,caution
+Logan Bearden,4394,Chv,37,25,31,50.164,244.716,AM Racing,False,False,21,28,green
+Stewart Friesen,4205,Tyt,52,22,11,50.161,244.734,Halmar Friesen Racing,False,False,7,9,caution
+Matt Jaskol,4381,Tyt,46,26,34,50.125,244.907,G2G Racing,False,False,35,33,green
+Taylor Gray,4406,Frd,17,41,17,50.117,244.948,Team DGR,False,False,9,26,caution
+Lawless Alan,4371,Chv,45,21,12,50.077,245.143,Niece Motorsports,False,False,24,11,green
+Kris Wright,4364,Chv,44,29,19,50.071,245.171,Niece Motorsports,False,False,17,15,caution
+Tyler Ankrum,4296,Tyt,16,29,24,50.034,245.354,Hattori Racing Enterprises,False,False,10,7,caution
+Spencer Boyd,4192,Chv,12,32,25,49.980,245.617,Young's Motorsports,False,False,30,23,caution
+Logan Bearden,4394,Chv,37,32,29,49.973,245.651,AM Racing,False,False,21,28,caution
+Tanner Gray,4342,Frd,15,41,16,49.952,245.755,Team DGR,False,False,28,17,caution
+Dean Thompson,4414,Chv,40,29,32,49.943,245.800,Niece Motorsports,False,False,33,29,caution
+Chase Purdy,4295,Tyt,61,41,15,49.858,246.219,Hattori Racing Enterprises,False,False,22,16,caution
+Will Rodgers,4321,Tyt,33,14,28,49.814,246.439,Reaume Brothers Racing,False,True,34,21,caution
+Spencer Boyd,4192,Chv,12,29,22,49.772,246.645,Young's Motorsports,False,False,30,23,caution
+Brad Perez,4421,Tyt,43,35,24,49.772,246.645,Reaume Brothers Racing,False,False,32,20,caution
+Matt Crafton,694,Tyt,88,13,14,49.734,246.835,ThorSport Racing,False,False,20,13,green
+Chase Purdy,4295,Tyt,61,13,11,49.734,246.832,Hattori Racing Enterprises,False,False,22,16,green
+Kyle Busch,454,Tyt,51,22,13,49.728,246.865,Kyle Busch Motorsports,False,True,5,3,caution
+Lawless Alan,4371,Chv,45,32,21,49.711,246.949,Niece Motorsports,False,False,24,11,caution
+Hailie Deegan,4366,Frd,1,29,20,49.665,247.175,Team DGR,False,False,23,34,caution
+Alex Bowman,4045,Chv,7,22,10,49.627,247.367,Spire Motorsports,False,True,3,25,caution
+John Hunter Nemechek,4092,Tyt,4,32,22,49.574,247.632,Kyle Busch Motorsports,False,False,11,2,caution
+Derek Kraus,4297,Chv,19,29,18,49.510,247.952,McAnally Hilgemann Racing,False,False,14,12,caution
+Will Rodgers,4321,Tyt,33,34,27,49.505,247.974,Reaume Brothers Racing,False,True,34,21,green
+Taylor Gray,4406,Frd,17,34,13,49.500,247.998,Team DGR,False,False,9,26,pitting out
+Tate Fogleman,4271,Tyt,30,35,23,49.486,248.071,On Point Motorsports,False,False,31,18,caution
+Tyler Ankrum,4296,Tyt,16,41,14,49.484,248.081,Hattori Racing Enterprises,False,False,10,7,caution
+Kaz Grala,4191,Chv,02,21,14,49.463,248.188,Young's Motorsports,False,False,18,14,pitting out
+Spencer Boyd,4192,Chv,12,35,21,49.448,248.261,Young's Motorsports,False,False,30,23,caution
+Stewart Friesen,4205,Tyt,52,34,3,49.409,248.459,Halmar Friesen Racing,False,False,7,9,green
+Tyler Ankrum,4296,Tyt,16,32,20,49.406,248.471,Hattori Racing Enterprises,False,False,10,7,caution
+Ben Rhodes,4107,Tyt,99,29,17,49.388,248.561,ThorSport Racing,False,False,13,4,caution
+Tanner Gray,4342,Frd,15,13,12,49.372,248.645,Team DGR,False,False,28,17,green
+Carson Hocevar,4326,Chv,42,34,2,49.366,248.674,Niece Motorsports,False,False,6,8,green
+Parker Kligerman,3914,Chv,75,34,4,49.336,248.826,Henderson Motorsports,False,False,4,19,green
+Taylor Gray,4406,Frd,17,21,8,49.330,248.854,Team DGR,False,False,9,26,pitting out
+Timmy Hill,3984,Tyt,56,35,20,49.307,248.973,Hill Motorsports,False,False,25,22,caution
+Chandler Smith,4312,Tyt,18,34,5,49.290,249.056,Kyle Busch Motorsports,False,False,12,5,green
+Grant Enfinger,3978,Chv,23,32,19,49.270,249.157,GMS Racing,False,False,16,10,caution
+Zane Smith,4272,Frd,38,29,16,49.264,249.190,Front Row Motorsports,False,False,2,1,caution
+Kyle Busch,454,Tyt,51,34,1,49.261,249.205,Kyle Busch Motorsports,False,True,5,3,green
+Timmy Hill,3984,Tyt,56,21,10,49.232,249.349,Hill Motorsports,False,False,25,22,green
+Alex Bowman,4045,Chv,7,34,6,49.219,249.418,Spire Motorsports,False,True,3,25,green
+John Hunter Nemechek,4092,Tyt,4,34,15,49.182,249.606,Kyle Busch Motorsports,False,False,11,2,green
+Christian Eckes,4268,Tyt,98,34,7,49.161,249.712,ThorSport Racing,False,False,8,6,green
+Grant Enfinger,3978,Chv,23,21,11,49.154,249.748,GMS Racing,False,False,16,10,green
+Matt Crafton,694,Tyt,88,32,18,49.124,249.898,ThorSport Racing,False,False,20,13,caution
+Lawless Alan,4371,Chv,45,35,19,49.110,249.969,Niece Motorsports,False,False,24,11,caution
+Derek Kraus,4297,Chv,19,34,12,49.095,250.048,McAnally Hilgemann Racing,False,False,14,12,green
+Jack Wood,4391,Chv,24,29,15,49.091,250.067,GMS Racing,False,False,27,32,caution
+Derek Kraus,4297,Chv,19,32,17,49.078,250.130,McAnally Hilgemann Racing,False,False,14,12,caution
+Tyler Ankrum,4296,Tyt,16,34,17,49.061,250.221,Hattori Racing Enterprises,False,False,10,7,green
+Matt Crafton,694,Tyt,88,34,11,49.027,250.391,ThorSport Racing,False,False,20,13,green
+Grant Enfinger,3978,Chv,23,34,16,49.015,250.456,GMS Racing,False,False,16,10,green
+Zane Smith,4272,Frd,38,35,22,48.998,250.540,Front Row Motorsports,False,False,2,1,caution
+Austin Wayne Self,4189,Chv,22,35,17,48.970,250.683,AM Racing,False,False,15,27,caution
+Tate Fogleman,4271,Tyt,30,32,16,48.968,250.692,On Point Motorsports,False,False,31,18,caution
+Ben Rhodes,4107,Tyt,99,34,10,48.935,250.865,ThorSport Racing,False,False,13,4,green
+Colby Howard,4344,Chv,91,34,14,48.935,250.865,McAnally Hilgemann Racing,False,False,26,24,green
+Tanner Gray,4342,Frd,15,34,9,48.906,251.012,Team DGR,False,False,28,17,green
+Kaz Grala,4191,Chv,02,22,21,48.889,251.100,Young's Motorsports,False,False,18,14,caution
+Austin Wayne Self,4189,Chv,22,34,19,48.879,251.152,AM Racing,False,False,15,27,green
+Lawless Alan,4371,Chv,45,41,13,48.877,251.161,Niece Motorsports,False,False,24,11,caution
+Matt DiBenedetto,3916,Chv,25,21,9,48.870,251.198,Rackley W.A.R.,False,False,36,31,green
+Chase Purdy,4295,Tyt,61,34,18,48.867,251.212,Hattori Racing Enterprises,False,False,22,16,green
+Chase Purdy,4295,Tyt,61,35,18,48.862,251.239,Hattori Racing Enterprises,False,False,22,16,caution
+Kaz Grala,4191,Chv,02,34,8,48.820,251.453,Young's Motorsports,False,False,18,14,green
+Matt DiBenedetto,3916,Chv,25,29,14,48.806,251.524,Rackley W.A.R.,False,False,36,31,caution
+Austin Wayne Self,4189,Chv,22,42,18,48.798,251.566,AM Racing,False,False,15,27,caution
+Matt Crafton,694,Tyt,88,41,12,48.795,251.581,ThorSport Racing,False,False,20,13,caution
+Lawless Alan,4371,Chv,45,34,21,48.783,251.643,Niece Motorsports,False,False,24,11,green
+Tyler Ankrum,4296,Tyt,16,35,16,48.782,251.650,Hattori Racing Enterprises,False,False,10,7,caution
+Chase Purdy,4295,Tyt,61,32,15,48.781,251.654,Hattori Racing Enterprises,False,False,22,16,caution
+Ben Rhodes,4107,Tyt,99,32,13,48.757,251.780,ThorSport Racing,False,False,13,4,caution
+Austin Wayne Self,4189,Chv,22,9,32,48.751,251.810,AM Racing,False,False,15,27,pitting in
+Logan Bearden,4394,Chv,37,31,30,48.716,251.992,AM Racing,False,False,21,28,caution
+Taylor Gray,4406,Frd,17,17,28,48.710,252.022,Team DGR,False,False,9,26,caution
+Grant Enfinger,3978,Chv,23,35,15,48.694,252.104,GMS Racing,False,False,16,10,caution
+Chase Purdy,4295,Tyt,61,29,13,48.679,252.183,Hattori Racing Enterprises,False,False,22,16,caution
+Colby Howard,4344,Chv,91,13,13,48.663,252.264,McAnally Hilgemann Racing,False,False,26,24,green
+Timmy Hill,3984,Tyt,56,34,22,48.626,252.456,Hill Motorsports,False,False,25,22,green
+John Hunter Nemechek,4092,Tyt,4,35,13,48.609,252.547,Kyle Busch Motorsports,False,False,11,2,caution
+Alex Bowman,4045,Chv,7,29,11,48.589,252.649,Spire Motorsports,False,True,3,25,caution
+Matt DiBenedetto,3916,Chv,25,32,14,48.582,252.684,Rackley W.A.R.,False,False,36,31,pitting in
+Spencer Boyd,4192,Chv,12,34,23,48.567,252.766,Young's Motorsports,False,False,30,23,green
+Spencer Boyd,4192,Chv,12,17,27,48.561,252.793,Young's Motorsports,False,False,30,23,caution
+Colby Howard,4344,Chv,91,35,14,48.522,252.998,McAnally Hilgemann Racing,False,False,26,24,caution
+Dean Thompson,4414,Chv,40,37,29,48.482,253.209,Niece Motorsports,False,False,33,29,pitting out
+Chandler Smith,4312,Tyt,18,21,1,48.470,253.269,Kyle Busch Motorsports,False,False,12,5,pitting out
+Will Rodgers,4321,Tyt,33,17,26,48.464,253.299,Reaume Brothers Racing,False,True,34,21,caution
+Dean Thompson,4414,Chv,40,36,29,48.460,253.322,Niece Motorsports,False,False,33,29,pitting in
+Tate Fogleman,4271,Tyt,30,34,24,48.427,253.496,On Point Motorsports,False,False,31,18,green
+Parker Kligerman,3914,Chv,75,21,2,48.423,253.517,Henderson Motorsports,False,False,4,19,pitting out
+Derek Kraus,4297,Chv,19,35,11,48.413,253.570,McAnally Hilgemann Racing,False,False,14,12,caution
+Tate Fogleman,4271,Tyt,30,29,12,48.406,253.603,On Point Motorsports,False,False,31,18,caution
+Tanner Gray,4342,Frd,15,32,11,48.393,253.674,Team DGR,False,False,28,17,caution
+Lawless Alan,4371,Chv,45,22,7,48.390,253.688,Niece Motorsports,False,False,24,11,caution
+Alex Bowman,4045,Chv,7,27,15,48.388,253.698,Spire Motorsports,False,True,3,25,green
+Matt Jaskol,4381,Tyt,46,25,34,48.386,253.712,G2G Racing,False,False,35,33,green
+Tyler Ankrum,4296,Tyt,16,21,3,48.378,253.750,Hattori Racing Enterprises,False,False,10,7,pitting out
+Brad Perez,4421,Tyt,43,34,25,48.360,253.848,Reaume Brothers Racing,False,False,32,20,green
+Dean Thompson,4414,Chv,40,22,32,48.353,253.881,Niece Motorsports,False,False,33,29,caution
+Spencer Boyd,4192,Chv,12,42,21,48.353,253.883,Young's Motorsports,False,False,30,23,caution
+Matt Crafton,694,Tyt,88,35,12,48.300,254.161,ThorSport Racing,False,False,20,13,caution
+Derek Kraus,4297,Chv,19,21,7,48.300,254.161,McAnally Hilgemann Racing,False,False,14,12,green
+Dean Thompson,4414,Chv,40,28,32,48.288,254.226,Niece Motorsports,False,False,33,29,caution
+Taylor Gray,4406,Frd,17,29,10,48.280,254.269,Team DGR,False,False,9,26,caution
+Tate Fogleman,4271,Tyt,30,17,25,48.268,254.332,On Point Motorsports,False,False,31,18,caution
+Grant Enfinger,3978,Chv,23,22,8,48.211,254.630,GMS Racing,False,False,16,10,caution
+Colby Howard,4344,Chv,91,41,11,48.199,254.694,McAnally Hilgemann Racing,False,False,26,24,caution
+Matt DiBenedetto,3916,Chv,25,17,24,48.189,254.746,Rackley W.A.R.,False,False,36,31,caution
+Ben Rhodes,4107,Tyt,99,35,9,48.185,254.768,ThorSport Racing,False,False,13,4,caution
+Tanner Gray,4342,Frd,15,29,9,48.183,254.780,Team DGR,False,False,28,17,caution
+Tate Fogleman,4271,Tyt,30,42,19,48.150,254.955,On Point Motorsports,False,False,31,18,caution
+Brad Perez,4421,Tyt,43,22,26,48.121,255.106,Reaume Brothers Racing,False,False,32,20,caution
+Zane Smith,4272,Frd,38,32,12,48.114,255.145,Front Row Motorsports,False,False,2,1,caution
+Timmy Hill,3984,Tyt,56,22,6,48.074,255.355,Hill Motorsports,False,False,25,22,caution
+Tanner Gray,4342,Frd,15,35,10,48.073,255.364,Team DGR,False,False,28,17,caution
+Taylor Gray,4406,Frd,17,35,27,48.066,255.398,Team DGR,False,False,9,26,caution
+Chandler Smith,4312,Tyt,18,41,8,48.053,255.469,Kyle Busch Motorsports,False,False,12,5,pitting out
+Carson Hocevar,4326,Chv,42,41,9,48.041,255.533,Niece Motorsports,False,False,6,8,caution
+Kris Wright,4364,Chv,44,17,23,48.036,255.556,Niece Motorsports,False,False,17,15,caution
+Kaz Grala,4191,Chv,02,35,8,48.035,255.565,Young's Motorsports,False,False,18,14,caution
+Ben Rhodes,4107,Tyt,99,21,6,48.012,255.686,ThorSport Racing,False,False,13,4,green
+Taylor Gray,4406,Frd,17,32,10,48.010,255.698,Team DGR,False,False,9,26,caution
+Kaz Grala,4191,Chv,02,29,8,47.981,255.850,Young's Motorsports,False,False,18,14,caution
+Kris Wright,4364,Chv,44,42,17,47.967,255.924,Niece Motorsports,False,False,17,15,pitting in
+Colby Howard,4344,Chv,91,29,7,47.948,256.026,McAnally Hilgemann Racing,False,False,26,24,caution
+Alex Bowman,4045,Chv,7,32,9,47.926,256.146,Spire Motorsports,False,True,3,25,caution
+Timmy Hill,3984,Tyt,56,17,21,47.887,256.352,Hill Motorsports,False,False,25,22,caution
+Matt DiBenedetto,3916,Chv,25,22,5,47.845,256.576,Rackley W.A.R.,False,False,36,31,caution
+Christian Eckes,4268,Tyt,98,35,7,47.834,256.637,ThorSport Racing,False,False,8,6,caution
+Taylor Gray,4406,Frd,17,42,16,47.833,256.643,Team DGR,False,False,9,26,caution
+Zane Smith,4272,Frd,38,21,5,47.788,256.882,Front Row Motorsports,False,False,2,1,green
+Ben Rhodes,4107,Tyt,99,41,7,47.783,256.910,ThorSport Racing,False,False,13,4,caution
+Kaz Grala,4191,Chv,02,41,10,47.782,256.915,Young's Motorsports,False,False,18,14,caution
+Colby Howard,4344,Chv,91,32,8,47.775,256.952,McAnally Hilgemann Racing,False,False,26,24,caution
+Christian Eckes,4268,Tyt,98,32,7,47.734,257.174,ThorSport Racing,False,False,8,6,caution
+Zane Smith,4272,Frd,38,41,6,47.731,257.193,Front Row Motorsports,False,False,2,1,caution
+Tanner Gray,4342,Frd,15,42,15,47.707,257.321,Team DGR,False,False,28,17,pitting in
+Derek Kraus,4297,Chv,19,22,3,47.632,257.728,McAnally Hilgemann Racing,False,False,14,12,caution
+Alex Bowman,4045,Chv,7,35,5,47.623,257.777,Spire Motorsports,False,True,3,25,caution
+Chase Purdy,4295,Tyt,61,23,29,47.622,257.779,Hattori Racing Enterprises,False,False,22,16,pitting out
+Christian Eckes,4268,Tyt,98,29,6,47.619,257.796,ThorSport Racing,False,False,8,6,caution
+Zane Smith,4272,Frd,38,34,20,47.619,257.796,Front Row Motorsports,False,False,2,1,pitting out
+Chase Purdy,4295,Tyt,61,42,14,47.594,257.932,Hattori Racing Enterprises,False,False,22,16,caution
+Lawless Alan,4371,Chv,45,17,22,47.588,257.966,Niece Motorsports,False,False,24,11,caution
+Kaz Grala,4191,Chv,02,32,6,47.574,258.042,Young's Motorsports,False,False,18,14,caution
+John Hunter Nemechek,4092,Tyt,4,41,5,47.555,258.144,Kyle Busch Motorsports,False,False,11,2,caution
+Tyler Ankrum,4296,Tyt,16,42,13,47.491,258.493,Hattori Racing Enterprises,False,False,10,7,caution
+Parker Kligerman,3914,Chv,75,29,5,47.485,258.525,Henderson Motorsports,False,False,4,19,caution
+Lawless Alan,4371,Chv,45,42,12,47.454,258.693,Niece Motorsports,False,False,24,11,caution
+Jack Wood,4391,Chv,24,17,19,47.437,258.786,GMS Racing,False,False,27,32,caution
+Spencer Boyd,4192,Chv,12,14,27,47.427,258.841,Young's Motorsports,False,False,30,23,caution
+Parker Kligerman,3914,Chv,75,32,5,47.426,258.846,Henderson Motorsports,False,False,4,19,caution
+Carson Hocevar,4326,Chv,42,29,3,47.419,258.881,Niece Motorsports,False,False,6,8,caution
+Ben Rhodes,4107,Tyt,99,22,4,47.380,259.094,ThorSport Racing,False,False,13,4,caution
+Matt Crafton,694,Tyt,88,42,11,47.354,259.237,ThorSport Racing,False,False,20,13,caution
+Chandler Smith,4312,Tyt,18,35,6,47.348,259.273,Kyle Busch Motorsports,False,False,12,5,caution
+Colby Howard,4344,Chv,91,42,10,47.346,259.280,McAnally Hilgemann Racing,False,False,26,24,pitting in
+Stewart Friesen,4205,Tyt,52,29,4,47.346,259.281,Halmar Friesen Racing,False,False,7,9,caution
+Stewart Friesen,4205,Tyt,52,32,4,47.331,259.366,Halmar Friesen Racing,False,False,7,9,caution
+Derek Kraus,4297,Chv,19,17,20,47.272,259.687,McAnally Hilgemann Racing,False,False,14,12,caution
+Parker Kligerman,3914,Chv,75,35,4,47.271,259.693,Henderson Motorsports,False,False,4,19,caution
+Zane Smith,4272,Frd,38,22,2,47.253,259.794,Front Row Motorsports,False,False,2,1,caution
+Kaz Grala,4191,Chv,02,42,8,47.251,259.803,Young's Motorsports,False,False,18,14,pitting in
+Chandler Smith,4312,Tyt,18,29,2,47.249,259.816,Kyle Busch Motorsports,False,False,12,5,caution
+Carson Hocevar,4326,Chv,42,32,3,47.242,259.856,Niece Motorsports,False,False,6,8,caution
+Ben Rhodes,4107,Tyt,99,17,17,47.197,260.100,ThorSport Racing,False,False,13,4,caution
+Carson Hocevar,4326,Chv,42,42,9,47.193,260.121,Niece Motorsports,False,False,6,8,caution
+Kyle Busch,454,Tyt,51,29,1,47.190,260.139,Kyle Busch Motorsports,False,True,5,3,caution
+Ty Majeski,4235,Tyt,66,22,33,47.168,260.260,ThorSport Racing,False,False,19,30,caution
+Kris Wright,4364,Chv,44,34,26,47.166,260.270,Niece Motorsports,False,False,17,15,green
+Colby Howard,4344,Chv,91,17,16,47.154,260.336,McAnally Hilgemann Racing,False,False,26,24,caution
+Stewart Friesen,4205,Tyt,52,35,3,47.138,260.427,Halmar Friesen Racing,False,False,7,9,caution
+John Hunter Nemechek,4092,Tyt,4,21,4,47.128,260.482,Kyle Busch Motorsports,False,False,11,2,green
+John Hunter Nemechek,4092,Tyt,4,22,1,47.113,260.566,Kyle Busch Motorsports,False,False,11,2,pitting in
+Chandler Smith,4312,Tyt,18,32,2,47.086,260.717,Kyle Busch Motorsports,False,False,12,5,caution
+Carson Hocevar,4326,Chv,42,35,2,47.075,260.778,Niece Motorsports,False,False,6,8,caution
+Grant Enfinger,3978,Chv,23,13,9,47.061,260.851,GMS Racing,False,False,16,10,green
+Kyle Busch,454,Tyt,51,32,1,47.041,260.962,Kyle Busch Motorsports,False,True,5,3,caution
+Ben Rhodes,4107,Tyt,99,42,7,47.034,261.002,ThorSport Racing,False,False,13,4,caution
+Kyle Busch,454,Tyt,51,35,1,47.016,261.100,Kyle Busch Motorsports,False,True,5,3,caution
+Taylor Gray,4406,Frd,17,22,27,46.969,261.362,Team DGR,False,False,9,26,caution
+Christian Eckes,4268,Tyt,98,17,18,46.968,261.371,ThorSport Racing,False,False,8,6,caution
+Tyler Ankrum,4296,Tyt,16,17,15,46.961,261.407,Hattori Racing Enterprises,False,False,10,7,caution
+Zane Smith,4272,Frd,38,42,6,46.947,261.484,Front Row Motorsports,False,False,2,1,caution
+Hailie Deegan,4366,Frd,1,17,14,46.923,261.621,Team DGR,False,False,23,34,caution
+Parker Kligerman,3914,Chv,75,41,4,46.882,261.848,Henderson Motorsports,False,False,4,19,caution
+John Hunter Nemechek,4092,Tyt,4,42,5,46.848,262.038,Kyle Busch Motorsports,False,False,11,2,caution
+Chandler Smith,4312,Tyt,18,42,24,46.829,262.146,Kyle Busch Motorsports,False,False,12,5,caution
+Stewart Friesen,4205,Tyt,52,41,3,46.818,262.209,Halmar Friesen Racing,False,False,7,9,caution
+Alex Bowman,4045,Chv,7,41,2,46.809,262.255,Spire Motorsports,False,True,3,25,caution
+Parker Kligerman,3914,Chv,75,42,4,46.759,262.536,Henderson Motorsports,False,False,4,19,caution
+Stewart Friesen,4205,Tyt,52,17,13,46.752,262.575,Halmar Friesen Racing,False,False,7,9,caution
+Kyle Busch,454,Tyt,51,41,1,46.708,262.826,Kyle Busch Motorsports,False,True,5,3,caution
+Zane Smith,4272,Frd,38,17,11,46.655,263.124,Front Row Motorsports,False,False,2,1,caution
+Derek Kraus,4297,Chv,19,41,24,46.647,263.166,McAnally Hilgemann Racing,False,False,14,12,pitting out
+Kaz Grala,4191,Chv,02,17,12,46.618,263.329,Young's Motorsports,False,False,18,14,caution
+Stewart Friesen,4205,Tyt,52,42,3,46.603,263.418,Halmar Friesen Racing,False,False,7,9,caution
+Tyler Ankrum,4296,Tyt,16,22,25,46.541,263.770,Hattori Racing Enterprises,False,False,10,7,caution
+Grant Enfinger,3978,Chv,23,41,23,46.424,264.435,GMS Racing,False,False,16,10,pitting out
+Alex Bowman,4045,Chv,7,42,2,46.388,264.635,Spire Motorsports,False,True,3,25,caution
+Chase Purdy,4295,Tyt,61,17,9,46.353,264.839,Hattori Racing Enterprises,False,False,22,16,caution
+Parker Kligerman,3914,Chv,75,22,16,46.316,265.049,Henderson Motorsports,False,False,4,19,caution
+Ty Majeski,4235,Tyt,66,13,26,46.267,265.329,ThorSport Racing,False,False,19,30,pitting out
+Grant Enfinger,3978,Chv,23,17,10,46.247,265.444,GMS Racing,False,False,16,10,caution
+Matt DiBenedetto,3916,Chv,25,14,29,46.235,265.514,Rackley W.A.R.,False,False,36,31,caution
+Kyle Busch,454,Tyt,51,42,1,46.186,265.795,Kyle Busch Motorsports,False,True,5,3,caution
+Grant Enfinger,3978,Chv,23,28,24,46.185,265.799,GMS Racing,False,False,16,10,caution
+Chandler Smith,4312,Tyt,18,22,9,46.180,265.829,Kyle Busch Motorsports,False,False,12,5,caution
+Tanner Gray,4342,Frd,15,17,7,46.155,265.973,Team DGR,False,False,28,17,caution
+Dean Thompson,4414,Chv,40,14,25,46.055,266.550,Niece Motorsports,False,False,33,29,"pitting in,pitting in"
+Ty Majeski,4235,Tyt,66,28,33,46.049,266.588,ThorSport Racing,False,False,19,30,caution
+Matt Crafton,694,Tyt,88,17,8,46.008,266.824,ThorSport Racing,False,False,20,13,caution
+Chandler Smith,4312,Tyt,18,17,5,45.961,267.095,Kyle Busch Motorsports,False,False,12,5,caution
+Timmy Hill,3984,Tyt,56,28,23,45.937,267.233,Hill Motorsports,False,False,25,22,caution
+Lawless Alan,4371,Chv,45,28,27,45.934,267.255,Niece Motorsports,False,False,24,11,caution
+John Hunter Nemechek,4092,Tyt,4,17,6,45.872,267.615,Kyle Busch Motorsports,False,False,11,2,caution
+Will Rodgers,4321,Tyt,33,41,25,45.819,267.922,Reaume Brothers Racing,False,True,34,21,pitting out
+Carson Hocevar,4326,Chv,42,17,4,45.767,268.227,Niece Motorsports,False,False,6,8,caution
+Tanner Gray,4342,Frd,15,21,23,45.741,268.382,Team DGR,False,False,28,17,pitting out
+Alex Bowman,4045,Chv,7,17,3,45.733,268.430,Spire Motorsports,False,True,3,25,caution
+Kris Wright,4364,Chv,44,28,21,45.667,268.817,Niece Motorsports,False,False,17,15,caution
+Matt Jaskol,4381,Tyt,46,19,34,45.619,269.098,G2G Racing,False,False,35,33,green
+Hailie Deegan,4366,Frd,1,21,20,45.612,269.141,Team DGR,False,False,23,34,pitting out
+Christian Eckes,4268,Tyt,98,41,22,45.595,269.238,ThorSport Racing,False,False,8,6,pitting out
+Hailie Deegan,4366,Frd,1,28,19,45.541,269.560,Team DGR,False,False,23,34,caution
+Derek Kraus,4297,Chv,19,28,18,45.515,269.715,McAnally Hilgemann Racing,False,False,14,12,caution
+Spencer Boyd,4192,Chv,12,28,20,45.504,269.780,Young's Motorsports,False,False,30,23,caution
+Parker Kligerman,3914,Chv,75,17,2,45.415,270.308,Henderson Motorsports,False,False,4,19,caution
+Kyle Busch,454,Tyt,51,17,1,45.313,270.918,Kyle Busch Motorsports,False,True,5,3,caution
+Chase Purdy,4295,Tyt,61,28,13,45.301,270.987,Hattori Racing Enterprises,False,False,22,16,caution
+Ty Majeski,4235,Tyt,66,25,33,45.238,271.362,ThorSport Racing,False,False,19,30,green
+Ty Majeski,4235,Tyt,66,14,26,45.232,271.399,ThorSport Racing,False,False,19,30,caution
+Ty Majeski,4235,Tyt,66,35,30,45.229,271.420,ThorSport Racing,False,False,19,30,pitting in
+Christian Eckes,4268,Tyt,98,21,18,45.168,271.787,ThorSport Racing,False,False,8,6,pitting out
+Tate Fogleman,4271,Tyt,30,14,23,45.161,271.826,On Point Motorsports,False,False,31,18,caution
+Logan Bearden,4394,Chv,37,24,31,45.115,272.106,AM Racing,False,False,21,28,green
+Dean Thompson,4414,Chv,40,38,29,44.987,272.876,Niece Motorsports,False,False,33,29,green
+Timmy Hill,3984,Tyt,56,14,24,44.871,273.585,Hill Motorsports,False,False,25,22,caution
+Stewart Friesen,4205,Tyt,52,21,17,44.799,274.023,Halmar Friesen Racing,False,False,7,9,pitting out
+Colby Howard,4344,Chv,91,21,21,44.765,274.230,McAnally Hilgemann Racing,False,False,26,24,pitting out
+John Hunter Nemechek,4092,Tyt,4,13,7,44.746,274.349,Kyle Busch Motorsports,False,False,11,2,green
+Ben Rhodes,4107,Tyt,99,28,17,44.708,274.582,ThorSport Racing,False,False,13,4,caution
+Alex Bowman,4045,Chv,7,28,12,44.704,274.605,Spire Motorsports,False,True,3,25,caution
+Chandler Smith,4312,Tyt,18,13,8,44.700,274.632,Kyle Busch Motorsports,False,False,12,5,green
+Jack Wood,4391,Chv,24,28,15,44.625,275.095,GMS Racing,False,False,27,32,caution
+Lawless Alan,4371,Chv,45,14,20,44.618,275.135,Niece Motorsports,False,False,24,11,caution
+Tate Fogleman,4271,Tyt,30,21,24,44.617,275.143,On Point Motorsports,False,False,31,18,pitting out
+Carson Hocevar,4326,Chv,42,13,6,44.494,275.904,Niece Motorsports,False,False,6,8,green
+Matt Jaskol,4381,Tyt,46,12,34,44.450,276.177,G2G Racing,False,False,35,33,pitting out
+Kris Wright,4364,Chv,44,14,22,44.422,276.348,Niece Motorsports,False,False,17,15,caution
+Brad Perez,4421,Tyt,43,41,26,44.358,276.751,Reaume Brothers Racing,False,False,32,20,pitting out
+Alex Bowman,4045,Chv,7,21,15,44.264,277.335,Spire Motorsports,False,True,3,25,pitting out
+Taylor Gray,4406,Frd,17,28,10,44.166,277.954,Team DGR,False,False,9,26,caution
+Ty Majeski,4235,Tyt,66,24,33,44.163,277.969,ThorSport Racing,False,False,19,30,green
+Tanner Gray,4342,Frd,15,28,9,44.111,278.300,Team DGR,False,False,28,17,caution
+Tate Fogleman,4271,Tyt,30,28,11,44.089,278.436,On Point Motorsports,False,False,31,18,caution
+Matt DiBenedetto,3916,Chv,25,28,14,44.089,278.436,Rackley W.A.R.,False,False,36,31,caution
+Christian Eckes,4268,Tyt,98,28,6,44.056,278.643,ThorSport Racing,False,False,8,6,caution
+Matt Jaskol,4381,Tyt,46,18,34,44.017,278.894,G2G Racing,False,False,35,33,pitting out
+Parker Kligerman,3914,Chv,75,28,5,43.998,279.014,Henderson Motorsports,False,False,4,19,caution
+Kyle Busch,454,Tyt,51,21,16,43.989,279.068,Kyle Busch Motorsports,False,True,5,3,pitting out
+Stewart Friesen,4205,Tyt,52,28,3,43.981,279.118,Halmar Friesen Racing,False,False,7,9,caution
+Colby Howard,4344,Chv,91,28,7,43.976,279.155,McAnally Hilgemann Racing,False,False,26,24,caution
+Chandler Smith,4312,Tyt,18,28,2,43.954,279.290,Kyle Busch Motorsports,False,False,12,5,caution
+Kyle Busch,454,Tyt,51,16,1,43.954,279.295,Kyle Busch Motorsports,False,True,5,3,caution
+Parker Kligerman,3914,Chv,75,16,2,43.940,279.380,Henderson Motorsports,False,False,4,19,caution
+Carson Hocevar,4326,Chv,42,28,4,43.937,279.403,Niece Motorsports,False,False,6,8,caution
+Tanner Gray,4342,Frd,15,16,8,43.930,279.447,Team DGR,False,False,28,17,caution
+John Hunter Nemechek,4092,Tyt,4,16,5,43.929,279.450,Kyle Busch Motorsports,False,False,11,2,caution
+Chandler Smith,4312,Tyt,18,16,6,43.914,279.548,Kyle Busch Motorsports,False,False,12,5,caution
+Kyle Busch,454,Tyt,51,28,1,43.906,279.596,Kyle Busch Motorsports,False,True,5,3,caution
+Matt Crafton,694,Tyt,88,16,7,43.905,279.601,ThorSport Racing,False,False,20,13,caution
+Carson Hocevar,4326,Chv,42,16,4,43.852,279.943,Niece Motorsports,False,False,6,8,caution
+Kris Wright,4364,Chv,44,21,22,43.838,280.032,Niece Motorsports,False,False,17,15,pitting out
+Carson Hocevar,4326,Chv,42,21,19,43.838,280.030,Niece Motorsports,False,False,6,8,pitting out
+John Hunter Nemechek,4092,Tyt,4,28,25,43.831,280.076,Kyle Busch Motorsports,False,False,11,2,pitting out
+Kaz Grala,4191,Chv,02,28,8,43.829,280.087,Young's Motorsports,False,False,18,14,caution
+Grant Enfinger,3978,Chv,23,16,9,43.813,280.191,GMS Racing,False,False,16,10,caution
+Alex Bowman,4045,Chv,7,16,3,43.800,280.272,Spire Motorsports,False,True,3,25,caution
+Jack Wood,4391,Chv,24,16,20,43.741,280.654,GMS Racing,False,False,27,32,caution
+Tate Fogleman,4271,Tyt,30,27,12,43.727,280.742,On Point Motorsports,False,False,31,18,green
+Kris Wright,4364,Chv,44,16,23,43.697,280.936,Niece Motorsports,False,False,17,15,caution
+Chase Purdy,4295,Tyt,61,16,10,43.671,281.101,Hattori Racing Enterprises,False,False,22,16,caution
+Derek Kraus,4297,Chv,19,16,19,43.662,281.161,McAnally Hilgemann Racing,False,False,14,12,caution
+Lawless Alan,4371,Chv,45,16,21,43.650,281.237,Niece Motorsports,False,False,24,11,caution
+Spencer Boyd,4192,Chv,12,21,26,43.642,281.289,Young's Motorsports,False,False,30,23,pitting out
+Timmy Hill,3984,Tyt,56,16,22,43.638,281.312,Hill Motorsports,False,False,25,22,caution
+Taylor Gray,4406,Frd,17,27,11,43.637,281.322,Team DGR,False,False,9,26,green
+Stewart Friesen,4205,Tyt,52,16,13,43.632,281.353,Halmar Friesen Racing,False,False,7,9,caution
+Tyler Ankrum,4296,Tyt,16,16,15,43.603,281.539,Hattori Racing Enterprises,False,False,10,7,caution
+Tanner Gray,4342,Frd,15,27,10,43.601,281.553,Team DGR,False,False,28,17,green
+Christian Eckes,4268,Tyt,98,16,16,43.594,281.599,ThorSport Racing,False,False,8,6,caution
+Hailie Deegan,4366,Frd,1,16,14,43.576,281.713,Team DGR,False,False,23,34,caution
+Tate Fogleman,4271,Tyt,30,16,25,43.544,281.921,On Point Motorsports,False,False,31,18,caution
+Matt DiBenedetto,3916,Chv,25,16,24,43.540,281.948,Rackley W.A.R.,False,False,36,31,caution
+Will Rodgers,4321,Tyt,33,16,26,43.516,282.106,Reaume Brothers Racing,False,True,34,21,caution
+Ben Rhodes,4107,Tyt,99,16,18,43.514,282.119,ThorSport Racing,False,False,13,4,caution
+Kaz Grala,4191,Chv,02,16,11,43.507,282.160,Young's Motorsports,False,False,18,14,caution
+Colby Howard,4344,Chv,91,16,17,43.503,282.186,McAnally Hilgemann Racing,False,False,26,24,caution
+Zane Smith,4272,Frd,38,16,12,43.486,282.299,Front Row Motorsports,False,False,2,1,caution
+Spencer Boyd,4192,Chv,12,16,27,43.402,282.846,Young's Motorsports,False,False,30,23,caution
+Colby Howard,4344,Chv,91,27,9,43.350,283.183,McAnally Hilgemann Racing,False,False,26,24,green
+Tyler Ankrum,4296,Tyt,16,27,13,43.309,283.453,Hattori Racing Enterprises,False,False,10,7,pitting out
+Christian Eckes,4268,Tyt,98,14,18,43.275,283.676,ThorSport Racing,False,False,8,6,caution
+Brad Perez,4421,Tyt,43,44,22,43.266,283.733,Reaume Brothers Racing,False,False,32,20,caution
+Tanner Gray,4342,Frd,15,43,23,43.188,284.248,Team DGR,False,False,28,17,pitting out
+Chase Purdy,4295,Tyt,61,44,21,43.119,284.698,Hattori Racing Enterprises,False,False,22,16,caution
+Will Rodgers,4321,Tyt,33,44,20,43.105,284.794,Reaume Brothers Racing,False,True,34,21,caution
+Spencer Boyd,4192,Chv,12,44,18,43.031,285.286,Young's Motorsports,False,False,30,23,caution
+Grant Enfinger,3978,Chv,23,44,16,42.997,285.508,GMS Racing,False,False,16,10,caution
+Chandler Smith,4312,Tyt,18,44,14,42.973,285.667,Kyle Busch Motorsports,False,False,12,5,caution
+Taylor Gray,4406,Frd,17,16,28,42.960,285.753,Team DGR,False,False,9,26,pitting out
+Kaz Grala,4191,Chv,02,27,8,42.955,285.788,Young's Motorsports,False,False,18,14,green
+Logan Bearden,4394,Chv,37,17,31,42.872,286.342,AM Racing,False,False,21,28,pitting out
+Christian Eckes,4268,Tyt,98,27,7,42.864,286.392,ThorSport Racing,False,False,8,6,green
+Tate Fogleman,4271,Tyt,30,44,19,42.841,286.550,On Point Motorsports,False,False,31,18,caution
+Tyler Ankrum,4296,Tyt,16,44,17,42.764,287.065,Hattori Racing Enterprises,False,False,10,7,caution
+Taylor Gray,4406,Frd,17,44,15,42.715,287.393,Team DGR,False,False,9,26,caution
+Tyler Ankrum,4296,Tyt,16,28,22,42.677,287.648,Hattori Racing Enterprises,False,False,10,7,caution
+Derek Kraus,4297,Chv,19,14,20,42.677,287.648,McAnally Hilgemann Racing,False,False,14,12,caution
+Carson Hocevar,4326,Chv,42,27,5,42.659,287.771,Niece Motorsports,False,False,6,8,green
+Parker Kligerman,3914,Chv,75,27,6,42.658,287.777,Henderson Motorsports,False,False,4,19,green
+Austin Wayne Self,4189,Chv,22,44,13,42.599,288.173,AM Racing,False,False,15,27,caution
+Ben Rhodes,4107,Tyt,99,14,17,42.564,288.410,ThorSport Racing,False,False,13,4,caution
+Stewart Friesen,4205,Tyt,52,27,4,42.531,288.634,Halmar Friesen Racing,False,False,7,9,green
+Matt Crafton,694,Tyt,88,44,12,42.492,288.900,ThorSport Racing,False,False,20,13,caution
+Derek Kraus,4297,Chv,19,44,11,42.426,289.351,McAnally Hilgemann Racing,False,False,14,12,caution
+Christian Eckes,4268,Tyt,98,44,10,42.361,289.794,ThorSport Racing,False,False,8,6,caution
+Dean Thompson,4414,Chv,40,25,32,42.280,290.351,Niece Motorsports,False,False,33,29,green
+Lawless Alan,4371,Chv,45,31,22,42.215,290.796,Niece Motorsports,False,False,24,11,caution
+Grant Enfinger,3978,Chv,23,31,19,42.198,290.911,GMS Racing,False,False,16,10,caution
+John Hunter Nemechek,4092,Tyt,4,31,21,42.193,290.946,Kyle Busch Motorsports,False,False,11,2,caution
+Lawless Alan,4371,Chv,45,44,9,42.189,290.978,Niece Motorsports,False,False,24,11,caution
+Tyler Ankrum,4296,Tyt,16,31,20,42.181,291.033,Hattori Racing Enterprises,False,False,10,7,caution
+Zane Smith,4272,Frd,38,31,11,42.180,291.040,Front Row Motorsports,False,False,2,1,caution
+Brad Perez,4421,Tyt,43,31,26,42.170,291.108,Reaume Brothers Racing,False,False,32,20,caution
+Parker Kligerman,3914,Chv,75,31,5,42.167,291.125,Henderson Motorsports,False,False,4,19,caution
+Will Rodgers,4321,Tyt,33,21,27,42.163,291.156,Reaume Brothers Racing,False,True,34,21,pitting out
+Carson Hocevar,4326,Chv,42,44,7,42.157,291.197,Niece Motorsports,False,False,6,8,caution
+Timmy Hill,3984,Tyt,56,31,24,42.153,291.225,Hill Motorsports,False,False,25,22,caution
+Taylor Gray,4406,Frd,17,31,10,42.148,291.262,Team DGR,False,False,9,26,caution
+Kaz Grala,4191,Chv,02,31,6,42.147,291.268,Young's Motorsports,False,False,18,14,caution
+Austin Wayne Self,4189,Chv,22,31,25,42.129,291.388,AM Racing,False,False,15,27,caution
+Stewart Friesen,4205,Tyt,52,31,4,42.123,291.429,Halmar Friesen Racing,False,False,7,9,caution
+Ben Rhodes,4107,Tyt,99,44,8,42.120,291.456,ThorSport Racing,False,False,13,4,caution
+Spencer Boyd,4192,Chv,12,31,23,42.115,291.488,Young's Motorsports,False,False,30,23,caution
+Matt Crafton,694,Tyt,88,31,18,42.100,291.589,ThorSport Racing,False,False,20,13,caution
+Kyle Busch,454,Tyt,51,27,2,42.096,291.620,Kyle Busch Motorsports,False,True,5,3,green
+Zane Smith,4272,Frd,38,44,6,42.094,291.636,Front Row Motorsports,False,False,2,1,caution
+Chandler Smith,4312,Tyt,18,31,2,42.093,291.639,Kyle Busch Motorsports,False,False,12,5,caution
+Carson Hocevar,4326,Chv,42,31,3,42.087,291.684,Niece Motorsports,False,False,6,8,caution
+Colby Howard,4344,Chv,91,31,8,42.082,291.713,McAnally Hilgemann Racing,False,False,26,24,caution
+Tanner Gray,4342,Frd,15,31,12,42.076,291.761,Team DGR,False,False,28,17,caution
+Kyle Busch,454,Tyt,51,31,1,42.074,291.770,Kyle Busch Motorsports,False,True,5,3,caution
+Jack Wood,4391,Chv,24,27,16,42.053,291.919,GMS Racing,False,False,27,32,pitting out
+Chandler Smith,4312,Tyt,18,27,3,42.040,292.009,Kyle Busch Motorsports,False,False,12,5,green
+Alex Bowman,4045,Chv,7,31,9,42.039,292.012,Spire Motorsports,False,True,3,25,caution
+Parker Kligerman,3914,Chv,75,44,3,42.033,292.053,Henderson Motorsports,False,False,4,19,caution
+Stewart Friesen,4205,Tyt,52,14,14,42.029,292.083,Halmar Friesen Racing,False,False,7,9,caution
+John Hunter Nemechek,4092,Tyt,4,44,5,41.996,292.317,Kyle Busch Motorsports,False,False,11,2,caution
+Chase Purdy,4295,Tyt,61,31,15,41.965,292.529,Hattori Racing Enterprises,False,False,22,16,caution
+Derek Kraus,4297,Chv,19,31,17,41.958,292.577,McAnally Hilgemann Racing,False,False,14,12,caution
+Christian Eckes,4268,Tyt,98,31,7,41.956,292.595,ThorSport Racing,False,False,8,6,caution
+Ben Rhodes,4107,Tyt,99,31,14,41.955,292.601,ThorSport Racing,False,False,13,4,caution
+Matt Jaskol,4381,Tyt,46,22,34,41.946,292.660,G2G Racing,False,False,35,33,caution
+Matt DiBenedetto,3916,Chv,25,31,13,41.944,292.679,Rackley W.A.R.,False,False,36,31,caution
+Alex Bowman,4045,Chv,7,13,5,41.921,292.838,Spire Motorsports,False,True,3,25,green
+Stewart Friesen,4205,Tyt,52,44,3,41.913,292.893,Halmar Friesen Racing,False,False,7,9,caution
+Ty Majeski,4235,Tyt,66,21,33,41.883,293.105,ThorSport Racing,False,False,19,30,pitting out
+Tate Fogleman,4271,Tyt,30,31,16,41.864,293.238,On Point Motorsports,False,False,31,18,caution
+Logan Bearden,4394,Chv,37,23,31,41.842,293.387,AM Racing,False,False,21,28,pitting out
+Timmy Hill,3984,Tyt,56,43,27,41.830,293.472,Hill Motorsports,False,False,25,22,pitting out
+Alex Bowman,4045,Chv,7,44,2,41.829,293.479,Spire Motorsports,False,True,3,25,caution
+Spencer Boyd,4192,Chv,12,27,22,41.812,293.601,Young's Motorsports,False,False,30,23,pitting out
+Parker Kligerman,3914,Chv,75,13,4,41.694,294.431,Henderson Motorsports,False,False,4,19,green
+Zane Smith,4272,Frd,38,27,1,41.687,294.482,Front Row Motorsports,False,False,2,1,pitting out
+Kyle Busch,454,Tyt,51,44,1,41.683,294.509,Kyle Busch Motorsports,False,True,5,3,caution
+Zane Smith,4272,Frd,38,28,16,41.679,294.534,Front Row Motorsports,False,False,2,1,caution
+Jack Wood,4391,Chv,24,14,13,41.675,294.565,GMS Racing,False,False,27,32,caution
+Hailie Deegan,4366,Frd,1,27,21,41.673,294.579,Team DGR,False,False,23,34,pitting out
+Kyle Busch,454,Tyt,51,13,2,41.353,296.859,Kyle Busch Motorsports,False,True,5,3,green
+Hailie Deegan,4366,Frd,1,14,11,41.235,297.706,Team DGR,False,False,23,34,caution
+Taylor Gray,4406,Frd,17,13,10,41.155,298.289,Team DGR,False,False,9,26,pitting out
+Logan Bearden,4394,Chv,37,8,33,41.017,299.287,AM Racing,False,False,21,28,green
+Kaz Grala,4191,Chv,02,14,15,41.015,299.303,Young's Motorsports,False,False,18,14,caution
+Logan Bearden,4394,Chv,37,12,33,41.006,299.372,AM Racing,False,False,21,28,pitting out
+Matt Jaskol,4381,Tyt,46,7,34,40.862,300.427,G2G Racing,False,False,35,33,pitting out
+Brad Perez,4421,Tyt,43,13,31,40.859,300.450,Reaume Brothers Racing,False,False,32,20,pitting out
+Matt Crafton,694,Tyt,88,14,9,40.768,301.115,ThorSport Racing,False,False,20,13,caution
+Colby Howard,4344,Chv,91,14,12,40.662,301.905,McAnally Hilgemann Racing,False,False,26,24,caution
+Matt DiBenedetto,3916,Chv,25,27,14,40.647,302.018,Rackley W.A.R.,False,False,36,31,pitting out
+Ty Majeski,4235,Tyt,66,37,30,40.598,302.383,ThorSport Racing,False,False,19,30,pitting out
+Tanner Gray,4342,Frd,15,14,10,40.585,302.476,Team DGR,False,False,28,17,caution
+Kaz Grala,4191,Chv,02,43,24,40.543,302.789,Young's Motorsports,False,False,18,14,pitting out
+Chase Purdy,4295,Tyt,61,14,7,40.517,302.985,Hattori Racing Enterprises,False,False,22,16,caution
+Grant Enfinger,3978,Chv,23,14,8,40.410,303.783,GMS Racing,False,False,16,10,caution
+Chandler Smith,4312,Tyt,18,14,5,40.336,304.343,Kyle Busch Motorsports,False,False,12,5,caution
+John Hunter Nemechek,4092,Tyt,4,14,6,40.213,305.276,Kyle Busch Motorsports,False,False,11,2,caution
+Kris Wright,4364,Chv,44,43,25,40.200,305.371,Niece Motorsports,False,False,17,15,pitting out
+Carson Hocevar,4326,Chv,42,14,4,40.181,305.518,Niece Motorsports,False,False,6,8,caution
+Taylor Gray,4406,Frd,17,14,30,40.124,305.952,Team DGR,False,False,9,26,caution
+Alex Bowman,4045,Chv,7,14,3,40.035,306.628,Spire Motorsports,False,True,3,25,caution
+Lawless Alan,4371,Chv,45,27,26,39.982,307.042,Niece Motorsports,False,False,24,11,pitting out
+Parker Kligerman,3914,Chv,75,14,2,39.935,307.398,Henderson Motorsports,False,False,4,19,caution
+Colby Howard,4344,Chv,91,43,26,39.921,307.506,McAnally Hilgemann Racing,False,False,26,24,pitting out
+Kris Wright,4364,Chv,44,27,23,39.913,307.567,Niece Motorsports,False,False,17,15,pitting out
+Dean Thompson,4414,Chv,40,13,27,39.841,308.128,Niece Motorsports,False,False,33,29,pitting out
+Kyle Busch,454,Tyt,51,14,1,39.796,308.476,Kyle Busch Motorsports,False,True,5,3,caution
+Tyler Ankrum,4296,Tyt,16,13,3,39.666,309.485,Hattori Racing Enterprises,False,False,10,7,pitting out
+Grant Enfinger,3978,Chv,23,27,25,39.626,309.797,GMS Racing,False,False,16,10,pitting out
+Tyler Ankrum,4296,Tyt,16,14,19,39.617,309.869,Hattori Racing Enterprises,False,False,10,7,caution
+Ben Rhodes,4107,Tyt,99,27,18,39.280,312.522,ThorSport Racing,False,False,13,4,pitting out
+Dean Thompson,4414,Chv,40,21,32,39.277,312.550,Niece Motorsports,False,False,33,29,pitting out
+Zane Smith,4272,Frd,38,14,16,39.189,313.251,Front Row Motorsports,False,False,2,1,caution
+Derek Kraus,4297,Chv,19,27,20,38.896,315.607,McAnally Hilgemann Racing,False,False,14,12,pitting out
+Timmy Hill,3984,Tyt,56,27,24,38.790,316.475,Hill Motorsports,False,False,25,22,pitting out
+Spencer Boyd,4192,Chv,12,13,29,38.760,316.722,Young's Motorsports,False,False,30,23,pitting out
+Tate Fogleman,4271,Tyt,30,13,25,38.727,316.990,On Point Motorsports,False,False,31,18,pitting out
+Kris Wright,4364,Chv,44,13,22,38.140,321.866,Niece Motorsports,False,False,17,15,pitting out
+Brad Perez,4421,Tyt,43,27,27,37.892,323.977,Reaume Brothers Racing,False,False,32,20,pitting out
+Lawless Alan,4371,Chv,45,13,23,37.855,324.289,Niece Motorsports,False,False,24,11,pitting out
+Zane Smith,4272,Frd,38,13,1,37.400,328.239,Front Row Motorsports,False,False,2,1,pitting out
+Christian Eckes,4268,Tyt,98,13,21,37.278,329.309,ThorSport Racing,False,False,8,6,pitting out
+Will Rodgers,4321,Tyt,33,13,30,36.850,333.132,Reaume Brothers Racing,False,True,34,21,pitting out
+Kris Wright,4364,Chv,44,31,27,36.825,333.356,Niece Motorsports,False,False,17,15,pitting out
+Derek Kraus,4297,Chv,19,13,20,36.615,335.275,McAnally Hilgemann Racing,False,False,14,12,pitting out
+Timmy Hill,3984,Tyt,56,41,27,36.249,338.657,Hill Motorsports,False,False,25,22,pitting out
+Ben Rhodes,4107,Tyt,99,13,19,35.907,341.886,ThorSport Racing,False,False,13,4,pitting out
+Timmy Hill,3984,Tyt,56,13,24,35.897,341.980,Hill Motorsports,False,False,25,22,pitting out
+Chase Purdy,4295,Tyt,61,21,28,35.539,345.420,Hattori Racing Enterprises,False,False,22,16,pitting out
+Stewart Friesen,4205,Tyt,52,13,18,35.184,348.911,Halmar Friesen Racing,False,False,7,9,pitting out
+Matt DiBenedetto,3916,Chv,25,13,28,34.673,354.046,Rackley W.A.R.,False,False,36,31,pitting out
+Austin Wayne Self,4189,Chv,22,1,36,34.648,354.302,AM Racing,False,False,15,27,pitting out
+Matt Crafton,694,Tyt,88,20,29,34.563,355.177,ThorSport Racing,False,False,20,13,pitting out
+Brad Perez,4421,Tyt,43,16,29,31.208,393.360,Reaume Brothers Racing,False,False,32,20,pitting out
+Will Rodgers,4321,Tyt,33,31,28,30.744,399.296,Reaume Brothers Racing,False,True,34,21,pitting out
+Will Rodgers,4321,Tyt,33,27,29,29.773,412.317,Reaume Brothers Racing,False,True,34,21,pitting out
+Matt Crafton,694,Tyt,88,27,30,29.013,423.115,ThorSport Racing,False,False,20,13,pitting out
+Jack Wood,4391,Chv,24,31,29,27.863,440.577,GMS Racing,False,False,27,32,"pitting in,pitting out"
+Austin Wayne Self,4189,Chv,22,5,33,26.202,468.507,AM Racing,False,False,15,27,pitting out
+Logan Bearden,4394,Chv,37,6,33,17.703,693.433,AM Racing,False,False,21,28,pitting out
+Dean Thompson,4414,Chv,40,15,33,8.565,1433.326,Niece Motorsports,False,False,33,29,"pitting out,pitting out"
+Matt Jaskol,4381,Tyt,46,3,35,7.499,1637.025,G2G Racing,False,False,35,33,"pitting out,pitting out,pitting in"
+Ty Majeski,4235,Tyt,66,16,33,7.220,1700.285,ThorSport Racing,False,False,19,30,pitting out

@@ -1,0 +1,1732 @@
+driver_name,driver_id,manufacturer,car_number,lap_number,running_position,lap_speed,lap_time,team,playoffs,points_ineligible,starting_position,finish_position,statuses
+Riley Herbst,4269,Frd,98,47,1,143.572,55.164,Stewart-Haas Racing,False,False,20,28,"pitting out,pitting in"
+Shane Van Gisbergen,4469,Chv,97,49,1,87.149,90.879,Kaulig Racing,False,False,1,1,green
+Kyle Larson,4030,Chv,17,49,3,87.038,90.995,Hendrick Motorsports,False,True,2,3,green
+Kyle Larson,4030,Chv,17,50,3,86.959,91.077,Hendrick Motorsports,False,True,2,3,pitting in
+Shane Van Gisbergen,4469,Chv,97,20,2,86.870,91.171,Kaulig Racing,False,False,1,1,green
+Kyle Larson,4030,Chv,17,12,1,86.864,91.177,Hendrick Motorsports,False,True,2,3,green
+Shane Van Gisbergen,4469,Chv,97,28,11,86.792,91.253,Kaulig Racing,False,False,1,1,green
+Shane Van Gisbergen,4469,Chv,97,12,2,86.699,91.351,Kaulig Racing,False,False,1,1,green
+Shane Van Gisbergen,4469,Chv,97,13,2,86.683,91.367,Kaulig Racing,False,False,1,1,green
+Sheldon Creed,4204,Tyt,18,21,13,86.653,91.399,Joe Gibbs Racing,False,False,37,26,green
+Kyle Larson,4030,Chv,17,19,1,86.651,91.401,Hendrick Motorsports,False,True,2,3,restart
+Parker Kligerman,3914,Chv,48,50,4,86.649,91.403,Big Machine Racing,False,False,7,4,pitting in
+Ty Gibbs,4368,Tyt,19,49,2,86.620,91.434,Joe Gibbs Racing,False,True,4,2,green
+Shane Van Gisbergen,4469,Chv,97,5,2,86.606,91.449,Kaulig Racing,False,False,1,1,green
+Austin Hill,4133,Chv,21,27,1,86.602,91.453,Richard Childress Racing,False,False,13,7,green
+Austin Hill,4133,Chv,21,22,6,86.583,91.473,Richard Childress Racing,False,False,13,7,green
+Ty Gibbs,4368,Tyt,19,30,6,86.570,91.487,Joe Gibbs Racing,False,True,4,2,green
+Shane Van Gisbergen,4469,Chv,97,7,1,86.568,91.489,Kaulig Racing,False,False,1,1,green
+Sammy Smith,4441,Chv,8,27,2,86.553,91.505,JR Motorsports,False,False,14,13,green
+Kyle Larson,4030,Chv,17,20,1,86.533,91.526,Hendrick Motorsports,False,True,2,3,green
+AJ Allmendinger,3774,Chv,16,20,3,86.531,91.528,Kaulig Racing,False,False,11,11,green
+Ty Gibbs,4368,Tyt,19,15,3,86.498,91.563,Joe Gibbs Racing,False,True,4,2,green
+Kyle Larson,4030,Chv,17,5,1,86.482,91.580,Hendrick Motorsports,False,True,2,3,green
+Austin Hill,4133,Chv,21,20,8,86.482,91.580,Richard Childress Racing,False,False,13,7,green
+Austin Hill,4133,Chv,21,28,1,86.463,91.600,Richard Childress Racing,False,False,13,7,green
+Kyle Larson,4030,Chv,17,22,1,86.462,91.601,Hendrick Motorsports,False,True,2,3,green
+Austin Hill,4133,Chv,21,21,7,86.443,91.621,Richard Childress Racing,False,False,13,7,green
+Parker Kligerman,3914,Chv,48,30,7,86.433,91.632,Big Machine Racing,False,False,7,4,green
+Ty Gibbs,4368,Tyt,19,12,3,86.419,91.646,Joe Gibbs Racing,False,True,4,2,green
+Kyle Larson,4030,Chv,17,2,2,86.411,91.655,Hendrick Motorsports,False,True,2,3,green
+Shane Van Gisbergen,4469,Chv,97,29,10,86.408,91.658,Kaulig Racing,False,False,1,1,green
+Parker Kligerman,3914,Chv,48,21,14,86.399,91.668,Big Machine Racing,False,False,7,4,green
+Sheldon Creed,4204,Tyt,18,29,5,86.396,91.671,Joe Gibbs Racing,False,False,37,26,green
+Shane Van Gisbergen,4469,Chv,97,22,2,86.370,91.698,Kaulig Racing,False,False,1,1,green
+Kyle Larson,4030,Chv,17,13,1,86.346,91.724,Hendrick Motorsports,False,True,2,3,green
+Shane Van Gisbergen,4469,Chv,97,50,1,86.322,91.750,Kaulig Racing,False,False,1,1,green
+Sammy Smith,4441,Chv,8,20,5,86.312,91.760,JR Motorsports,False,False,14,13,green
+Justin Allgaier,34,Chv,7,28,4,86.283,91.791,JR Motorsports,False,False,36,9,green
+AJ Allmendinger,3774,Chv,16,13,6,86.279,91.795,Kaulig Racing,False,False,11,11,green
+Ty Gibbs,4368,Tyt,19,50,2,86.279,91.795,Joe Gibbs Racing,False,True,4,2,pitting in
+Connor Mosack,4433,Chv,88,20,4,86.273,91.802,JR Motorsports,False,True,3,6,green
+Jesse Love,4463,Chv,2,27,3,86.266,91.809,Richard Childress Racing,False,False,8,5,green
+Shane Van Gisbergen,4469,Chv,97,19,2,86.253,91.823,Kaulig Racing,False,False,1,1,restart
+Austin Hill,4133,Chv,21,26,1,86.229,91.848,Richard Childress Racing,False,False,13,7,restart
+Ty Gibbs,4368,Tyt,19,2,3,86.228,91.849,Joe Gibbs Racing,False,True,4,2,green
+Kyle Larson,4030,Chv,17,28,10,86.227,91.851,Hendrick Motorsports,False,True,2,3,green
+Sheldon Creed,4204,Tyt,18,14,12,86.224,91.854,Joe Gibbs Racing,False,False,37,26,green
+Ty Gibbs,4368,Tyt,19,5,3,86.211,91.868,Joe Gibbs Racing,False,True,4,2,green
+Connor Mosack,4433,Chv,88,4,4,86.209,91.870,JR Motorsports,False,True,3,6,green
+AJ Allmendinger,3774,Chv,16,22,3,86.209,91.870,Kaulig Racing,False,False,11,11,pitting in
+Parker Kligerman,3914,Chv,48,49,4,86.204,91.875,Big Machine Racing,False,False,7,4,green
+Kyle Larson,4030,Chv,17,14,1,86.189,91.891,Hendrick Motorsports,False,True,2,3,green
+AJ Allmendinger,3774,Chv,16,27,34,86.170,91.911,Kaulig Racing,False,False,11,11,green
+Jesse Love,4463,Chv,2,28,3,86.166,91.916,Richard Childress Racing,False,False,8,5,green
+Sheldon Creed,4204,Tyt,18,27,6,86.159,91.923,Joe Gibbs Racing,False,False,37,26,green
+Parker Kligerman,3914,Chv,48,14,11,86.140,91.943,Big Machine Racing,False,False,7,4,green
+Shane Van Gisbergen,4469,Chv,97,15,1,86.135,91.949,Kaulig Racing,False,False,1,1,green
+Justin Allgaier,34,Chv,7,20,9,86.123,91.961,JR Motorsports,False,False,36,9,green
+Parker Kligerman,3914,Chv,48,27,7,86.108,91.977,Big Machine Racing,False,False,7,4,green
+Sammy Smith,4441,Chv,8,28,2,86.104,91.982,JR Motorsports,False,False,14,13,green
+Sam Mayer,4327,Chv,1,27,5,86.079,92.009,JR Motorsports,False,False,5,19,green
+Ty Gibbs,4368,Tyt,19,27,8,86.076,92.012,Joe Gibbs Racing,False,True,4,2,green
+Parker Kligerman,3914,Chv,48,22,14,86.068,92.020,Big Machine Racing,False,False,7,4,green
+Connor Mosack,4433,Chv,88,12,4,86.065,92.023,JR Motorsports,False,True,3,6,green
+Justin Allgaier,34,Chv,7,27,4,86.060,92.029,JR Motorsports,False,False,36,9,green
+Kyle Larson,4030,Chv,17,7,2,86.052,92.037,Hendrick Motorsports,False,True,2,3,green
+Connor Mosack,4433,Chv,88,5,4,86.048,92.042,JR Motorsports,False,True,3,6,green
+Sam Mayer,4327,Chv,1,21,12,86.048,92.042,JR Motorsports,False,False,5,19,green
+Ty Gibbs,4368,Tyt,19,7,3,86.040,92.050,Joe Gibbs Racing,False,True,4,2,green
+John Hunter Nemechek,4092,Tyt,20,30,9,86.035,92.056,Joe Gibbs Racing,False,True,6,25,green
+Shane Van Gisbergen,4469,Chv,97,14,2,86.020,92.072,Kaulig Racing,False,False,1,1,green
+Connor Mosack,4433,Chv,88,22,4,86.019,92.073,JR Motorsports,False,True,3,6,green
+Shane Van Gisbergen,4469,Chv,97,48,1,86.005,92.088,Kaulig Racing,False,False,1,1,restart
+Justin Allgaier,34,Chv,7,29,4,86.004,92.089,JR Motorsports,False,False,36,9,green
+Sheldon Creed,4204,Tyt,18,30,5,86.002,92.091,Joe Gibbs Racing,False,False,37,26,green
+Connor Mosack,4433,Chv,88,28,13,85.996,92.097,JR Motorsports,False,True,3,6,green
+AJ Allmendinger,3774,Chv,16,26,34,85.990,92.104,Kaulig Racing,False,False,11,11,restart
+Ty Gibbs,4368,Tyt,19,28,7,85.979,92.115,Joe Gibbs Racing,False,True,4,2,green
+Daniel Suarez,4113,Chv,36,20,10,85.969,92.126,DGM Racing,False,True,31,27,green
+Connor Mosack,4433,Chv,88,15,4,85.967,92.128,JR Motorsports,False,True,3,6,green
+Ty Gibbs,4368,Tyt,19,13,3,85.966,92.129,Joe Gibbs Racing,False,True,4,2,green
+Connor Mosack,4433,Chv,88,21,4,85.953,92.143,JR Motorsports,False,True,3,6,green
+Cole Custer,4104,Frd,00,12,5,85.950,92.147,Stewart-Haas Racing,False,False,10,18,green
+Connor Mosack,4433,Chv,88,13,4,85.924,92.175,JR Motorsports,False,True,3,6,green
+Shane Van Gisbergen,4469,Chv,97,2,1,85.895,92.206,Kaulig Racing,False,False,1,1,green
+AJ Allmendinger,3774,Chv,16,12,6,85.887,92.214,Kaulig Racing,False,False,11,11,green
+Sheldon Creed,4204,Tyt,18,12,12,85.883,92.219,Joe Gibbs Racing,False,False,37,26,green
+John Hunter Nemechek,4092,Tyt,20,28,9,85.876,92.226,Joe Gibbs Racing,False,True,6,25,green
+Sammy Smith,4441,Chv,8,30,2,85.856,92.247,JR Motorsports,False,False,14,13,green
+Cole Custer,4104,Frd,00,13,5,85.856,92.247,Stewart-Haas Racing,False,False,10,18,green
+Jesse Love,4463,Chv,2,29,3,85.852,92.252,Richard Childress Racing,False,False,8,5,green
+Cole Custer,4104,Frd,00,15,5,85.850,92.254,Stewart-Haas Racing,False,False,10,18,green
+Sam Mayer,4327,Chv,1,5,7,85.828,92.278,JR Motorsports,False,False,5,19,green
+Jesse Love,4463,Chv,2,3,5,85.824,92.282,Richard Childress Racing,False,False,8,5,green
+AJ Allmendinger,3774,Chv,16,21,3,85.813,92.294,Kaulig Racing,False,False,11,11,green
+Sheldon Creed,4204,Tyt,18,22,13,85.789,92.320,Joe Gibbs Racing,False,False,37,26,green
+Jesse Love,4463,Chv,2,21,11,85.783,92.326,Richard Childress Racing,False,False,8,5,green
+Jesse Love,4463,Chv,2,20,11,85.766,92.344,Richard Childress Racing,False,False,8,5,green
+Sheldon Creed,4204,Tyt,18,15,12,85.759,92.352,Joe Gibbs Racing,False,False,37,26,green
+Parker Kligerman,3914,Chv,48,28,6,85.738,92.374,Big Machine Racing,False,False,7,4,green
+Sheldon Creed,4204,Tyt,18,28,5,85.733,92.380,Joe Gibbs Racing,False,False,37,26,green
+Sammy Smith,4441,Chv,8,21,5,85.722,92.392,JR Motorsports,False,False,14,13,green
+Ty Gibbs,4368,Tyt,19,21,17,85.721,92.393,Joe Gibbs Racing,False,True,4,2,green
+Kyle Larson,4030,Chv,17,3,1,85.714,92.400,Hendrick Motorsports,False,True,2,3,green
+Sammy Smith,4441,Chv,8,22,5,85.711,92.404,JR Motorsports,False,False,14,13,green
+Parker Kligerman,3914,Chv,48,44,6,85.708,92.407,Big Machine Racing,False,False,7,4,green
+Austin Hill,4133,Chv,21,29,1,85.699,92.416,Richard Childress Racing,False,False,13,7,green
+Ty Gibbs,4368,Tyt,19,4,3,85.695,92.421,Joe Gibbs Racing,False,True,4,2,green
+Shane Van Gisbergen,4469,Chv,97,27,11,85.687,92.429,Kaulig Racing,False,False,1,1,green
+Cole Custer,4104,Frd,00,4,6,85.686,92.431,Stewart-Haas Racing,False,False,10,18,green
+Joey Logano,3859,Frd,15,28,12,85.682,92.435,AM Racing,False,True,15,8,green
+Sam Mayer,4327,Chv,1,30,8,85.663,92.455,JR Motorsports,False,False,5,19,green
+Sheldon Creed,4204,Tyt,18,5,16,85.661,92.458,Joe Gibbs Racing,False,False,37,26,green
+Sam Mayer,4327,Chv,1,4,7,85.660,92.459,JR Motorsports,False,False,5,19,green
+Cole Custer,4104,Frd,00,29,14,85.643,92.477,Stewart-Haas Racing,False,False,10,18,green
+Jesse Love,4463,Chv,2,4,5,85.636,92.484,Richard Childress Racing,False,False,8,5,green
+AJ Allmendinger,3774,Chv,16,15,6,85.635,92.486,Kaulig Racing,False,False,11,11,green
+AJ Allmendinger,3774,Chv,16,14,6,85.635,92.486,Kaulig Racing,False,False,11,11,green
+AJ Allmendinger,3774,Chv,16,6,8,85.631,92.490,Kaulig Racing,False,False,11,11,green
+Cole Custer,4104,Frd,00,5,6,85.625,92.496,Stewart-Haas Racing,False,False,10,18,green
+Daniel Suarez,4113,Chv,36,21,10,85.619,92.503,DGM Racing,False,True,31,27,green
+Sheldon Creed,4204,Tyt,18,4,17,85.614,92.508,Joe Gibbs Racing,False,False,37,26,green
+Shane Van Gisbergen,4469,Chv,97,4,2,85.613,92.509,Kaulig Racing,False,False,1,1,green
+Kyle Larson,4030,Chv,17,4,1,85.609,92.514,Hendrick Motorsports,False,True,2,3,green
+AJ Allmendinger,3774,Chv,16,19,3,85.603,92.520,Kaulig Racing,False,False,11,11,restart
+Kyle Larson,4030,Chv,17,44,7,85.598,92.525,Hendrick Motorsports,False,True,2,3,green
+Justin Allgaier,34,Chv,7,30,4,85.598,92.525,JR Motorsports,False,False,36,9,green
+Cole Custer,4104,Frd,00,3,6,85.598,92.526,Stewart-Haas Racing,False,False,10,18,green
+Jesse Love,4463,Chv,2,30,3,85.598,92.526,Richard Childress Racing,False,False,8,5,green
+Sammy Smith,4441,Chv,8,49,15,85.578,92.547,JR Motorsports,False,False,14,13,green
+Connor Mosack,4433,Chv,88,2,4,85.564,92.562,JR Motorsports,False,True,3,6,green
+Jesse Love,4463,Chv,2,7,5,85.563,92.563,Richard Childress Racing,False,False,8,5,green
+Ty Gibbs,4368,Tyt,19,14,3,85.562,92.564,Joe Gibbs Racing,False,True,4,2,green
+Austin Hill,4133,Chv,21,50,7,85.560,92.567,Richard Childress Racing,False,False,13,7,pitting in
+Parker Kligerman,3914,Chv,48,13,11,85.557,92.570,Big Machine Racing,False,False,7,4,green
+Justin Allgaier,34,Chv,7,22,9,85.544,92.584,JR Motorsports,False,False,36,9,green
+Kyle Larson,4030,Chv,17,29,11,85.537,92.591,Hendrick Motorsports,False,True,2,3,green
+Austin Hill,4133,Chv,21,30,1,85.537,92.591,Richard Childress Racing,False,False,13,7,green
+AJ Allmendinger,3774,Chv,16,4,9,85.535,92.594,Kaulig Racing,False,False,11,11,green
+Connor Mosack,4433,Chv,88,14,4,85.533,92.596,JR Motorsports,False,True,3,6,green
+Chandler Smith,4312,Tyt,81,4,8,85.526,92.603,Joe Gibbs Racing,False,False,9,38,green
+Cole Custer,4104,Frd,00,28,14,85.524,92.606,Stewart-Haas Racing,False,False,10,18,green
+Josh Williams,4106,Chv,11,22,8,85.522,92.608,Kaulig Racing,False,False,30,12,green
+John Hunter Nemechek,4092,Tyt,20,5,22,85.518,92.612,Joe Gibbs Racing,False,True,6,25,green
+Riley Herbst,4269,Frd,98,12,11,85.512,92.619,Stewart-Haas Racing,False,False,20,28,green
+Sam Mayer,4327,Chv,1,7,7,85.510,92.621,JR Motorsports,False,False,5,19,green
+Connor Mosack,4433,Chv,88,7,4,85.504,92.627,JR Motorsports,False,True,3,6,green
+Parker Kligerman,3914,Chv,48,12,13,85.503,92.628,Big Machine Racing,False,False,7,4,green
+Cole Custer,4104,Frd,00,7,6,85.503,92.628,Stewart-Haas Racing,False,False,10,18,green
+Josh Williams,4106,Chv,11,20,7,85.497,92.635,Kaulig Racing,False,False,30,12,green
+Sammy Smith,4441,Chv,8,29,2,85.491,92.641,JR Motorsports,False,False,14,13,green
+Sam Mayer,4327,Chv,1,3,7,85.477,92.657,JR Motorsports,False,False,5,19,green
+Kyle Larson,4030,Chv,17,27,10,85.466,92.668,Hendrick Motorsports,False,True,2,3,green
+Ty Gibbs,4368,Tyt,19,3,3,85.454,92.681,Joe Gibbs Racing,False,True,4,2,green
+Ty Gibbs,4368,Tyt,19,22,16,85.445,92.691,Joe Gibbs Racing,False,True,4,2,green
+Austin Hill,4133,Chv,21,13,8,85.441,92.696,Richard Childress Racing,False,False,13,7,green
+Cole Custer,4104,Frd,00,14,5,85.437,92.700,Stewart-Haas Racing,False,False,10,18,green
+Connor Mosack,4433,Chv,88,44,8,85.433,92.704,JR Motorsports,False,True,3,6,green
+Jesse Love,4463,Chv,2,35,1,85.429,92.709,Richard Childress Racing,False,False,8,5,restart
+Kyle Larson,4030,Chv,17,21,1,85.427,92.711,Hendrick Motorsports,False,True,2,3,green
+AJ Allmendinger,3774,Chv,16,5,8,85.424,92.714,Kaulig Racing,False,False,11,11,green
+Connor Mosack,4433,Chv,88,29,12,85.415,92.724,JR Motorsports,False,True,3,6,green
+Parker Retzlaff,4419,Chv,31,28,20,85.413,92.726,Jordan Anderson Racing,False,False,12,34,green
+Jesse Love,4463,Chv,2,22,11,85.403,92.737,Richard Childress Racing,False,False,8,5,green
+Connor Mosack,4433,Chv,88,3,4,85.401,92.739,JR Motorsports,False,True,3,6,green
+Sam Mayer,4327,Chv,1,20,12,85.381,92.761,JR Motorsports,False,False,5,19,green
+Ty Gibbs,4368,Tyt,19,35,2,85.379,92.763,Joe Gibbs Racing,False,True,4,2,restart
+Austin Green,4479,Chv,32,49,10,85.373,92.769,Jordan Anderson Racing,False,False,19,10,green
+Ty Gibbs,4368,Tyt,19,48,2,85.372,92.771,Joe Gibbs Racing,False,True,4,2,restart
+John Hunter Nemechek,4092,Tyt,20,27,9,85.369,92.774,Joe Gibbs Racing,False,True,6,25,green
+Jesse Love,4463,Chv,2,50,5,85.365,92.778,Richard Childress Racing,False,False,8,5,pitting in
+Sammy Smith,4441,Chv,8,6,9,85.361,92.782,JR Motorsports,False,False,14,13,green
+Anthony Alfredo,4301,Chv,5,29,15,85.356,92.788,Our Motorsports,False,False,18,30,green
+Austin Green,4479,Chv,32,28,19,85.355,92.789,Jordan Anderson Racing,False,False,19,10,green
+Jesse Love,4463,Chv,2,5,5,85.351,92.793,Richard Childress Racing,False,False,8,5,green
+Austin Hill,4133,Chv,21,4,11,85.351,92.793,Richard Childress Racing,False,False,13,7,green
+Joey Logano,3859,Frd,15,50,8,85.350,92.794,AM Racing,False,True,15,8,pitting in
+Riley Herbst,4269,Frd,98,29,17,85.348,92.797,Stewart-Haas Racing,False,False,20,28,green
+Sammy Smith,4441,Chv,8,7,9,85.337,92.809,JR Motorsports,False,False,14,13,green
+Parker Retzlaff,4419,Chv,31,29,19,85.328,92.818,Jordan Anderson Racing,False,False,12,34,green
+Sammy Smith,4441,Chv,8,12,10,85.326,92.821,JR Motorsports,False,False,14,13,green
+Austin Hill,4133,Chv,21,12,9,85.322,92.825,Richard Childress Racing,False,False,13,7,green
+Austin Green,4479,Chv,32,20,6,85.319,92.828,Jordan Anderson Racing,False,False,19,10,green
+Sam Mayer,4327,Chv,1,12,8,85.315,92.832,JR Motorsports,False,False,5,19,green
+Connor Mosack,4433,Chv,88,50,6,85.311,92.837,JR Motorsports,False,True,3,6,pitting in
+John Hunter Nemechek,4092,Tyt,20,21,15,85.306,92.842,Joe Gibbs Racing,False,True,6,25,green
+Sam Mayer,4327,Chv,1,22,12,85.306,92.842,JR Motorsports,False,False,5,19,green
+Shane Van Gisbergen,4469,Chv,97,21,2,85.303,92.845,Kaulig Racing,False,False,1,1,green
+Chandler Smith,4312,Tyt,81,3,8,85.299,92.850,Joe Gibbs Racing,False,False,9,38,green
+Austin Hill,4133,Chv,21,15,8,85.299,92.850,Richard Childress Racing,False,False,13,7,green
+AJ Allmendinger,3774,Chv,16,49,11,85.298,92.851,Kaulig Racing,False,False,11,11,green
+AJ Allmendinger,3774,Chv,16,7,8,85.297,92.852,Kaulig Racing,False,False,11,11,green
+Jesse Love,4463,Chv,2,13,7,85.293,92.856,Richard Childress Racing,False,False,8,5,green
+Shane Van Gisbergen,4469,Chv,97,3,2,85.280,92.870,Kaulig Racing,False,False,1,1,green
+Austin Green,4479,Chv,32,4,16,85.276,92.875,Jordan Anderson Racing,False,False,19,10,green
+Sammy Smith,4441,Chv,8,4,10,85.275,92.876,JR Motorsports,False,False,14,13,green
+Daniel Suarez,4113,Chv,36,22,10,85.272,92.879,DGM Racing,False,True,31,27,green
+Anthony Alfredo,4301,Chv,5,22,18,85.254,92.899,Our Motorsports,False,False,18,30,green
+Austin Hill,4133,Chv,21,49,7,85.248,92.905,Richard Childress Racing,False,False,13,7,green
+Justin Allgaier,34,Chv,7,21,9,85.242,92.912,JR Motorsports,False,False,36,9,green
+Austin Hill,4133,Chv,21,3,11,85.236,92.918,Richard Childress Racing,False,False,13,7,green
+Joey Logano,3859,Frd,15,49,8,85.214,92.942,AM Racing,False,True,15,8,green
+Austin Hill,4133,Chv,21,7,10,85.209,92.948,Richard Childress Racing,False,False,13,7,green
+Jesse Love,4463,Chv,2,15,7,85.197,92.961,Richard Childress Racing,False,False,8,5,green
+Austin Green,4479,Chv,32,29,18,85.196,92.962,Jordan Anderson Racing,False,False,19,10,green
+Parker Retzlaff,4419,Chv,31,14,16,85.195,92.963,Jordan Anderson Racing,False,False,12,34,green
+Sam Mayer,4327,Chv,1,15,9,85.193,92.965,JR Motorsports,False,False,5,19,green
+Parker Retzlaff,4419,Chv,31,4,12,85.190,92.969,Jordan Anderson Racing,False,False,12,34,green
+Jesse Love,4463,Chv,2,6,5,85.181,92.979,Richard Childress Racing,False,False,8,5,green
+Josh Williams,4106,Chv,11,50,12,85.180,92.980,Kaulig Racing,False,False,30,12,pitting in
+AJ Allmendinger,3774,Chv,16,44,11,85.178,92.982,Kaulig Racing,False,False,11,11,green
+Austin Green,4479,Chv,32,21,6,85.173,92.987,Jordan Anderson Racing,False,False,19,10,green
+AJ Allmendinger,3774,Chv,16,50,11,85.171,92.989,Kaulig Racing,False,False,11,11,pitting in
+Sammy Smith,4441,Chv,8,13,10,85.169,92.992,JR Motorsports,False,False,14,13,green
+Sam Mayer,4327,Chv,1,6,7,85.166,92.995,JR Motorsports,False,False,5,19,green
+Josh Williams,4106,Chv,11,49,12,85.163,92.998,Kaulig Racing,False,False,30,12,green
+Sheldon Creed,4204,Tyt,18,44,4,85.151,93.011,Joe Gibbs Racing,False,False,37,26,green
+Jesse Love,4463,Chv,2,44,1,85.145,93.018,Richard Childress Racing,False,False,8,5,green
+Shane Van Gisbergen,4469,Chv,97,44,3,85.144,93.019,Kaulig Racing,False,False,1,1,green
+Ty Gibbs,4368,Tyt,19,29,6,85.143,93.020,Joe Gibbs Racing,False,True,4,2,green
+Justin Allgaier,34,Chv,7,49,9,85.142,93.021,JR Motorsports,False,False,36,9,green
+Austin Green,4479,Chv,32,50,10,85.140,93.023,Jordan Anderson Racing,False,False,19,10,pitting in
+Joey Logano,3859,Frd,15,14,13,85.131,93.033,AM Racing,False,True,15,8,green
+John Hunter Nemechek,4092,Tyt,20,29,9,85.126,93.039,Joe Gibbs Racing,False,True,6,25,green
+Cole Custer,4104,Frd,00,6,6,85.123,93.042,Stewart-Haas Racing,False,False,10,18,green
+Riley Herbst,4269,Frd,98,4,15,85.116,93.050,Stewart-Haas Racing,False,False,20,28,green
+Alex Labbe,4225,Chv,07,4,14,85.116,93.050,SS GreenLight Racing,False,False,16,29,green
+Sam Mayer,4327,Chv,1,44,5,85.111,93.055,JR Motorsports,False,False,5,19,green
+AJ Allmendinger,3774,Chv,16,3,9,85.111,93.055,Kaulig Racing,False,False,11,11,green
+Sam Mayer,4327,Chv,1,29,8,85.105,93.062,JR Motorsports,False,False,5,19,green
+Shane Van Gisbergen,4469,Chv,97,30,10,85.103,93.064,Kaulig Racing,False,False,1,1,green
+Austin Green,4479,Chv,32,14,15,85.102,93.065,Jordan Anderson Racing,False,False,19,10,green
+Parker Kligerman,3914,Chv,48,15,10,85.099,93.068,Big Machine Racing,False,False,7,4,green
+Ty Gibbs,4368,Tyt,19,44,2,85.094,93.074,Joe Gibbs Racing,False,True,4,2,green
+Daniel Suarez,4113,Chv,36,28,21,85.087,93.081,DGM Racing,False,True,31,27,green
+John Hunter Nemechek,4092,Tyt,20,22,15,85.086,93.082,Joe Gibbs Racing,False,True,6,25,green
+Kyle Larson,4030,Chv,17,15,2,85.074,93.095,Hendrick Motorsports,False,True,2,3,green
+Jeb Burton,4018,Chv,27,49,17,85.071,93.099,Jordan Anderson Racing,False,False,23,15,green
+Brandon Jones,4085,Chv,9,29,16,85.071,93.099,JR Motorsports,False,False,32,17,green
+Sammy Smith,4441,Chv,8,26,2,85.071,93.099,JR Motorsports,False,False,14,13,restart
+Connor Mosack,4433,Chv,88,27,14,85.070,93.100,JR Motorsports,False,True,3,6,green
+Connor Mosack,4433,Chv,88,49,6,85.061,93.110,JR Motorsports,False,True,3,6,green
+Austin Hill,4133,Chv,21,6,10,85.057,93.114,Richard Childress Racing,False,False,13,7,green
+Parker Kligerman,3914,Chv,48,4,20,85.057,93.114,Big Machine Racing,False,False,7,4,green
+Ryan Sieg,3884,Frd,39,49,20,85.054,93.117,RSS Racing,False,False,22,16,green
+Justin Allgaier,34,Chv,7,50,9,85.052,93.120,JR Motorsports,False,False,36,9,pitting in
+John Hunter Nemechek,4092,Tyt,20,49,14,85.050,93.122,Joe Gibbs Racing,False,True,6,25,green
+Austin Hill,4133,Chv,21,5,11,85.043,93.129,Richard Childress Racing,False,False,13,7,green
+Riley Herbst,4269,Frd,98,28,18,85.041,93.132,Stewart-Haas Racing,False,False,20,28,green
+Austin Hill,4133,Chv,21,14,8,85.037,93.136,Richard Childress Racing,False,False,13,7,green
+Connor Mosack,4433,Chv,88,6,4,85.031,93.142,JR Motorsports,False,True,3,6,green
+Parker Kligerman,3914,Chv,48,5,20,85.028,93.146,Big Machine Racing,False,False,7,4,green
+Joey Logano,3859,Frd,15,21,16,85.020,93.155,AM Racing,False,True,15,8,green
+Jesse Love,4463,Chv,2,26,3,85.020,93.155,Richard Childress Racing,False,False,8,5,restart
+Parker Retzlaff,4419,Chv,31,5,12,85.014,93.161,Jordan Anderson Racing,False,False,12,34,green
+John Hunter Nemechek,4092,Tyt,20,14,14,85.013,93.162,Joe Gibbs Racing,False,True,6,25,green
+Ryan Sieg,3884,Frd,39,30,21,85.010,93.165,RSS Racing,False,False,22,16,green
+Daniel Suarez,4113,Chv,36,49,13,84.998,93.179,DGM Racing,False,True,31,27,green
+Connor Mosack,4433,Chv,88,19,4,84.994,93.183,JR Motorsports,False,True,3,6,restart
+Brennan Poole,4144,Chv,44,28,22,84.990,93.187,Alpha Prime Racing,False,False,25,20,green
+Jesse Love,4463,Chv,2,43,1,84.983,93.195,Richard Childress Racing,False,False,8,5,restart
+Parker Retzlaff,4419,Chv,31,15,16,84.937,93.246,Jordan Anderson Racing,False,False,12,34,green
+Sam Mayer,4327,Chv,1,14,9,84.922,93.262,JR Motorsports,False,False,5,19,green
+Sammy Smith,4441,Chv,8,5,10,84.915,93.270,JR Motorsports,False,False,14,13,green
+John Hunter Nemechek,4092,Tyt,20,15,14,84.915,93.270,Joe Gibbs Racing,False,True,6,25,green
+Ty Gibbs,4368,Tyt,19,43,2,84.907,93.279,Joe Gibbs Racing,False,True,4,2,restart
+Sammy Smith,4441,Chv,8,3,10,84.906,93.280,JR Motorsports,False,False,14,13,green
+Preston Pardus,4317,Chv,50,5,21,84.902,93.284,Pardus Racing Inc,False,False,17,32,green
+Josh Bilicki,4213,Chv,92,28,24,84.897,93.290,DGM Racing,False,False,24,36,green
+Jesse Love,4463,Chv,2,14,7,84.895,93.292,Richard Childress Racing,False,False,8,5,green
+Austin Green,4479,Chv,32,15,15,84.894,93.293,Jordan Anderson Racing,False,False,19,10,green
+Ryan Sieg,3884,Frd,39,28,23,84.888,93.299,RSS Racing,False,False,22,16,green
+Brandon Jones,4085,Chv,9,22,20,84.887,93.301,JR Motorsports,False,False,32,17,green
+Sheldon Creed,4204,Tyt,18,3,18,84.884,93.304,Joe Gibbs Racing,False,False,37,26,green
+Josh Williams,4106,Chv,11,21,8,84.875,93.314,Kaulig Racing,False,False,30,12,green
+Joey Logano,3859,Frd,15,29,13,84.871,93.318,AM Racing,False,True,15,8,green
+Shane Van Gisbergen,4469,Chv,97,6,1,84.848,93.343,Kaulig Racing,False,False,1,1,green
+Austin Hill,4133,Chv,21,35,3,84.846,93.346,Richard Childress Racing,False,False,13,7,restart
+Joey Logano,3859,Frd,15,4,13,84.838,93.354,AM Racing,False,True,15,8,green
+Joey Logano,3859,Frd,15,15,13,84.837,93.355,AM Racing,False,True,15,8,green
+Sam Mayer,4327,Chv,1,2,7,84.828,93.365,JR Motorsports,False,False,5,19,green
+Kyle Weatherman,4187,Chv,91,49,16,84.825,93.369,DGM Racing,False,False,28,14,green
+AJ Allmendinger,3774,Chv,16,2,9,84.824,93.370,Kaulig Racing,False,False,11,11,green
+Sheldon Creed,4204,Tyt,18,49,27,84.792,93.405,Joe Gibbs Racing,False,False,37,26,green
+Brennan Poole,4144,Chv,44,29,21,84.791,93.406,Alpha Prime Racing,False,False,25,20,green
+Jesse Love,4463,Chv,2,2,5,84.789,93.408,Richard Childress Racing,False,False,8,5,green
+Cole Custer,4104,Frd,00,2,6,84.787,93.410,Stewart-Haas Racing,False,False,10,18,green
+Josh Williams,4106,Chv,11,28,25,84.784,93.414,Kaulig Racing,False,False,30,12,green
+Brennan Poole,4144,Chv,44,30,19,84.779,93.419,Alpha Prime Racing,False,False,25,20,green
+Austin Green,4479,Chv,32,22,7,84.771,93.428,Jordan Anderson Racing,False,False,19,10,green
+Joey Logano,3859,Frd,15,22,17,84.768,93.431,AM Racing,False,True,15,8,green
+Chandler Smith,4312,Tyt,81,2,8,84.767,93.433,Joe Gibbs Racing,False,False,9,38,green
+Jeb Burton,4018,Chv,27,28,17,84.756,93.445,Jordan Anderson Racing,False,False,23,15,green
+Jesse Love,4463,Chv,2,12,7,84.754,93.447,Richard Childress Racing,False,False,8,5,green
+Ty Gibbs,4368,Tyt,19,6,3,84.754,93.447,Joe Gibbs Racing,False,True,4,2,green
+Sammy Smith,4441,Chv,8,2,10,84.753,93.448,JR Motorsports,False,False,14,13,green
+Sam Mayer,4327,Chv,1,13,9,84.745,93.457,JR Motorsports,False,False,5,19,green
+Sheldon Creed,4204,Tyt,18,6,14,84.728,93.476,Joe Gibbs Racing,False,False,37,26,green
+Connor Mosack,4433,Chv,88,30,12,84.712,93.493,JR Motorsports,False,True,3,6,green
+Leland Honeyman Jr.,4449,Chv,42,22,19,84.696,93.511,Young's Motorsports,False,False,21,31,green
+Sammy Smith,4441,Chv,8,19,5,84.692,93.515,JR Motorsports,False,False,14,13,restart
+AJ Allmendinger,3774,Chv,16,28,33,84.688,93.520,Kaulig Racing,False,False,11,11,green
+Ryan Sieg,3884,Frd,39,50,16,84.675,93.534,RSS Racing,False,False,22,16,pitting in
+Cole Custer,4104,Frd,00,27,15,84.672,93.537,Stewart-Haas Racing,False,False,10,18,green
+Parker Kligerman,3914,Chv,48,6,18,84.666,93.544,Big Machine Racing,False,False,7,4,green
+Brandon Jones,4085,Chv,9,28,16,84.661,93.550,JR Motorsports,False,False,32,17,green
+AJ Allmendinger,3774,Chv,16,29,33,84.649,93.563,Kaulig Racing,False,False,11,11,green
+Jeb Burton,4018,Chv,27,4,19,84.644,93.568,Jordan Anderson Racing,False,False,23,15,green
+Austin Hill,4133,Chv,21,2,11,84.644,93.568,Richard Childress Racing,False,False,13,7,green
+Austin Green,4479,Chv,32,12,16,84.641,93.572,Jordan Anderson Racing,False,False,19,10,green
+Parker Retzlaff,4419,Chv,31,12,17,84.631,93.583,Jordan Anderson Racing,False,False,12,34,green
+Jeb Burton,4018,Chv,27,5,19,84.631,93.583,Jordan Anderson Racing,False,False,23,15,green
+Sam Mayer,4327,Chv,1,26,5,84.630,93.584,JR Motorsports,False,False,5,19,restart
+Parker Kligerman,3914,Chv,48,29,7,84.605,93.612,Big Machine Racing,False,False,7,4,green
+Andre Castro,4466,Chv,14,28,26,84.604,93.613,SS GreenLight Racing,False,False,33,35,green
+Anthony Alfredo,4301,Chv,5,5,18,84.597,93.620,Our Motorsports,False,False,18,30,green
+Sam Mayer,4327,Chv,1,49,23,84.596,93.622,JR Motorsports,False,False,5,19,green
+Jesse Love,4463,Chv,2,49,5,84.576,93.644,Richard Childress Racing,False,False,8,5,green
+Riley Herbst,4269,Frd,98,27,18,84.567,93.653,Stewart-Haas Racing,False,False,20,28,green
+Joey Logano,3859,Frd,15,3,13,84.567,93.653,AM Racing,False,True,15,8,green
+Riley Herbst,4269,Frd,98,5,14,84.562,93.659,Stewart-Haas Racing,False,False,20,28,green
+John Hunter Nemechek,4092,Tyt,20,4,23,84.546,93.677,Joe Gibbs Racing,False,True,6,25,green
+Austin Hill,4133,Chv,21,44,9,84.540,93.683,Richard Childress Racing,False,False,13,7,green
+John Hunter Nemechek,4092,Tyt,20,6,21,84.539,93.685,Joe Gibbs Racing,False,True,6,25,green
+Riley Herbst,4269,Frd,98,3,15,84.538,93.686,Stewart-Haas Racing,False,False,20,28,green
+Justin Allgaier,34,Chv,7,26,4,84.527,93.698,JR Motorsports,False,False,36,9,restart
+Parker Retzlaff,4419,Chv,31,3,12,84.524,93.701,Jordan Anderson Racing,False,False,12,34,green
+Leland Honeyman Jr.,4449,Chv,42,28,30,84.518,93.708,Young's Motorsports,False,False,21,31,green
+Kyle Larson,4030,Chv,17,11,1,84.510,93.717,Hendrick Motorsports,False,True,2,3,restart
+Joey Logano,3859,Frd,15,44,10,84.490,93.739,AM Racing,False,True,15,8,green
+Josh Williams,4106,Chv,11,6,23,84.490,93.739,Kaulig Racing,False,False,30,12,green
+Sammy Smith,4441,Chv,8,14,10,84.457,93.776,JR Motorsports,False,False,14,13,green
+Kyle Larson,4030,Chv,17,30,11,84.430,93.806,Hendrick Motorsports,False,True,2,3,green
+Riley Herbst,4269,Frd,98,6,12,84.412,93.825,Stewart-Haas Racing,False,False,20,28,green
+Ryan Ellis,4029,Chv,43,29,27,84.412,93.825,Alpha Prime Racing,False,False,27,21,green
+Austin Green,4479,Chv,32,6,16,84.410,93.828,Jordan Anderson Racing,False,False,19,10,green
+John Hunter Nemechek,4092,Tyt,20,12,15,84.401,93.838,Joe Gibbs Racing,False,True,6,25,green
+Daniel Suarez,4113,Chv,36,30,22,84.389,93.851,DGM Racing,False,True,31,27,green
+Alex Labbe,4225,Chv,07,3,14,84.385,93.856,SS GreenLight Racing,False,False,16,29,green
+Daniel Suarez,4113,Chv,36,12,27,84.375,93.867,DGM Racing,False,True,31,27,green
+Sheldon Creed,4204,Tyt,18,35,4,84.357,93.887,Joe Gibbs Racing,False,False,37,26,restart
+Josh Bilicki,4213,Chv,92,29,24,84.356,93.888,DGM Racing,False,False,24,36,green
+Blaine Perkins,4376,Frd,29,25,35,84.355,93.889,RSS Racing,False,False,29,24,caution
+Joey Logano,3859,Frd,15,5,13,84.341,93.904,AM Racing,False,True,15,8,green
+Josh Williams,4106,Chv,11,29,25,84.333,93.913,Kaulig Racing,False,False,30,12,green
+Andre Castro,4466,Chv,14,29,26,84.331,93.916,SS GreenLight Racing,False,False,33,35,green
+Austin Green,4479,Chv,32,5,17,84.324,93.923,Jordan Anderson Racing,False,False,19,10,green
+Riley Herbst,4269,Frd,98,30,15,84.324,93.923,Stewart-Haas Racing,False,False,20,28,green
+Alex Labbe,4225,Chv,07,14,18,84.324,93.923,SS GreenLight Racing,False,False,16,29,green
+Anthony Alfredo,4301,Chv,5,14,17,84.322,93.926,Our Motorsports,False,False,18,30,green
+Jeb Burton,4018,Chv,27,22,21,84.315,93.934,Jordan Anderson Racing,False,False,23,15,green
+Leland Honeyman Jr.,4449,Chv,42,13,22,84.313,93.936,Young's Motorsports,False,False,21,31,green
+Sage Karam,4409,Tyt,26,28,28,84.302,93.948,Sam Hunt Racing,False,False,38,33,green
+Sheldon Creed,4204,Tyt,18,20,13,84.291,93.960,Joe Gibbs Racing,False,False,37,26,green
+Shane Van Gisbergen,4469,Chv,97,35,6,84.281,93.971,Kaulig Racing,False,False,1,1,restart
+Daniel Suarez,4113,Chv,36,14,24,84.274,93.979,DGM Racing,False,True,31,27,green
+Ryan Ellis,4029,Chv,43,28,27,84.225,94.034,Alpha Prime Racing,False,False,27,21,green
+Kyle Larson,4030,Chv,17,6,2,84.221,94.038,Hendrick Motorsports,False,True,2,3,green
+Kyle Weatherman,4187,Chv,91,12,28,84.221,94.038,DGM Racing,False,False,28,14,green
+Sam Mayer,4327,Chv,1,43,4,84.211,94.050,JR Motorsports,False,False,5,19,restart
+Preston Pardus,4317,Chv,50,28,29,84.211,94.049,Pardus Racing Inc,False,False,17,32,green
+Sam Mayer,4327,Chv,1,35,5,84.209,94.052,JR Motorsports,False,False,5,19,restart
+Shane Van Gisbergen,4469,Chv,97,43,3,84.208,94.053,Kaulig Racing,False,False,1,1,restart
+Sheldon Creed,4204,Tyt,18,26,6,84.206,94.055,Joe Gibbs Racing,False,False,37,26,restart
+Parker Kligerman,3914,Chv,48,26,7,84.203,94.058,Big Machine Racing,False,False,7,4,restart
+Sam Mayer,4327,Chv,1,28,8,84.203,94.058,JR Motorsports,False,False,5,19,green
+Sage Karam,4409,Tyt,26,21,34,84.200,94.062,Sam Hunt Racing,False,False,38,33,green
+Preston Pardus,4317,Chv,50,21,31,84.197,94.065,Pardus Racing Inc,False,False,17,32,green
+Parker Kligerman,3914,Chv,48,20,14,84.171,94.094,Big Machine Racing,False,False,7,4,green
+Alex Labbe,4225,Chv,07,12,19,84.161,94.105,SS GreenLight Racing,False,False,16,29,green
+Kyle Larson,4030,Chv,17,48,4,84.160,94.107,Hendrick Motorsports,False,True,2,3,restart
+Sammy Smith,4441,Chv,8,15,11,84.154,94.113,JR Motorsports,False,False,14,13,green
+Anthony Alfredo,4301,Chv,5,6,17,84.140,94.129,Our Motorsports,False,False,18,30,green
+Ryan Sieg,3884,Frd,39,29,22,84.127,94.143,RSS Racing,False,False,22,16,green
+Austin Green,4479,Chv,32,44,12,84.124,94.147,Jordan Anderson Racing,False,False,19,10,green
+Leland Honeyman Jr.,4449,Chv,42,29,30,84.123,94.148,Young's Motorsports,False,False,21,31,green
+Sage Karam,4409,Tyt,26,22,34,84.119,94.152,Sam Hunt Racing,False,False,38,33,green
+Cole Custer,4104,Frd,00,21,26,84.119,94.152,Stewart-Haas Racing,False,False,10,18,green
+Parker Retzlaff,4419,Chv,31,7,11,84.108,94.165,Jordan Anderson Racing,False,False,12,34,green
+Parker Kligerman,3914,Chv,48,3,22,84.105,94.168,Big Machine Racing,False,False,7,4,green
+Anthony Alfredo,4301,Chv,5,12,18,84.103,94.170,Our Motorsports,False,False,18,30,green
+Preston Pardus,4317,Chv,50,6,20,84.101,94.172,Pardus Racing Inc,False,False,17,32,green
+John Hunter Nemechek,4092,Tyt,20,20,15,84.100,94.174,Joe Gibbs Racing,False,True,6,25,green
+Joey Logano,3859,Frd,15,30,13,84.099,94.175,AM Racing,False,True,15,8,green
+Austin Green,4479,Chv,32,19,6,84.096,94.178,Jordan Anderson Racing,False,False,19,10,restart
+Sammy Smith,4441,Chv,8,50,13,84.089,94.186,JR Motorsports,False,False,14,13,pitting in
+Leland Honeyman Jr.,4449,Chv,42,6,22,84.086,94.189,Young's Motorsports,False,False,21,31,green
+Kyle Weatherman,4187,Chv,91,50,14,84.082,94.194,DGM Racing,False,False,28,14,pitting in
+Ty Gibbs,4368,Tyt,19,26,8,84.080,94.196,Joe Gibbs Racing,False,True,4,2,restart
+Ryan Sieg,3884,Frd,39,27,23,84.076,94.200,RSS Racing,False,False,22,16,green
+Daniel Suarez,4113,Chv,36,5,30,84.059,94.219,DGM Racing,False,True,31,27,green
+Ty Gibbs,4368,Tyt,19,11,3,84.055,94.224,Joe Gibbs Racing,False,True,4,2,restart
+Justin Allgaier,34,Chv,7,5,29,84.051,94.229,JR Motorsports,False,False,36,9,green
+Shane Van Gisbergen,4469,Chv,97,11,2,84.050,94.230,Kaulig Racing,False,False,1,1,restart
+Parker Retzlaff,4419,Chv,31,6,11,84.038,94.243,Jordan Anderson Racing,False,False,12,34,green
+Daniel Suarez,4113,Chv,36,6,27,84.027,94.255,DGM Racing,False,True,31,27,green
+Joey Logano,3859,Frd,15,27,12,84.002,94.283,AM Racing,False,True,15,8,green
+Jeb Burton,4018,Chv,27,12,20,83.993,94.294,Jordan Anderson Racing,False,False,23,15,green
+Cole Custer,4104,Frd,00,49,18,83.991,94.296,Stewart-Haas Racing,False,False,10,18,green
+Brennan Poole,4144,Chv,44,12,22,83.987,94.300,Alpha Prime Racing,False,False,25,20,green
+Josh Williams,4106,Chv,11,12,26,83.981,94.307,Kaulig Racing,False,False,30,12,green
+Cole Custer,4104,Frd,00,20,27,83.977,94.311,Stewart-Haas Racing,False,False,10,18,green
+Kyle Sieg,4388,Frd,28,14,29,83.977,94.311,RSS Racing,False,False,35,22,green
+Preston Pardus,4317,Chv,50,29,29,83.975,94.314,Pardus Racing Inc,False,False,17,32,green
+Sage Karam,4409,Tyt,26,29,28,83.970,94.319,Sam Hunt Racing,False,False,38,33,green
+Justin Allgaier,34,Chv,7,44,17,83.961,94.329,JR Motorsports,False,False,36,9,green
+Josh Williams,4106,Chv,11,13,23,83.958,94.333,Kaulig Racing,False,False,30,12,green
+Connor Mosack,4433,Chv,88,35,8,83.946,94.346,JR Motorsports,False,True,3,6,restart
+Sage Karam,4409,Tyt,26,20,34,83.945,94.347,Sam Hunt Racing,False,False,38,33,green
+Riley Herbst,4269,Frd,98,21,25,83.943,94.350,Stewart-Haas Racing,False,False,20,28,green
+Jeb Burton,4018,Chv,27,30,18,83.940,94.353,Jordan Anderson Racing,False,False,23,15,green
+Ty Gibbs,4368,Tyt,19,20,19,83.939,94.354,Joe Gibbs Racing,False,True,4,2,green
+Josh Bilicki,4213,Chv,92,30,23,83.937,94.356,DGM Racing,False,False,24,36,green
+Brandon Jones,4085,Chv,9,49,19,83.935,94.359,JR Motorsports,False,False,32,17,green
+Anthony Alfredo,4301,Chv,5,21,18,83.933,94.361,Our Motorsports,False,False,18,30,green
+Leland Honeyman Jr.,4449,Chv,42,14,21,83.929,94.366,Young's Motorsports,False,False,21,31,green
+Sheldon Creed,4204,Tyt,18,50,26,83.926,94.369,Joe Gibbs Racing,False,False,37,26,green
+Joey Logano,3859,Frd,15,20,16,83.921,94.375,AM Racing,False,True,15,8,green
+Preston Pardus,4317,Chv,50,12,21,83.920,94.376,Pardus Racing Inc,False,False,17,32,pitting in
+Leland Honeyman Jr.,4449,Chv,42,5,23,83.916,94.380,Young's Motorsports,False,False,21,31,green
+Leland Honeyman Jr.,4449,Chv,42,20,20,83.913,94.384,Young's Motorsports,False,False,21,31,green
+Sheldon Creed,4204,Tyt,18,2,21,83.895,94.404,Joe Gibbs Racing,False,False,37,26,green
+Connor Mosack,4433,Chv,88,48,6,83.893,94.406,JR Motorsports,False,True,3,6,restart
+Sheldon Creed,4204,Tyt,18,43,5,83.885,94.415,Joe Gibbs Racing,False,False,37,26,restart
+Leland Honeyman Jr.,4449,Chv,42,21,19,83.877,94.424,Young's Motorsports,False,False,21,31,green
+Brennan Poole,4144,Chv,44,14,20,83.868,94.434,Alpha Prime Racing,False,False,25,20,green
+Kyle Weatherman,4187,Chv,91,14,26,83.867,94.435,DGM Racing,False,False,28,14,green
+Alex Labbe,4225,Chv,07,5,15,83.865,94.437,SS GreenLight Racing,False,False,16,29,green
+Jeb Burton,4018,Chv,27,50,15,83.863,94.440,Jordan Anderson Racing,False,False,23,15,pitting in
+Kyle Sieg,4388,Frd,28,12,31,83.860,94.443,RSS Racing,False,False,35,22,green
+Sage Karam,4409,Tyt,26,14,30,83.860,94.443,Sam Hunt Racing,False,False,38,33,green
+Riley Herbst,4269,Frd,98,22,23,83.857,94.446,Stewart-Haas Racing,False,False,20,28,green
+Preston Pardus,4317,Chv,50,4,21,83.855,94.449,Pardus Racing Inc,False,False,17,32,green
+Kyle Sieg,4388,Frd,28,29,31,83.849,94.456,RSS Racing,False,False,35,22,green
+Ryan Ellis,4029,Chv,43,14,27,83.845,94.460,Alpha Prime Racing,False,False,27,21,green
+Jeb Burton,4018,Chv,27,14,19,83.841,94.464,Jordan Anderson Racing,False,False,23,15,green
+Ryan Ellis,4029,Chv,43,49,22,83.841,94.465,Alpha Prime Racing,False,False,27,21,green
+Cole Custer,4104,Frd,00,22,24,83.840,94.466,Stewart-Haas Racing,False,False,10,18,green
+Parker Kligerman,3914,Chv,48,48,5,83.836,94.470,Big Machine Racing,False,False,7,4,restart
+Blaine Perkins,4376,Frd,29,26,35,83.833,94.473,RSS Racing,False,False,29,24,restart
+Anthony Alfredo,4301,Chv,5,30,14,83.809,94.501,Our Motorsports,False,False,18,30,green
+Brandon Jones,4085,Chv,9,4,27,83.802,94.508,JR Motorsports,False,False,32,17,green
+Ryan Sieg,3884,Frd,39,5,32,83.802,94.509,RSS Racing,False,False,22,16,green
+Jesse Love,4463,Chv,2,48,3,83.787,94.525,Richard Childress Racing,False,False,8,5,restart
+Sam Mayer,4327,Chv,1,50,19,83.781,94.532,JR Motorsports,False,False,5,19,pitting in
+Brandon Jones,4085,Chv,9,12,23,83.778,94.536,JR Motorsports,False,False,32,17,green
+Preston Pardus,4317,Chv,50,19,32,83.763,94.553,Pardus Racing Inc,False,False,17,32,restart
+Kyle Sieg,4388,Frd,28,28,31,83.757,94.559,RSS Racing,False,False,35,22,green
+Austin Green,4479,Chv,32,3,16,83.755,94.562,Jordan Anderson Racing,False,False,19,10,green
+Connor Mosack,4433,Chv,88,11,4,83.755,94.562,JR Motorsports,False,True,3,6,restart
+Andre Castro,4466,Chv,14,14,28,83.744,94.574,SS GreenLight Racing,False,False,33,35,green
+Parker Retzlaff,4419,Chv,31,22,22,83.736,94.583,Jordan Anderson Racing,False,False,12,34,green
+Josh Williams,4106,Chv,11,3,24,83.729,94.591,Kaulig Racing,False,False,30,12,green
+John Hunter Nemechek,4092,Tyt,20,3,25,83.725,94.595,Joe Gibbs Racing,False,True,6,25,green
+Joey Logano,3859,Frd,15,6,13,83.718,94.603,AM Racing,False,True,15,8,green
+Brandon Jones,4085,Chv,9,3,27,83.702,94.621,JR Motorsports,False,False,32,17,green
+Anthony Alfredo,4301,Chv,5,4,18,83.697,94.627,Our Motorsports,False,False,18,30,green
+Anthony Alfredo,4301,Chv,5,28,15,83.693,94.632,Our Motorsports,False,False,18,30,green
+John Hunter Nemechek,4092,Tyt,20,2,26,83.686,94.640,Joe Gibbs Racing,False,True,6,25,green
+Brandon Jones,4085,Chv,9,50,17,83.686,94.639,JR Motorsports,False,False,32,17,green
+Andre Castro,4466,Chv,14,21,30,83.685,94.641,SS GreenLight Racing,False,False,33,35,green
+Kyle Larson,4030,Chv,17,43,7,83.668,94.660,Hendrick Motorsports,False,True,2,3,restart
+Shane Van Gisbergen,4469,Chv,97,1,1,83.667,94.661,Kaulig Racing,False,False,1,1,start
+Josh Bilicki,4213,Chv,92,14,31,83.657,94.672,DGM Racing,False,False,24,36,green
+Blaine Perkins,4376,Frd,29,24,35,83.657,94.672,RSS Racing,False,False,29,24,caution
+Kyle Weatherman,4187,Chv,91,21,23,83.654,94.676,DGM Racing,False,False,28,14,green
+Blaine Perkins,4376,Frd,29,11,37,83.647,94.684,RSS Racing,False,False,29,24,restart
+Justin Allgaier,34,Chv,7,48,9,83.645,94.686,JR Motorsports,False,False,36,9,restart
+Kyle Weatherman,4187,Chv,91,5,31,83.641,94.690,DGM Racing,False,False,28,14,green
+Parker Kligerman,3914,Chv,48,2,23,83.640,94.691,Big Machine Racing,False,False,7,4,green
+Josh Bilicki,4213,Chv,92,21,28,83.640,94.691,DGM Racing,False,False,24,36,green
+Austin Hill,4133,Chv,21,48,7,83.625,94.708,Richard Childress Racing,False,False,13,7,restart
+Sage Karam,4409,Tyt,26,19,34,83.620,94.714,Sam Hunt Racing,False,False,38,33,restart
+Joey Logano,3859,Frd,15,12,14,83.618,94.717,AM Racing,False,True,15,8,green
+Blaine Perkins,4376,Frd,29,49,26,83.614,94.721,RSS Racing,False,False,29,24,green
+Kyle Larson,4030,Chv,17,26,12,83.612,94.723,Hendrick Motorsports,False,True,2,3,restart
+Ryan Sieg,3884,Frd,39,21,24,83.610,94.725,RSS Racing,False,False,22,16,green
+Parker Kligerman,3914,Chv,48,43,6,83.607,94.729,Big Machine Racing,False,False,7,4,restart
+Brennan Poole,4144,Chv,44,4,26,83.591,94.747,Alpha Prime Racing,False,False,25,20,green
+Daniel Suarez,4113,Chv,36,27,21,83.584,94.755,DGM Racing,False,True,31,27,green
+Ryan Ellis,4029,Chv,43,12,29,83.580,94.760,Alpha Prime Racing,False,False,27,21,green
+Ryan Ellis,4029,Chv,43,21,29,83.578,94.762,Alpha Prime Racing,False,False,27,21,green
+Kyle Larson,4030,Chv,17,35,9,83.573,94.767,Hendrick Motorsports,False,True,2,3,restart
+Ryan Sieg,3884,Frd,39,12,24,83.573,94.768,RSS Racing,False,False,22,16,green
+Brennan Poole,4144,Chv,44,27,22,83.573,94.768,Alpha Prime Racing,False,False,25,20,green
+Jeb Burton,4018,Chv,27,21,22,83.558,94.785,Jordan Anderson Racing,False,False,23,15,green
+Parker Retzlaff,4419,Chv,31,27,20,83.558,94.784,Jordan Anderson Racing,False,False,12,34,green
+Andre Castro,4466,Chv,14,13,28,83.548,94.796,SS GreenLight Racing,False,False,33,35,green
+Parker Kligerman,3914,Chv,48,35,7,83.542,94.803,Big Machine Racing,False,False,7,4,restart
+Brandon Jones,4085,Chv,9,21,20,83.539,94.806,JR Motorsports,False,False,32,17,green
+Cole Custer,4104,Frd,00,19,30,83.534,94.812,Stewart-Haas Racing,False,False,10,18,restart
+Kyle Weatherman,4187,Chv,91,20,23,83.521,94.826,DGM Racing,False,False,28,14,green
+Austin Green,4479,Chv,32,27,19,83.513,94.835,Jordan Anderson Racing,False,False,19,10,green
+Cole Custer,4104,Frd,00,11,5,83.503,94.847,Stewart-Haas Racing,False,False,10,18,restart
+Austin Green,4479,Chv,32,30,17,83.500,94.850,Jordan Anderson Racing,False,False,19,10,green
+Jeb Burton,4018,Chv,27,29,20,83.499,94.852,Jordan Anderson Racing,False,False,23,15,green
+Brennan Poole,4144,Chv,44,6,24,83.494,94.857,Alpha Prime Racing,False,False,25,20,green
+Chandler Smith,4312,Tyt,81,5,9,83.491,94.861,Joe Gibbs Racing,False,False,9,38,pitting in
+Riley Herbst,4269,Frd,98,2,15,83.477,94.876,Stewart-Haas Racing,False,False,20,28,green
+Leland Honeyman Jr.,4449,Chv,42,4,22,83.460,94.896,Young's Motorsports,False,False,21,31,green
+Jeb Burton,4018,Chv,27,6,19,83.447,94.910,Jordan Anderson Racing,False,False,23,15,green
+Kyle Sieg,4388,Frd,28,21,32,83.439,94.920,RSS Racing,False,False,35,22,green
+Anthony Alfredo,4301,Chv,5,27,13,83.427,94.933,Our Motorsports,False,False,18,30,green
+Josh Bilicki,4213,Chv,92,12,33,83.421,94.940,DGM Racing,False,False,24,36,green
+Kyle Sieg,4388,Frd,28,49,25,83.405,94.958,RSS Racing,False,False,35,22,green
+Daniel Suarez,4113,Chv,36,44,13,83.397,94.967,DGM Racing,False,True,31,27,green
+Riley Herbst,4269,Frd,98,20,26,83.396,94.969,Stewart-Haas Racing,False,False,20,28,green
+Andre Castro,4466,Chv,14,30,25,83.386,94.980,SS GreenLight Racing,False,False,33,35,green
+Anthony Alfredo,4301,Chv,5,2,16,83.385,94.981,Our Motorsports,False,False,18,30,green
+Josh Williams,4106,Chv,11,2,25,83.376,94.991,Kaulig Racing,False,False,30,12,green
+Alex Labbe,4225,Chv,07,6,15,83.356,95.014,SS GreenLight Racing,False,False,16,29,green
+Josh Williams,4106,Chv,11,14,23,83.340,95.032,Kaulig Racing,False,False,30,12,green
+Sage Karam,4409,Tyt,26,3,35,83.319,95.056,Sam Hunt Racing,False,False,38,33,green
+Brandon Jones,4085,Chv,9,5,27,83.317,95.059,JR Motorsports,False,False,32,17,green
+Josh Williams,4106,Chv,11,30,24,83.296,95.083,Kaulig Racing,False,False,30,12,green
+Brennan Poole,4144,Chv,44,5,26,83.291,95.088,Alpha Prime Racing,False,False,25,20,green
+Ryan Sieg,3884,Frd,39,14,25,83.291,95.088,RSS Racing,False,False,22,16,green
+Ryan Sieg,3884,Frd,39,44,16,83.288,95.092,RSS Racing,False,False,22,16,green
+Blaine Perkins,4376,Frd,29,18,35,83.288,95.092,RSS Racing,False,False,29,24,caution
+Anthony Alfredo,4301,Chv,5,3,17,83.276,95.106,Our Motorsports,False,False,18,30,green
+Leland Honeyman Jr.,4449,Chv,42,15,20,83.271,95.111,Young's Motorsports,False,False,21,31,green
+Parker Retzlaff,4419,Chv,31,2,12,83.270,95.112,Jordan Anderson Racing,False,False,12,34,green
+Kyle Weatherman,4187,Chv,91,4,32,83.270,95.112,DGM Racing,False,False,28,14,green
+Josh Williams,4106,Chv,11,5,24,83.266,95.117,Kaulig Racing,False,False,30,12,green
+Alex Labbe,4225,Chv,07,2,14,83.261,95.123,SS GreenLight Racing,False,False,16,29,green
+Jeb Burton,4018,Chv,27,20,22,83.258,95.126,Jordan Anderson Racing,False,False,23,15,green
+Joey Logano,3859,Frd,15,2,13,83.253,95.132,AM Racing,False,True,15,8,green
+Josh Williams,4106,Chv,11,4,25,83.252,95.133,Kaulig Racing,False,False,30,12,green
+Sage Karam,4409,Tyt,26,5,35,83.244,95.142,Sam Hunt Racing,False,False,38,33,green
+Preston Pardus,4317,Chv,50,20,31,83.226,95.162,Pardus Racing Inc,False,False,17,32,green
+Brennan Poole,4144,Chv,44,49,21,83.225,95.164,Alpha Prime Racing,False,False,25,20,green
+Ryan Sieg,3884,Frd,39,4,33,83.217,95.173,RSS Racing,False,False,22,16,green
+Connor Mosack,4433,Chv,88,43,9,83.211,95.180,JR Motorsports,False,True,3,6,restart
+Matt DiBenedetto,3916,Frd,38,49,24,83.209,95.182,RSS Racing,False,False,26,23,green
+Parker Retzlaff,4419,Chv,31,30,20,83.203,95.189,Jordan Anderson Racing,False,False,12,34,green
+Kyle Larson,4030,Chv,17,1,2,83.201,95.191,Hendrick Motorsports,False,True,2,3,start
+Preston Pardus,4317,Chv,50,30,28,83.194,95.199,Pardus Racing Inc,False,False,17,32,green
+Leland Honeyman Jr.,4449,Chv,42,2,20,83.188,95.206,Young's Motorsports,False,False,21,31,green
+Josh Bilicki,4213,Chv,92,4,24,83.172,95.224,DGM Racing,False,False,24,36,green
+Blaine Perkins,4376,Frd,29,9,37,83.171,95.226,RSS Racing,False,False,29,24,caution
+Matt DiBenedetto,3916,Frd,38,4,28,83.170,95.227,RSS Racing,False,False,26,23,green
+John Hunter Nemechek,4092,Tyt,20,26,9,83.167,95.230,Joe Gibbs Racing,False,True,6,25,restart
+Daniel Suarez,4113,Chv,36,4,31,83.165,95.232,DGM Racing,False,True,31,27,green
+Josh Williams,4106,Chv,11,19,7,83.155,95.244,Kaulig Racing,False,False,30,12,restart
+Blaine Perkins,4376,Frd,29,17,36,83.147,95.253,RSS Racing,False,False,29,24,caution
+Jesse Love,4463,Chv,2,11,6,83.138,95.263,Richard Childress Racing,False,False,8,5,restart
+Blaine Perkins,4376,Frd,29,27,35,83.137,95.264,RSS Racing,False,False,29,24,green
+Shane Van Gisbergen,4469,Chv,97,26,15,83.133,95.269,Kaulig Racing,False,False,1,1,restart
+Anthony Alfredo,4301,Chv,5,20,18,83.121,95.283,Our Motorsports,False,False,18,30,green
+Austin Green,4479,Chv,32,2,17,83.109,95.297,Jordan Anderson Racing,False,False,19,10,green
+Andre Castro,4466,Chv,14,5,36,83.109,95.296,SS GreenLight Racing,False,False,33,35,green
+Jeb Burton,4018,Chv,27,13,19,83.107,95.299,Jordan Anderson Racing,False,False,23,15,green
+Matt DiBenedetto,3916,Frd,38,5,28,83.106,95.300,RSS Racing,False,False,26,23,green
+Joey Logano,3859,Frd,15,43,10,83.096,95.311,AM Racing,False,True,15,8,restart
+Kyle Sieg,4388,Frd,28,13,30,83.091,95.317,RSS Racing,False,False,35,22,green
+Riley Herbst,4269,Frd,98,7,12,83.081,95.329,Stewart-Haas Racing,False,False,20,28,green
+Josh Williams,4106,Chv,11,15,22,83.063,95.349,Kaulig Racing,False,False,30,12,green
+Justin Allgaier,34,Chv,7,14,35,83.062,95.351,JR Motorsports,False,False,36,9,green
+Joey Logano,3859,Frd,15,48,8,83.058,95.355,AM Racing,False,True,15,8,restart
+Jeb Burton,4018,Chv,27,2,18,83.048,95.367,Jordan Anderson Racing,False,False,23,15,green
+Justin Allgaier,34,Chv,7,3,30,83.042,95.373,JR Motorsports,False,False,36,9,green
+Brandon Jones,4085,Chv,9,30,16,83.042,95.373,JR Motorsports,False,False,32,17,green
+Ryan Sieg,3884,Frd,39,20,24,83.034,95.383,RSS Racing,False,False,22,16,green
+Daniel Suarez,4113,Chv,36,29,23,83.028,95.389,DGM Racing,False,True,31,27,green
+Alex Labbe,4225,Chv,07,15,18,83.026,95.392,SS GreenLight Racing,False,False,16,29,green
+Anthony Alfredo,4301,Chv,5,15,17,82.996,95.426,Our Motorsports,False,False,18,30,green
+Kyle Sieg,4388,Frd,28,5,37,82.992,95.431,RSS Racing,False,False,35,22,green
+Sage Karam,4409,Tyt,26,13,31,82.989,95.434,Sam Hunt Racing,False,False,38,33,green
+Brandon Jones,4085,Chv,9,13,21,82.981,95.443,JR Motorsports,False,False,32,17,green
+Ty Gibbs,4368,Tyt,19,1,3,82.968,95.458,Joe Gibbs Racing,False,True,4,2,start
+Kyle Weatherman,4187,Chv,91,3,33,82.951,95.478,DGM Racing,False,False,28,14,green
+Blaine Perkins,4376,Frd,29,10,37,82.944,95.486,RSS Racing,False,False,29,24,caution
+Daniel Suarez,4113,Chv,36,3,32,82.923,95.510,DGM Racing,False,True,31,27,green
+Anthony Alfredo,4301,Chv,5,13,17,82.908,95.528,Our Motorsports,False,False,18,30,green
+Brandon Jones,4085,Chv,9,14,22,82.907,95.529,JR Motorsports,False,False,32,17,green
+Matt DiBenedetto,3916,Frd,38,28,32,82.906,95.530,RSS Racing,False,False,26,23,green
+Daniel Suarez,4113,Chv,36,13,25,82.906,95.530,DGM Racing,False,True,31,27,green
+Brandon Jones,4085,Chv,9,6,26,82.898,95.539,JR Motorsports,False,False,32,17,green
+Kyle Sieg,4388,Frd,28,4,37,82.894,95.544,RSS Racing,False,False,35,22,green
+Ryan Ellis,4029,Chv,43,5,34,82.885,95.554,Alpha Prime Racing,False,False,27,21,green
+AJ Allmendinger,3774,Chv,16,11,7,82.883,95.556,Kaulig Racing,False,False,11,11,restart
+Andre Castro,4466,Chv,14,4,36,82.873,95.568,SS GreenLight Racing,False,False,33,35,green
+Leland Honeyman Jr.,4449,Chv,42,3,21,82.870,95.571,Young's Motorsports,False,False,21,31,green
+Daniel Suarez,4113,Chv,36,2,33,82.855,95.589,DGM Racing,False,True,31,27,green
+Josh Bilicki,4213,Chv,92,3,23,82.852,95.592,DGM Racing,False,False,24,36,green
+Preston Pardus,4317,Chv,50,3,20,82.846,95.599,Pardus Racing Inc,False,False,17,32,green
+Kyle Sieg,4388,Frd,28,50,22,82.830,95.618,RSS Racing,False,False,35,22,green
+Joey Logano,3859,Frd,15,13,13,82.820,95.629,AM Racing,False,True,15,8,green
+Andre Castro,4466,Chv,14,20,30,82.814,95.636,SS GreenLight Racing,False,False,33,35,green
+Ryan Ellis,4029,Chv,43,13,27,82.791,95.662,Alpha Prime Racing,False,False,27,21,green
+Matt DiBenedetto,3916,Frd,38,21,33,82.784,95.671,RSS Racing,False,False,26,23,green
+Josh Williams,4106,Chv,11,48,12,82.782,95.673,Kaulig Racing,False,False,30,12,restart
+Preston Pardus,4317,Chv,50,22,29,82.774,95.682,Pardus Racing Inc,False,False,17,32,green
+Austin Green,4479,Chv,32,43,11,82.770,95.687,Jordan Anderson Racing,False,False,19,10,restart
+Kyle Weatherman,4187,Chv,91,2,34,82.766,95.692,DGM Racing,False,False,28,14,green
+Riley Herbst,4269,Frd,98,14,32,82.764,95.694,Stewart-Haas Racing,False,False,20,28,green
+Austin Hill,4133,Chv,21,43,8,82.750,95.710,Richard Childress Racing,False,False,13,7,restart
+Jeb Burton,4018,Chv,27,44,23,82.750,95.710,Jordan Anderson Racing,False,False,23,15,green
+Jeb Burton,4018,Chv,27,3,19,82.747,95.713,Jordan Anderson Racing,False,False,23,15,green
+Alex Labbe,4225,Chv,07,13,18,82.746,95.715,SS GreenLight Racing,False,False,16,29,green
+Andre Castro,4466,Chv,14,6,35,82.733,95.730,SS GreenLight Racing,False,False,33,35,green
+Kyle Sieg,4388,Frd,28,3,37,82.728,95.736,RSS Racing,False,False,35,22,green
+Austin Green,4479,Chv,32,13,15,82.726,95.738,Jordan Anderson Racing,False,False,19,10,green
+Brennan Poole,4144,Chv,44,15,21,82.718,95.747,Alpha Prime Racing,False,False,25,20,green
+John Hunter Nemechek,4092,Tyt,20,13,14,82.709,95.757,Joe Gibbs Racing,False,True,6,25,green
+Brennan Poole,4144,Chv,44,13,20,82.707,95.760,Alpha Prime Racing,False,False,25,20,green
+Jeremy Clements,595,Chv,51,2,29,82.706,95.761,Jeremy Clements Racing,False,False,34,37,green
+Jeremy Clements,595,Chv,51,3,29,82.698,95.770,Jeremy Clements Racing,False,False,34,37,green
+Austin Green,4479,Chv,32,48,10,82.696,95.772,Jordan Anderson Racing,False,False,19,10,restart
+Sheldon Creed,4204,Tyt,18,7,13,82.695,95.774,Joe Gibbs Racing,False,False,37,26,green
+Andre Castro,4466,Chv,14,12,30,82.694,95.775,SS GreenLight Racing,False,False,33,35,green
+Ryan Ellis,4029,Chv,43,6,33,82.694,95.775,Alpha Prime Racing,False,False,27,21,green
+Josh Bilicki,4213,Chv,92,5,25,82.693,95.776,DGM Racing,False,False,24,36,green
+Joey Logano,3859,Frd,15,35,11,82.689,95.780,AM Racing,False,True,15,8,restart
+Jeb Burton,4018,Chv,27,27,17,82.680,95.791,Jordan Anderson Racing,False,False,23,15,green
+Jeremy Clements,595,Chv,51,6,32,82.664,95.810,Jeremy Clements Racing,False,False,34,37,green
+Kyle Sieg,4388,Frd,28,22,32,82.662,95.812,RSS Racing,False,False,35,22,green
+Leland Honeyman Jr.,4449,Chv,42,30,29,82.658,95.816,Young's Motorsports,False,False,21,31,green
+Matt DiBenedetto,3916,Frd,38,29,32,82.645,95.832,RSS Racing,False,False,26,23,green
+Sage Karam,4409,Tyt,26,6,34,82.645,95.832,Sam Hunt Racing,False,False,38,33,pitting in
+Kyle Sieg,4388,Frd,28,6,36,82.626,95.854,RSS Racing,False,False,35,22,green
+Josh Williams,4106,Chv,11,27,25,82.625,95.855,Kaulig Racing,False,False,30,12,green
+Leland Honeyman Jr.,4449,Chv,42,27,31,82.623,95.857,Young's Motorsports,False,False,21,31,green
+Leland Honeyman Jr.,4449,Chv,42,26,32,82.623,95.857,Young's Motorsports,False,False,21,31,restart
+Austin Green,4479,Chv,32,35,13,82.621,95.859,Jordan Anderson Racing,False,False,19,10,restart
+Riley Herbst,4269,Frd,98,35,12,82.620,95.860,Stewart-Haas Racing,False,False,20,28,restart
+Justin Allgaier,34,Chv,7,4,29,82.619,95.862,JR Motorsports,False,False,36,9,green
+Jesse Love,4463,Chv,2,1,5,82.618,95.863,Richard Childress Racing,False,False,8,5,start
+Austin Hill,4133,Chv,21,19,8,82.615,95.866,Richard Childress Racing,False,False,13,7,restart
+Ryan Sieg,3884,Frd,39,13,24,82.612,95.870,RSS Racing,False,False,22,16,green
+Brandon Jones,4085,Chv,9,44,24,82.608,95.874,JR Motorsports,False,False,32,17,green
+Josh Bilicki,4213,Chv,92,6,25,82.602,95.881,DGM Racing,False,False,24,36,green
+Brennan Poole,4144,Chv,44,20,25,82.596,95.888,Alpha Prime Racing,False,False,25,20,green
+Brennan Poole,4144,Chv,44,3,26,82.595,95.890,Alpha Prime Racing,False,False,25,20,green
+Brandon Jones,4085,Chv,9,27,16,82.594,95.891,JR Motorsports,False,False,32,17,green
+Connor Mosack,4433,Chv,88,1,4,82.591,95.894,JR Motorsports,False,True,3,6,start
+Matt DiBenedetto,3916,Frd,38,27,33,82.585,95.901,RSS Racing,False,False,26,23,green
+Parker Retzlaff,4419,Chv,31,13,16,82.585,95.901,Jordan Anderson Racing,False,False,12,34,green
+John Hunter Nemechek,4092,Tyt,20,35,10,82.577,95.911,Joe Gibbs Racing,False,True,6,25,restart
+Blaine Perkins,4376,Frd,29,2,38,82.576,95.912,RSS Racing,False,False,29,24,green
+Brennan Poole,4144,Chv,44,21,27,82.575,95.913,Alpha Prime Racing,False,False,25,20,green
+Kyle Weatherman,4187,Chv,91,13,26,82.554,95.937,DGM Racing,False,False,28,14,green
+Brennan Poole,4144,Chv,44,22,27,82.553,95.938,Alpha Prime Racing,False,False,25,20,green
+Blaine Perkins,4376,Frd,29,50,24,82.546,95.946,RSS Racing,False,False,29,24,green
+Kyle Sieg,4388,Frd,28,27,30,82.545,95.948,RSS Racing,False,False,35,22,green
+Sage Karam,4409,Tyt,26,12,32,82.532,95.963,Sam Hunt Racing,False,False,38,33,green
+Preston Pardus,4317,Chv,50,27,29,82.530,95.965,Pardus Racing Inc,False,False,17,32,green
+Cole Custer,4104,Frd,00,1,6,82.529,95.966,Stewart-Haas Racing,False,False,10,18,start
+Sage Karam,4409,Tyt,26,4,35,82.527,95.969,Sam Hunt Racing,False,False,38,33,green
+Jeb Burton,4018,Chv,27,15,19,82.522,95.974,Jordan Anderson Racing,False,False,23,15,green
+Kyle Weatherman,4187,Chv,91,44,15,82.505,95.994,DGM Racing,False,False,28,14,green
+AJ Allmendinger,3774,Chv,16,43,13,82.505,95.994,Kaulig Racing,False,False,11,11,restart
+Sage Karam,4409,Tyt,26,27,28,82.503,95.997,Sam Hunt Racing,False,False,38,33,green
+Ryan Sieg,3884,Frd,39,2,32,82.500,96.000,RSS Racing,False,False,22,16,green
+Josh Bilicki,4213,Chv,92,22,28,82.500,96.000,DGM Racing,False,False,24,36,green
+Brandon Jones,4085,Chv,9,20,21,82.493,96.008,JR Motorsports,False,False,32,17,green
+Sam Mayer,4327,Chv,1,11,8,82.488,96.014,JR Motorsports,False,False,5,19,restart
+Austin Hill,4133,Chv,21,11,9,82.476,96.028,Richard Childress Racing,False,False,13,7,restart
+Ryan Ellis,4029,Chv,43,27,27,82.453,96.055,Alpha Prime Racing,False,False,27,21,green
+Sammy Smith,4441,Chv,8,44,21,82.453,96.055,JR Motorsports,False,False,14,13,green
+Ryan Ellis,4029,Chv,43,50,21,82.436,96.074,Alpha Prime Racing,False,False,27,21,green
+Justin Allgaier,34,Chv,7,2,31,82.432,96.079,JR Motorsports,False,False,36,9,green
+Kyle Weatherman,4187,Chv,91,6,30,82.404,96.112,DGM Racing,False,False,28,14,green
+Matt DiBenedetto,3916,Frd,38,50,23,82.400,96.117,RSS Racing,False,False,26,23,green
+Preston Pardus,4317,Chv,50,2,19,82.394,96.123,Pardus Racing Inc,False,False,17,32,green
+Matt DiBenedetto,3916,Frd,38,22,33,82.383,96.136,RSS Racing,False,False,26,23,green
+Matt DiBenedetto,3916,Frd,38,3,28,82.355,96.169,RSS Racing,False,False,26,23,green
+Ryan Sieg,3884,Frd,39,35,15,82.354,96.170,RSS Racing,False,False,22,16,restart
+Anthony Alfredo,4301,Chv,5,26,11,82.352,96.173,Our Motorsports,False,False,18,30,restart
+Blaine Perkins,4376,Frd,29,19,35,82.341,96.185,RSS Racing,False,False,29,24,restart
+Ryan Sieg,3884,Frd,39,6,31,82.333,96.195,RSS Racing,False,False,22,16,green
+Ryan Ellis,4029,Chv,43,20,29,82.328,96.201,Alpha Prime Racing,False,False,27,21,green
+Ryan Ellis,4029,Chv,43,30,27,82.311,96.220,Alpha Prime Racing,False,False,27,21,green
+John Hunter Nemechek,4092,Tyt,20,43,12,82.311,96.221,Joe Gibbs Racing,False,True,6,25,restart
+Ryan Ellis,4029,Chv,43,3,31,82.305,96.227,Alpha Prime Racing,False,False,27,21,green
+Leland Honeyman Jr.,4449,Chv,42,44,19,82.290,96.245,Young's Motorsports,False,False,21,31,green
+Jeremy Clements,595,Chv,51,5,33,82.286,96.250,Jeremy Clements Racing,False,False,34,37,green
+Blaine Perkins,4376,Frd,29,44,28,82.285,96.251,RSS Racing,False,False,29,24,green
+Chandler Smith,4312,Tyt,81,1,8,82.280,96.257,Joe Gibbs Racing,False,False,9,38,start
+Brennan Poole,4144,Chv,44,50,20,82.276,96.261,Alpha Prime Racing,False,False,25,20,green
+Sam Mayer,4327,Chv,1,1,7,82.256,96.285,JR Motorsports,False,False,5,19,start
+Cole Custer,4104,Frd,00,50,18,82.192,96.360,Stewart-Haas Racing,False,False,10,18,green
+Andre Castro,4466,Chv,14,3,36,82.167,96.389,SS GreenLight Racing,False,False,33,35,green
+Kyle Sieg,4388,Frd,28,2,37,82.147,96.413,RSS Racing,False,False,35,22,green
+Brandon Jones,4085,Chv,9,26,13,82.115,96.450,JR Motorsports,False,False,32,17,restart
+Connor Mosack,4433,Chv,88,26,16,82.104,96.463,JR Motorsports,False,True,3,6,restart
+Justin Allgaier,34,Chv,7,19,9,82.103,96.464,JR Motorsports,False,False,36,9,restart
+Sage Karam,4409,Tyt,26,2,36,82.096,96.473,Sam Hunt Racing,False,False,38,33,green
+Joey Logano,3859,Frd,15,26,10,82.082,96.489,AM Racing,False,True,15,8,restart
+AJ Allmendinger,3774,Chv,16,1,9,82.069,96.504,Kaulig Racing,False,False,11,11,start
+Kyle Sieg,4388,Frd,28,20,32,82.065,96.509,RSS Racing,False,False,35,22,green
+Ryan Ellis,4029,Chv,43,44,26,82.057,96.518,Alpha Prime Racing,False,False,27,21,green
+AJ Allmendinger,3774,Chv,16,48,11,82.051,96.525,Kaulig Racing,False,False,11,11,restart
+Cole Custer,4104,Frd,00,26,18,82.012,96.571,Stewart-Haas Racing,False,False,10,18,restart
+Matt DiBenedetto,3916,Frd,38,6,28,81.989,96.598,RSS Racing,False,False,26,23,green
+Matt DiBenedetto,3916,Frd,38,44,27,81.977,96.613,RSS Racing,False,False,26,23,green
+Kyle Sieg,4388,Frd,28,44,29,81.967,96.624,RSS Racing,False,False,35,22,green
+Leland Honeyman Jr.,4449,Chv,42,12,25,81.966,96.626,Young's Motorsports,False,False,21,31,green
+Josh Williams,4106,Chv,11,44,18,81.960,96.633,Kaulig Racing,False,False,30,12,green
+Jeremy Clements,595,Chv,51,4,30,81.953,96.641,Jeremy Clements Racing,False,False,34,37,green
+John Hunter Nemechek,4092,Tyt,20,44,14,81.949,96.646,Joe Gibbs Racing,False,True,6,25,green
+Ryan Ellis,4029,Chv,43,22,30,81.937,96.660,Alpha Prime Racing,False,False,27,21,green
+Brennan Poole,4144,Chv,44,44,25,81.925,96.674,Alpha Prime Racing,False,False,25,20,green
+Justin Allgaier,34,Chv,7,6,29,81.914,96.687,JR Motorsports,False,False,36,9,green
+Josh Bilicki,4213,Chv,92,20,28,81.910,96.692,DGM Racing,False,False,24,36,green
+Josh Bilicki,4213,Chv,92,13,32,81.895,96.709,DGM Racing,False,False,24,36,green
+Daniel Suarez,4113,Chv,36,43,15,81.872,96.736,DGM Racing,False,True,31,27,restart
+Sammy Smith,4441,Chv,8,11,10,81.863,96.747,JR Motorsports,False,False,14,13,restart
+Parker Retzlaff,4419,Chv,31,21,21,81.848,96.765,Jordan Anderson Racing,False,False,12,34,green
+Ryan Sieg,3884,Frd,39,3,34,81.840,96.774,RSS Racing,False,False,22,16,green
+Cole Custer,4104,Frd,00,44,22,81.835,96.780,Stewart-Haas Racing,False,False,10,18,green
+Jeb Burton,4018,Chv,27,26,14,81.835,96.780,Jordan Anderson Racing,False,False,23,15,restart
+Brandon Jones,4085,Chv,9,15,23,81.833,96.783,JR Motorsports,False,False,32,17,green
+Josh Bilicki,4213,Chv,92,2,22,81.803,96.818,DGM Racing,False,False,24,36,green
+Brennan Poole,4144,Chv,44,2,24,81.789,96.835,Alpha Prime Racing,False,False,25,20,green
+Ryan Ellis,4029,Chv,43,4,34,81.788,96.836,Alpha Prime Racing,False,False,27,21,green
+Riley Herbst,4269,Frd,98,43,14,81.774,96.852,Stewart-Haas Racing,False,False,20,28,restart
+Daniel Suarez,4113,Chv,36,48,13,81.774,96.852,DGM Racing,False,True,31,27,restart
+Kyle Weatherman,4187,Chv,91,43,16,81.751,96.879,DGM Racing,False,False,28,14,restart
+Sheldon Creed,4204,Tyt,18,19,14,81.724,96.911,Joe Gibbs Racing,False,False,37,26,restart
+Preston Pardus,4317,Chv,50,26,30,81.707,96.932,Pardus Racing Inc,False,False,17,32,restart
+Brandon Jones,4085,Chv,9,35,14,81.703,96.937,JR Motorsports,False,False,32,17,restart
+Leland Honeyman Jr.,4449,Chv,42,35,18,81.703,96.937,Young's Motorsports,False,False,21,31,restart
+Josh Bilicki,4213,Chv,92,27,24,81.689,96.953,DGM Racing,False,False,24,36,green
+Daniel Suarez,4113,Chv,36,15,24,81.676,96.969,DGM Racing,False,True,31,27,green
+John Hunter Nemechek,4092,Tyt,20,7,18,81.648,97.002,Joe Gibbs Racing,False,True,6,25,green
+Andre Castro,4466,Chv,14,22,31,81.635,97.017,SS GreenLight Racing,False,False,33,35,green
+Sage Karam,4409,Tyt,26,30,30,81.629,97.024,Sam Hunt Racing,False,False,38,33,pitting in
+Parker Retzlaff,4419,Chv,31,26,23,81.608,97.049,Jordan Anderson Racing,False,False,12,34,restart
+Matt DiBenedetto,3916,Frd,38,20,33,81.598,97.061,RSS Racing,False,False,26,23,green
+Daniel Suarez,4113,Chv,36,35,16,81.597,97.062,DGM Racing,False,True,31,27,restart
+Austin Green,4479,Chv,32,26,20,81.595,97.065,Jordan Anderson Racing,False,False,19,10,restart
+Sheldon Creed,4204,Tyt,18,13,12,81.594,97.066,Joe Gibbs Racing,False,False,37,26,green
+Ryan Sieg,3884,Frd,39,15,25,81.584,97.078,RSS Racing,False,False,22,16,green
+Sam Mayer,4327,Chv,1,19,13,81.551,97.117,JR Motorsports,False,False,5,19,restart
+Riley Herbst,4269,Frd,98,26,21,81.519,97.155,Stewart-Haas Racing,False,False,20,28,restart
+Parker Retzlaff,4419,Chv,31,20,17,81.496,97.183,Jordan Anderson Racing,False,False,12,34,green
+John Hunter Nemechek,4092,Tyt,20,48,14,81.487,97.194,Joe Gibbs Racing,False,True,6,25,restart
+Matt DiBenedetto,3916,Frd,38,14,33,81.477,97.205,RSS Racing,False,False,26,23,green
+Blaine Perkins,4376,Frd,29,28,35,81.477,97.205,RSS Racing,False,False,29,24,green
+Brandon Jones,4085,Chv,9,2,28,81.467,97.217,JR Motorsports,False,False,32,17,green
+Jesse Love,4463,Chv,2,19,12,81.461,97.224,Richard Childress Racing,False,False,8,5,restart
+Ryan Ellis,4029,Chv,43,2,30,81.456,97.231,Alpha Prime Racing,False,False,27,21,green
+Andre Castro,4466,Chv,14,2,35,81.447,97.241,SS GreenLight Racing,False,False,33,35,green
+Josh Williams,4106,Chv,11,43,17,81.441,97.248,Kaulig Racing,False,False,30,12,restart
+Kyle Weatherman,4187,Chv,91,48,15,81.438,97.252,DGM Racing,False,False,28,14,restart
+Sammy Smith,4441,Chv,8,1,10,81.408,97.288,JR Motorsports,False,False,14,13,start
+Sammy Smith,4441,Chv,8,48,16,81.386,97.314,JR Motorsports,False,False,14,13,restart
+Daniel Suarez,4113,Chv,36,19,10,81.379,97.322,DGM Racing,False,True,31,27,restart
+Sage Karam,4409,Tyt,26,26,29,81.365,97.339,Sam Hunt Racing,False,False,38,33,restart
+Ryan Sieg,3884,Frd,39,22,26,81.349,97.358,RSS Racing,False,False,22,16,green
+Jeb Burton,4018,Chv,27,48,17,81.342,97.367,Jordan Anderson Racing,False,False,23,15,restart
+Ty Gibbs,4368,Tyt,19,19,20,81.312,97.403,Joe Gibbs Racing,False,True,4,2,restart
+Kyle Weatherman,4187,Chv,91,15,26,81.273,97.449,DGM Racing,False,False,28,14,green
+Kyle Weatherman,4187,Chv,91,22,25,81.237,97.492,DGM Racing,False,False,28,14,green
+Kyle Sieg,4388,Frd,28,30,31,81.230,97.501,RSS Racing,False,False,35,22,green
+Brennan Poole,4144,Chv,44,26,25,81.228,97.503,Alpha Prime Racing,False,False,25,20,restart
+Matt DiBenedetto,3916,Frd,38,2,27,81.182,97.558,RSS Racing,False,False,26,23,green
+Joey Logano,3859,Frd,15,7,14,81.179,97.562,AM Racing,False,True,15,8,green
+John Hunter Nemechek,4092,Tyt,20,19,16,81.162,97.583,Joe Gibbs Racing,False,True,6,25,restart
+Brennan Poole,4144,Chv,44,35,17,81.157,97.589,Alpha Prime Racing,False,False,25,20,restart
+Sage Karam,4409,Tyt,26,15,30,81.151,97.596,Sam Hunt Racing,False,False,38,33,pitting in
+AJ Allmendinger,3774,Chv,16,35,20,81.150,97.597,Kaulig Racing,False,False,11,11,restart
+Kyle Weatherman,4187,Chv,91,26,17,81.148,97.600,DGM Racing,False,False,28,14,pitting in
+Justin Allgaier,34,Chv,7,35,21,81.095,97.663,JR Motorsports,False,False,36,9,restart
+Matt DiBenedetto,3916,Frd,38,13,34,81.075,97.687,RSS Racing,False,False,26,23,green
+Matt DiBenedetto,3916,Frd,38,26,33,81.069,97.695,RSS Racing,False,False,26,23,restart
+Parker Kligerman,3914,Chv,48,19,15,81.069,97.695,Big Machine Racing,False,False,7,4,restart
+Daniel Suarez,4113,Chv,36,26,24,81.026,97.747,DGM Racing,False,True,31,27,restart
+Parker Retzlaff,4419,Chv,31,19,11,80.990,97.790,Jordan Anderson Racing,False,False,12,34,restart
+Ryan Sieg,3884,Frd,39,43,18,80.982,97.800,RSS Racing,False,False,22,16,restart
+Anthony Alfredo,4301,Chv,5,19,18,80.959,97.827,Our Motorsports,False,False,18,30,restart
+Austin Hill,4133,Chv,21,1,12,80.958,97.829,Richard Childress Racing,False,False,13,7,start
+Ryan Ellis,4029,Chv,43,15,27,80.947,97.842,Alpha Prime Racing,False,False,27,21,green
+Joey Logano,3859,Frd,15,1,13,80.944,97.845,AM Racing,False,True,15,8,start
+Brandon Jones,4085,Chv,9,19,19,80.932,97.860,JR Motorsports,False,False,32,17,restart
+Joey Logano,3859,Frd,15,19,17,80.929,97.864,AM Racing,False,True,15,8,restart
+Parker Kligerman,3914,Chv,48,7,17,80.905,97.893,Big Machine Racing,False,False,7,4,green
+Brandon Jones,4085,Chv,9,43,25,80.902,97.896,JR Motorsports,False,False,32,17,restart
+Andre Castro,4466,Chv,14,26,19,80.860,97.947,SS GreenLight Racing,False,False,33,35,restart
+Ryan Sieg,3884,Frd,39,26,27,80.847,97.963,RSS Racing,False,False,22,16,restart
+Brandon Jones,4085,Chv,9,48,19,80.834,97.978,JR Motorsports,False,False,32,17,restart
+Cole Custer,4104,Frd,00,48,18,80.806,98.013,Stewart-Haas Racing,False,False,10,18,restart
+Kyle Weatherman,4187,Chv,91,19,25,80.787,98.035,DGM Racing,False,False,28,14,restart
+Ryan Ellis,4029,Chv,43,26,28,80.752,98.078,Alpha Prime Racing,False,False,27,21,restart
+Sammy Smith,4441,Chv,8,43,22,80.744,98.088,JR Motorsports,False,False,14,13,restart
+Austin Green,4479,Chv,32,7,15,80.722,98.115,Jordan Anderson Racing,False,False,19,10,green
+Matt DiBenedetto,3916,Frd,38,12,34,80.717,98.120,RSS Racing,False,False,26,23,green
+Parker Retzlaff,4419,Chv,31,1,11,80.704,98.136,Jordan Anderson Racing,False,False,12,34,start
+Josh Bilicki,4213,Chv,92,19,26,80.694,98.148,DGM Racing,False,False,24,36,restart
+Joey Logano,3859,Frd,15,11,12,80.685,98.159,AM Racing,False,True,15,8,restart
+Riley Herbst,4269,Frd,98,19,27,80.675,98.172,Stewart-Haas Racing,False,False,20,28,restart
+Alex Labbe,4225,Chv,07,1,14,80.663,98.186,SS GreenLight Racing,False,False,16,29,start
+Blaine Perkins,4376,Frd,29,12,37,80.657,98.193,RSS Racing,False,False,29,24,green
+Riley Herbst,4269,Frd,98,1,15,80.637,98.218,Stewart-Haas Racing,False,False,20,28,start
+Riley Herbst,4269,Frd,98,11,11,80.614,98.246,Stewart-Haas Racing,False,False,20,28,restart
+Ryan Sieg,3884,Frd,39,48,21,80.612,98.249,RSS Racing,False,False,22,16,restart
+Josh Williams,4106,Chv,11,35,19,80.598,98.266,Kaulig Racing,False,False,30,12,restart
+Matt DiBenedetto,3916,Frd,38,11,35,80.550,98.324,RSS Racing,False,False,26,23,restart
+Justin Allgaier,34,Chv,7,43,21,80.548,98.326,JR Motorsports,False,False,36,9,restart
+Cole Custer,4104,Frd,00,43,20,80.516,98.365,Stewart-Haas Racing,False,False,10,18,restart
+Leland Honeyman Jr.,4449,Chv,42,43,19,80.512,98.370,Young's Motorsports,False,False,21,31,restart
+Leland Honeyman Jr.,4449,Chv,42,19,21,80.445,98.452,Young's Motorsports,False,False,21,31,restart
+John Hunter Nemechek,4092,Tyt,20,11,15,80.401,98.506,Joe Gibbs Racing,False,True,6,25,restart
+Sheldon Creed,4204,Tyt,18,11,13,80.361,98.555,Joe Gibbs Racing,False,False,37,26,restart
+Parker Kligerman,3914,Chv,48,11,14,80.350,98.569,Big Machine Racing,False,False,7,4,restart
+Kyle Weatherman,4187,Chv,91,35,23,80.305,98.624,DGM Racing,False,False,28,14,restart
+Kyle Sieg,4388,Frd,28,26,31,80.303,98.626,RSS Racing,False,False,35,22,restart
+Matt DiBenedetto,3916,Frd,38,30,32,80.282,98.652,RSS Racing,False,False,26,23,green
+Andre Castro,4466,Chv,14,19,29,80.277,98.659,SS GreenLight Racing,False,False,33,35,restart
+Kyle Sieg,4388,Frd,28,15,29,80.226,98.721,RSS Racing,False,False,35,22,green
+Josh Bilicki,4213,Chv,92,1,20,80.177,98.781,DGM Racing,False,False,24,36,start
+Josh Bilicki,4213,Chv,92,15,31,80.164,98.797,DGM Racing,False,False,24,36,green
+Austin Green,4479,Chv,32,1,17,80.112,98.861,Jordan Anderson Racing,False,False,19,10,start
+Josh Williams,4106,Chv,11,26,26,80.096,98.881,Kaulig Racing,False,False,30,12,restart
+Ryan Sieg,3884,Frd,39,19,23,80.077,98.905,RSS Racing,False,False,22,16,restart
+Riley Herbst,4269,Frd,98,15,32,80.071,98.912,Stewart-Haas Racing,False,False,20,28,pitting in
+Alex Labbe,4225,Chv,07,39,31,80.062,98.923,SS GreenLight Racing,False,False,16,29,caution
+Brennan Poole,4144,Chv,44,48,20,80.048,98.941,Alpha Prime Racing,False,False,25,20,restart
+Cole Custer,4104,Frd,00,35,25,80.038,98.953,Stewart-Haas Racing,False,False,10,18,restart
+Andre Castro,4466,Chv,14,15,28,80.022,98.973,SS GreenLight Racing,False,False,33,35,green
+Andre Castro,4466,Chv,14,27,26,80.000,99.000,SS GreenLight Racing,False,False,33,35,green
+Blaine Perkins,4376,Frd,29,43,28,79.948,99.065,RSS Racing,False,False,29,24,restart
+Ryan Ellis,4029,Chv,43,43,26,79.938,99.077,Alpha Prime Racing,False,False,27,21,restart
+Josh Bilicki,4213,Chv,92,26,22,79.935,99.081,DGM Racing,False,False,24,36,restart
+Sheldon Creed,4204,Tyt,18,1,23,79.922,99.096,Joe Gibbs Racing,False,False,37,26,start
+Jeb Burton,4018,Chv,27,43,23,79.916,99.104,Jordan Anderson Racing,False,False,23,15,restart
+Jeb Burton,4018,Chv,27,1,19,79.913,99.108,Jordan Anderson Racing,False,False,23,15,start
+Austin Green,4479,Chv,32,11,16,79.855,99.180,Jordan Anderson Racing,False,False,19,10,restart
+Sammy Smith,4441,Chv,8,35,24,79.851,99.185,JR Motorsports,False,False,14,13,restart
+Anthony Alfredo,4301,Chv,5,1,16,79.819,99.224,Our Motorsports,False,False,18,30,start
+Riley Herbst,4269,Frd,98,44,20,79.788,99.263,Stewart-Haas Racing,False,False,20,28,green
+Matt DiBenedetto,3916,Frd,38,43,27,79.786,99.265,RSS Racing,False,False,26,23,restart
+Preston Pardus,4317,Chv,50,35,22,79.777,99.277,Pardus Racing Inc,False,False,17,32,restart
+Brennan Poole,4144,Chv,44,19,24,79.748,99.313,Alpha Prime Racing,False,False,25,20,restart
+Matt DiBenedetto,3916,Frd,38,19,33,79.640,99.447,RSS Racing,False,False,26,23,restart
+Anthony Alfredo,4301,Chv,5,11,18,79.580,99.522,Our Motorsports,False,False,18,30,restart
+Parker Kligerman,3914,Chv,48,1,26,79.520,99.598,Big Machine Racing,False,False,7,4,start
+Preston Pardus,4317,Chv,50,1,18,79.501,99.622,Pardus Racing Inc,False,False,17,32,start
+Brennan Poole,4144,Chv,44,43,24,79.489,99.637,Alpha Prime Racing,False,False,25,20,restart
+Ryan Ellis,4029,Chv,43,48,22,79.478,99.650,Alpha Prime Racing,False,False,27,21,restart
+Jeb Burton,4018,Chv,27,19,22,79.459,99.674,Jordan Anderson Racing,False,False,23,15,restart
+Matt DiBenedetto,3916,Frd,38,48,23,79.427,99.714,RSS Racing,False,False,26,23,restart
+Alex Labbe,4225,Chv,07,23,36,79.351,99.810,SS GreenLight Racing,False,False,16,29,green
+Kyle Sieg,4388,Frd,28,48,24,79.339,99.825,RSS Racing,False,False,35,22,restart
+Kyle Sieg,4388,Frd,28,43,29,79.278,99.901,RSS Racing,False,False,35,22,restart
+Alex Labbe,4225,Chv,07,44,31,79.209,99.989,SS GreenLight Racing,False,False,16,29,green
+Justin Allgaier,34,Chv,7,7,28,79.203,99.996,JR Motorsports,False,False,36,9,green
+Blaine Perkins,4376,Frd,29,16,36,79.189,100.014,RSS Racing,False,False,29,24,green
+Alex Labbe,4225,Chv,07,7,16,79.181,100.024,SS GreenLight Racing,False,False,16,29,green
+Anthony Alfredo,4301,Chv,5,7,19,79.164,100.046,Our Motorsports,False,False,18,30,green
+Ryan Ellis,4029,Chv,43,19,28,79.131,100.087,Alpha Prime Racing,False,False,27,21,restart
+Leland Honeyman Jr.,4449,Chv,42,1,21,79.102,100.124,Young's Motorsports,False,False,21,31,start
+Brennan Poole,4144,Chv,44,11,22,79.047,100.194,Alpha Prime Racing,False,False,25,20,restart
+Brennan Poole,4144,Chv,44,7,24,79.043,100.199,Alpha Prime Racing,False,False,25,20,green
+Brennan Poole,4144,Chv,44,1,22,79.023,100.224,Alpha Prime Racing,False,False,25,20,start
+Alex Labbe,4225,Chv,07,24,36,79.006,100.245,SS GreenLight Racing,False,False,16,29,caution
+Preston Pardus,4317,Chv,50,11,21,78.984,100.274,Pardus Racing Inc,False,False,17,32,restart
+Jeb Burton,4018,Chv,27,11,20,78.910,100.368,Jordan Anderson Racing,False,False,23,15,restart
+Matt DiBenedetto,3916,Frd,38,1,24,78.888,100.396,RSS Racing,False,False,26,23,start
+Alex Labbe,4225,Chv,07,22,36,78.856,100.436,SS GreenLight Racing,False,False,16,29,green
+Justin Allgaier,34,Chv,7,11,25,78.808,100.498,JR Motorsports,False,False,36,9,pitting in
+John Hunter Nemechek,4092,Tyt,20,1,29,78.799,100.509,Joe Gibbs Racing,False,True,6,25,start
+Brandon Jones,4085,Chv,9,11,24,78.731,100.596,JR Motorsports,False,False,32,17,restart
+Blaine Perkins,4376,Frd,29,48,25,78.672,100.671,RSS Racing,False,False,29,24,restart
+Jeb Burton,4018,Chv,27,35,27,78.622,100.735,Jordan Anderson Racing,False,False,23,15,restart
+Alex Labbe,4225,Chv,07,11,19,78.616,100.743,SS GreenLight Racing,False,False,16,29,restart
+Parker Retzlaff,4419,Chv,31,11,17,78.583,100.785,Jordan Anderson Racing,False,False,12,34,restart
+Brandon Jones,4085,Chv,9,1,25,78.578,100.792,JR Motorsports,False,False,32,17,start
+Jeb Burton,4018,Chv,27,7,20,78.575,100.795,Jordan Anderson Racing,False,False,23,15,green
+Josh Williams,4106,Chv,11,7,23,78.541,100.839,Kaulig Racing,False,False,30,12,green
+Leland Honeyman Jr.,4449,Chv,42,11,23,78.540,100.840,Young's Motorsports,False,False,21,31,restart
+Josh Bilicki,4213,Chv,92,7,25,78.534,100.848,DGM Racing,False,False,24,36,green
+Parker Retzlaff,4419,Chv,31,35,28,78.516,100.871,Jordan Anderson Racing,False,False,12,34,pitting in
+Kyle Weatherman,4187,Chv,91,7,29,78.486,100.910,DGM Racing,False,False,28,14,green
+Kyle Sieg,4388,Frd,28,19,31,78.473,100.926,RSS Racing,False,False,35,22,restart
+Leland Honeyman Jr.,4449,Chv,42,7,22,78.323,101.120,Young's Motorsports,False,False,21,31,green
+Alex Labbe,4225,Chv,07,45,29,78.303,101.146,SS GreenLight Racing,False,False,16,29,green
+Ryan Sieg,3884,Frd,39,11,26,78.298,101.152,RSS Racing,False,False,22,16,restart
+Josh Williams,4106,Chv,11,1,27,78.291,101.161,Kaulig Racing,False,False,30,12,start
+Alex Labbe,4225,Chv,07,38,32,78.259,101.202,SS GreenLight Racing,False,False,16,29,caution
+Daniel Suarez,4113,Chv,36,7,27,78.201,101.277,DGM Racing,False,True,31,27,green
+Brandon Jones,4085,Chv,9,7,26,78.113,101.391,JR Motorsports,False,False,32,17,green
+Ryan Ellis,4029,Chv,43,35,26,78.071,101.446,Alpha Prime Racing,False,False,27,21,restart
+Justin Allgaier,34,Chv,7,1,31,78.023,101.508,JR Motorsports,False,False,36,9,start
+Ryan Sieg,3884,Frd,39,7,30,78.020,101.513,RSS Racing,False,False,22,16,green
+Josh Williams,4106,Chv,11,11,27,77.983,101.560,Kaulig Racing,False,False,30,12,restart
+Preston Pardus,4317,Chv,50,7,21,77.977,101.568,Pardus Racing Inc,False,False,17,32,green
+Daniel Suarez,4113,Chv,36,1,34,77.899,101.670,DGM Racing,False,True,31,27,start
+Ryan Sieg,3884,Frd,39,1,32,77.898,101.672,RSS Racing,False,False,22,16,start
+Kyle Weatherman,4187,Chv,91,1,35,77.794,101.807,DGM Racing,False,False,28,14,start
+Blaine Perkins,4376,Frd,29,6,37,77.723,101.900,RSS Racing,False,False,29,24,green
+Daniel Suarez,4113,Chv,36,11,28,77.620,102.035,DGM Racing,False,True,31,27,restart
+Ryan Ellis,4029,Chv,43,1,28,77.594,102.070,Alpha Prime Racing,False,False,27,21,start
+Jeremy Clements,595,Chv,51,1,30,77.527,102.158,Jeremy Clements Racing,False,False,34,37,start
+Blaine Perkins,4376,Frd,29,8,37,77.137,102.674,RSS Racing,False,False,29,24,green
+Alex Labbe,4225,Chv,07,25,36,77.080,102.751,SS GreenLight Racing,False,False,16,29,caution
+AJ Allmendinger,3774,Chv,16,30,33,77.028,102.820,Kaulig Racing,False,False,11,11,green
+Andre Castro,4466,Chv,14,11,31,76.934,102.945,SS GreenLight Racing,False,False,33,35,restart
+Ryan Ellis,4029,Chv,43,11,30,76.875,103.025,Alpha Prime Racing,False,False,27,21,restart
+Jeremy Clements,595,Chv,51,7,31,76.784,103.147,Jeremy Clements Racing,False,False,34,37,green
+Alex Labbe,4225,Chv,07,21,36,76.682,103.284,SS GreenLight Racing,False,False,16,29,green
+Andre Castro,4466,Chv,14,1,33,76.646,103.332,SS GreenLight Racing,False,False,33,35,start
+Sage Karam,4409,Tyt,26,1,36,76.645,103.334,Sam Hunt Racing,False,False,38,33,start
+Kyle Sieg,4388,Frd,28,1,37,76.632,103.351,RSS Racing,False,False,35,22,start
+Kyle Weatherman,4187,Chv,91,11,29,76.555,103.455,DGM Racing,False,False,28,14,restart
+Sage Karam,4409,Tyt,26,23,33,76.469,103.572,Sam Hunt Racing,False,False,38,33,pitting in
+Ryan Ellis,4029,Chv,43,7,32,76.172,103.975,Alpha Prime Racing,False,False,27,21,green
+Preston Pardus,4317,Chv,50,16,33,76.023,104.179,Pardus Racing Inc,False,False,17,32,pitting in
+Matt DiBenedetto,3916,Frd,38,15,33,75.893,104.357,RSS Racing,False,False,26,23,green
+Andre Castro,4466,Chv,14,7,33,75.814,104.466,SS GreenLight Racing,False,False,33,35,green
+Preston Pardus,4317,Chv,50,13,29,75.769,104.528,Pardus Racing Inc,False,False,17,32,pitting out
+Matt DiBenedetto,3916,Frd,38,35,29,75.675,104.658,RSS Racing,False,False,26,23,restart
+Kyle Sieg,4388,Frd,28,7,34,75.620,104.734,RSS Racing,False,False,35,22,green
+Alex Labbe,4225,Chv,07,43,31,75.619,104.736,SS GreenLight Racing,False,False,16,29,restart
+Kyle Weatherman,4187,Chv,91,29,34,75.617,104.738,DGM Racing,False,False,28,14,green
+Connor Mosack,4433,Chv,88,23,3,75.373,105.078,JR Motorsports,False,True,3,6,pitting in
+Jeremy Clements,595,Chv,51,13,36,75.362,105.093,Jeremy Clements Racing,False,False,34,37,green
+Sam Mayer,4327,Chv,1,48,26,75.274,105.216,JR Motorsports,False,False,5,19,restart
+Cole Custer,4104,Frd,00,30,26,75.204,105.314,Stewart-Haas Racing,False,False,10,18,green
+AJ Allmendinger,3774,Chv,16,25,34,75.204,105.314,Kaulig Racing,False,False,11,11,caution
+Kyle Larson,4030,Chv,17,23,1,75.126,105.423,Hendrick Motorsports,False,True,2,3,pitting in
+Sage Karam,4409,Tyt,26,11,33,75.011,105.585,Sam Hunt Racing,False,False,38,33,restart
+Kyle Weatherman,4187,Chv,91,27,32,74.832,105.837,DGM Racing,False,False,28,14,pitting out
+John Hunter Nemechek,4092,Tyt,20,50,25,74.509,106.296,Joe Gibbs Racing,False,True,6,25,green
+Austin Hill,4133,Chv,21,23,5,74.497,106.313,Richard Childress Racing,False,False,13,7,green
+Shane Van Gisbergen,4469,Chv,97,23,2,74.405,106.444,Kaulig Racing,False,False,1,1,pitting in
+Justin Allgaier,34,Chv,7,16,34,74.352,106.521,JR Motorsports,False,False,36,9,green
+Kyle Sieg,4388,Frd,28,11,32,74.139,106.827,RSS Racing,False,False,35,22,restart
+Sammy Smith,4441,Chv,8,23,4,73.907,107.162,JR Motorsports,False,False,14,13,green
+Josh Williams,4106,Chv,11,23,7,73.764,107.369,Kaulig Racing,False,False,30,12,pitting in
+Austin Green,4479,Chv,32,23,6,73.741,107.403,Jordan Anderson Racing,False,False,19,10,pitting in
+Blaine Perkins,4376,Frd,29,3,38,73.714,107.442,RSS Racing,False,False,29,24,green
+Justin Allgaier,34,Chv,7,23,8,73.693,107.473,JR Motorsports,False,False,36,9,green
+Jesse Love,4463,Chv,2,23,9,73.445,107.836,Richard Childress Racing,False,False,8,5,green
+Justin Allgaier,34,Chv,7,13,35,72.874,108.681,JR Motorsports,False,False,36,9,green
+Blaine Perkins,4376,Frd,29,1,38,72.682,108.968,RSS Racing,False,False,29,24,start
+Daniel Suarez,4113,Chv,36,23,10,71.959,110.062,DGM Racing,False,True,31,27,pitting in
+Sheldon Creed,4204,Tyt,18,23,11,71.556,110.683,Joe Gibbs Racing,False,False,37,26,green
+Daniel Suarez,4113,Chv,36,50,27,71.396,110.930,DGM Racing,False,True,31,27,green
+Ty Gibbs,4368,Tyt,19,23,15,71.327,111.038,Joe Gibbs Racing,False,True,4,2,green
+John Hunter Nemechek,4092,Tyt,20,23,14,71.327,111.038,Joe Gibbs Racing,False,True,6,25,green
+Sheldon Creed,4204,Tyt,18,48,27,71.296,111.086,Joe Gibbs Racing,False,False,37,26,restart
+Kyle Weatherman,4187,Chv,91,30,34,71.060,111.455,DGM Racing,False,False,28,14,green
+Sam Mayer,4327,Chv,1,23,12,70.927,111.664,JR Motorsports,False,False,5,19,green
+Preston Pardus,4317,Chv,50,15,34,70.719,111.993,Pardus Racing Inc,False,False,17,32,green
+Justin Allgaier,34,Chv,7,15,35,70.573,112.225,JR Motorsports,False,False,36,9,green
+Parker Kligerman,3914,Chv,48,23,13,70.502,112.338,Big Machine Racing,False,False,7,4,green
+Riley Herbst,4269,Frd,98,18,29,70.418,112.471,Stewart-Haas Racing,False,False,20,28,caution
+Leland Honeyman Jr.,4449,Chv,42,23,18,70.330,112.612,Young's Motorsports,False,False,21,31,pitting in
+Jeb Burton,4018,Chv,27,23,20,70.175,112.860,Jordan Anderson Racing,False,False,23,15,green
+Brandon Jones,4085,Chv,9,23,19,70.164,112.878,JR Motorsports,False,False,32,17,green
+Kyle Weatherman,4187,Chv,91,23,24,69.954,113.217,DGM Racing,False,False,28,14,green
+Anthony Alfredo,4301,Chv,5,23,17,69.945,113.232,Our Motorsports,False,False,18,30,green
+Parker Retzlaff,4419,Chv,31,23,21,69.825,113.426,Jordan Anderson Racing,False,False,12,34,pitting in
+Cole Custer,4104,Frd,00,23,23,69.774,113.509,Stewart-Haas Racing,False,False,10,18,pitting in
+Riley Herbst,4269,Frd,98,17,35,69.693,113.642,Stewart-Haas Racing,False,False,20,28,caution
+Riley Herbst,4269,Frd,98,23,22,69.689,113.647,Stewart-Haas Racing,False,False,20,28,pitting in
+Blaine Perkins,4376,Frd,29,4,38,69.626,113.751,RSS Racing,False,False,29,24,green
+Alex Labbe,4225,Chv,07,30,36,69.571,113.840,SS GreenLight Racing,False,False,16,29,green
+Kyle Weatherman,4187,Chv,91,31,34,69.446,114.045,DGM Racing,False,False,28,14,green
+Ryan Sieg,3884,Frd,39,23,25,69.320,114.253,RSS Racing,False,False,22,16,pitting in
+Joey Logano,3859,Frd,15,23,16,69.256,114.359,AM Racing,False,True,15,8,green
+Jeremy Clements,595,Chv,51,12,36,68.621,115.416,Jeremy Clements Racing,False,False,34,37,green
+Brennan Poole,4144,Chv,44,23,26,68.584,115.479,Alpha Prime Racing,False,False,25,20,pitting in
+Josh Bilicki,4213,Chv,92,11,34,68.133,116.244,DGM Racing,False,False,24,36,restart
+Josh Bilicki,4213,Chv,92,23,27,68.002,116.467,DGM Racing,False,False,24,36,green
+Preston Pardus,4317,Chv,50,23,28,68.002,116.468,Pardus Racing Inc,False,False,17,32,pitting in
+Ryan Ellis,4029,Chv,43,23,29,67.686,117.011,Alpha Prime Racing,False,False,27,21,pitting in
+Andre Castro,4466,Chv,14,23,30,67.526,117.289,SS GreenLight Racing,False,False,33,35,green
+Blaine Perkins,4376,Frd,29,20,35,67.241,117.785,RSS Racing,False,False,29,24,green
+Matt DiBenedetto,3916,Frd,38,16,32,66.885,118.413,RSS Racing,False,False,26,23,pitting in
+Andre Castro,4466,Chv,14,18,30,66.853,118.469,SS GreenLight Racing,False,False,33,35,caution
+Blaine Perkins,4376,Frd,29,15,37,66.648,118.833,RSS Racing,False,False,29,24,green
+Kyle Sieg,4388,Frd,28,23,31,66.494,119.108,RSS Racing,False,False,35,22,pitting in
+Blaine Perkins,4376,Frd,29,5,38,66.435,119.214,RSS Racing,False,False,29,24,green
+Matt DiBenedetto,3916,Frd,38,23,32,65.980,120.037,RSS Racing,False,False,26,23,pitting in
+Riley Herbst,4269,Frd,98,13,33,65.331,121.228,Stewart-Haas Racing,False,False,20,28,green
+Alex Labbe,4225,Chv,07,26,36,65.298,121.291,SS GreenLight Racing,False,False,16,29,pitting in
+Jesse Love,4463,Chv,2,8,5,64.900,122.034,Richard Childress Racing,False,False,8,5,green
+Kyle Larson,4030,Chv,17,8,2,64.566,122.666,Hendrick Motorsports,False,True,2,3,green
+Blaine Perkins,4376,Frd,29,35,33,64.520,122.753,RSS Racing,False,False,29,24,pitting in
+Connor Mosack,4433,Chv,88,8,4,64.509,122.774,JR Motorsports,False,True,3,6,green
+Sage Karam,4409,Tyt,26,7,35,64.383,123.013,Sam Hunt Racing,False,False,38,33,pitting out
+AJ Allmendinger,3774,Chv,16,31,32,64.334,123.107,Kaulig Racing,False,False,11,11,green
+Ty Gibbs,4368,Tyt,19,8,3,64.314,123.145,Joe Gibbs Racing,False,True,4,2,green
+Blaine Perkins,4376,Frd,29,22,35,64.192,123.379,RSS Racing,False,False,29,24,pitting out
+Cole Custer,4104,Frd,00,8,6,64.128,123.503,Stewart-Haas Racing,False,False,10,18,green
+Shane Van Gisbergen,4469,Chv,97,8,1,64.031,123.690,Kaulig Racing,False,False,1,1,green
+Blaine Perkins,4376,Frd,29,23,35,63.852,124.037,RSS Racing,False,False,29,24,green
+Blaine Perkins,4376,Frd,29,30,35,63.546,124.635,RSS Racing,False,False,29,24,pitting in
+Josh Bilicki,4213,Chv,92,16,30,63.469,124.786,DGM Racing,False,False,24,36,pitting in
+Parker Retzlaff,4419,Chv,31,8,11,63.170,125.375,Jordan Anderson Racing,False,False,12,34,green
+AJ Allmendinger,3774,Chv,16,8,8,63.057,125.601,Kaulig Racing,False,False,11,11,green
+Riley Herbst,4269,Frd,98,8,12,62.961,125.793,Stewart-Haas Racing,False,False,20,28,green
+Sam Mayer,4327,Chv,1,8,7,62.903,125.909,JR Motorsports,False,False,5,19,green
+Leland Honeyman Jr.,4449,Chv,42,25,32,62.621,126.476,Young's Motorsports,False,False,21,31,caution
+Sheldon Creed,4204,Tyt,18,8,13,62.509,126.701,Joe Gibbs Racing,False,False,37,26,green
+Kyle Sieg,4388,Frd,28,36,31,62.436,126.850,RSS Racing,False,False,35,22,green
+Sage Karam,4409,Tyt,26,35,30,62.178,127.377,Sam Hunt Racing,False,False,38,33,"pitting in,pitting out"
+Sammy Smith,4441,Chv,8,8,9,62.143,127.447,JR Motorsports,False,False,14,13,green
+Anthony Alfredo,4301,Chv,5,43,30,62.113,127.510,Our Motorsports,False,False,18,30,pitting in
+Austin Hill,4133,Chv,21,8,10,61.932,127.883,Richard Childress Racing,False,False,13,7,green
+Jesse Love,4463,Chv,2,40,1,61.886,127.978,Richard Childress Racing,False,False,8,5,restart
+Austin Hill,4133,Chv,21,40,2,61.813,128.128,Richard Childress Racing,False,False,13,7,restart
+Blaine Perkins,4376,Frd,29,21,35,61.805,128.145,RSS Racing,False,False,29,24,pitting in
+Anthony Alfredo,4301,Chv,5,44,30,61.778,128.201,Our Motorsports,False,False,18,30,pitting out
+Blaine Perkins,4376,Frd,29,42,29,61.673,128.419,RSS Racing,False,False,29,24,caution
+Ty Gibbs,4368,Tyt,19,40,3,61.593,128.586,Joe Gibbs Racing,False,True,4,2,restart
+Sheldon Creed,4204,Tyt,18,40,4,61.509,128.762,Joe Gibbs Racing,False,False,37,26,restart
+Kyle Sieg,4388,Frd,28,18,27,61.073,129.681,RSS Racing,False,False,35,22,caution
+Shane Van Gisbergen,4469,Chv,97,40,5,60.992,129.854,Kaulig Racing,False,False,1,1,restart
+Blaine Perkins,4376,Frd,29,37,32,60.933,129.979,RSS Racing,False,False,29,24,caution
+Alex Labbe,4225,Chv,07,8,15,60.505,130.898,SS GreenLight Racing,False,False,16,29,green
+Parker Kligerman,3914,Chv,48,40,7,60.483,130.945,Big Machine Racing,False,False,7,4,restart
+Sam Mayer,4327,Chv,1,40,6,60.463,130.990,JR Motorsports,False,False,5,19,restart
+Connor Mosack,4433,Chv,88,40,8,60.389,131.150,JR Motorsports,False,True,3,6,restart
+Parker Kligerman,3914,Chv,48,8,17,60.226,131.504,Big Machine Racing,False,False,7,4,green
+Kyle Larson,4030,Chv,17,40,9,60.080,131.824,Hendrick Motorsports,False,True,2,3,restart
+John Hunter Nemechek,4092,Tyt,20,40,10,59.850,132.331,Joe Gibbs Racing,False,True,6,25,restart
+Anthony Alfredo,4301,Chv,5,16,17,59.819,132.399,Our Motorsports,False,False,18,30,pitting in
+Austin Green,4479,Chv,32,8,16,59.691,132.683,Jordan Anderson Racing,False,False,19,10,green
+Josh Williams,4106,Chv,11,8,23,59.608,132.869,Kaulig Racing,False,False,30,12,pitting in
+Leland Honeyman Jr.,4449,Chv,42,8,22,59.508,133.092,Young's Motorsports,False,False,21,31,green
+John Hunter Nemechek,4092,Tyt,20,8,18,59.487,133.138,Joe Gibbs Racing,False,True,6,25,green
+Jeb Burton,4018,Chv,27,8,20,59.478,133.158,Jordan Anderson Racing,False,False,23,15,green
+Joey Logano,3859,Frd,15,8,14,59.392,133.352,AM Racing,False,True,15,8,green
+Jeb Burton,4018,Chv,27,16,18,59.384,133.369,Jordan Anderson Racing,False,False,23,15,pitting in
+Preston Pardus,4317,Chv,50,8,21,59.320,133.514,Pardus Racing Inc,False,False,17,32,green
+Justin Allgaier,34,Chv,7,12,35,59.308,133.541,JR Motorsports,False,False,36,9,pitting out
+Kyle Sieg,4388,Frd,28,16,29,59.222,133.733,RSS Racing,False,False,35,22,pitting in
+Josh Bilicki,4213,Chv,92,8,25,59.151,133.895,DGM Racing,False,False,24,36,green
+Blaine Perkins,4376,Frd,29,40,29,59.109,133.989,RSS Racing,False,False,29,24,pitting in
+Jeremy Clements,595,Chv,51,14,36,59.060,134.102,Jeremy Clements Racing,False,False,34,37,green
+Anthony Alfredo,4301,Chv,5,8,19,59.045,134.136,Our Motorsports,False,False,18,30,green
+Joey Logano,3859,Frd,15,16,13,59.002,134.232,AM Racing,False,True,15,8,pitting in
+Andre Castro,4466,Chv,14,16,28,58.968,134.311,SS GreenLight Racing,False,False,33,35,pitting in
+Brennan Poole,4144,Chv,44,8,24,58.962,134.324,Alpha Prime Racing,False,False,25,20,green
+Brennan Poole,4144,Chv,44,16,20,58.948,134.356,Alpha Prime Racing,False,False,25,20,pitting in
+Blaine Perkins,4376,Frd,29,13,37,58.947,134.358,RSS Racing,False,False,29,24,pitting in
+Joey Logano,3859,Frd,15,40,11,58.944,134.364,AM Racing,False,True,15,8,restart
+John Hunter Nemechek,4092,Tyt,20,16,14,58.932,134.393,Joe Gibbs Racing,False,True,6,25,pitting in
+Brandon Jones,4085,Chv,9,8,26,58.848,134.583,JR Motorsports,False,False,32,17,green
+Ryan Ellis,4029,Chv,43,16,27,58.813,134.664,Alpha Prime Racing,False,False,27,21,pitting in
+Daniel Suarez,4113,Chv,36,16,24,58.744,134.822,DGM Racing,False,True,31,27,green
+Kyle Weatherman,4187,Chv,91,16,26,58.732,134.850,DGM Racing,False,False,28,14,pitting in
+Kyle Weatherman,4187,Chv,91,28,34,58.623,135.100,DGM Racing,False,False,28,14,green
+Ryan Sieg,3884,Frd,39,16,25,58.614,135.122,RSS Racing,False,False,22,16,pitting in
+Alex Labbe,4225,Chv,07,16,19,58.611,135.129,SS GreenLight Racing,False,False,16,29,pitting in
+Brandon Jones,4085,Chv,9,16,23,58.566,135.233,JR Motorsports,False,False,32,17,pitting in
+Josh Williams,4106,Chv,11,16,22,58.518,135.342,Kaulig Racing,False,False,30,12,green
+Leland Honeyman Jr.,4449,Chv,42,16,21,58.505,135.374,Young's Motorsports,False,False,21,31,pitting in
+Austin Green,4479,Chv,32,16,15,58.469,135.457,Jordan Anderson Racing,False,False,19,10,green
+Riley Herbst,4269,Frd,98,40,12,58.453,135.493,Stewart-Haas Racing,False,False,20,28,restart
+Parker Retzlaff,4419,Chv,31,16,16,58.342,135.752,Jordan Anderson Racing,False,False,12,34,green
+Sheldon Creed,4204,Tyt,18,16,12,58.339,135.759,Joe Gibbs Racing,False,False,37,26,pitting in
+Jeremy Clements,595,Chv,51,8,31,58.307,135.833,Jeremy Clements Racing,False,False,34,37,pitting in
+Anthony Alfredo,4301,Chv,5,35,31,58.283,135.889,Our Motorsports,False,False,18,30,pitting out
+Justin Allgaier,34,Chv,7,8,28,58.222,136.031,JR Motorsports,False,False,36,9,green
+Ryan Ellis,4029,Chv,43,8,32,58.161,136.173,Alpha Prime Racing,False,False,27,21,green
+Daniel Suarez,4113,Chv,36,8,27,58.140,136.224,DGM Racing,False,True,31,27,pitting in
+Kyle Weatherman,4187,Chv,91,8,29,58.105,136.306,DGM Racing,False,False,28,14,green
+Andre Castro,4466,Chv,14,8,33,58.022,136.499,SS GreenLight Racing,False,False,33,35,pitting in
+Kyle Sieg,4388,Frd,28,8,34,57.954,136.661,RSS Racing,False,False,35,22,green
+Blaine Perkins,4376,Frd,29,31,35,57.929,136.718,RSS Racing,False,False,29,24,pitting out
+Ryan Sieg,3884,Frd,39,8,30,57.903,136.780,RSS Racing,False,False,22,16,green
+Connor Mosack,4433,Chv,88,31,12,57.867,136.865,JR Motorsports,False,True,3,6,green
+Sam Mayer,4327,Chv,1,31,8,57.823,136.969,JR Motorsports,False,False,5,19,green
+Austin Green,4479,Chv,32,40,13,57.792,137.043,Jordan Anderson Racing,False,False,19,10,restart
+Parker Kligerman,3914,Chv,48,31,7,57.777,137.079,Big Machine Racing,False,False,7,4,green
+Parker Kligerman,3914,Chv,48,16,10,57.748,137.147,Big Machine Racing,False,False,7,4,pitting in
+Ryan Sieg,3884,Frd,39,40,14,57.732,137.185,RSS Racing,False,False,22,16,restart
+Ty Gibbs,4368,Tyt,19,31,6,57.712,137.232,Joe Gibbs Racing,False,True,4,2,green
+John Hunter Nemechek,4092,Tyt,20,31,9,57.704,137.251,Joe Gibbs Racing,False,True,6,25,green
+Jesse Love,4463,Chv,2,16,7,57.639,137.407,Richard Childress Racing,False,False,8,5,pitting in
+Sammy Smith,4441,Chv,8,16,11,57.639,137.406,JR Motorsports,False,False,14,13,green
+Daniel Suarez,4113,Chv,36,40,15,57.516,137.701,DGM Racing,False,True,31,27,restart
+Austin Hill,4133,Chv,21,16,8,57.506,137.725,Richard Childress Racing,False,False,13,7,pitting in
+AJ Allmendinger,3774,Chv,16,40,16,57.504,137.729,Kaulig Racing,False,False,11,11,restart
+Sammy Smith,4441,Chv,8,31,2,57.465,137.823,JR Motorsports,False,False,14,13,pitting in
+Justin Allgaier,34,Chv,7,31,4,57.460,137.834,JR Motorsports,False,False,36,9,pitting in
+Shane Van Gisbergen,4469,Chv,97,31,10,57.444,137.873,Kaulig Racing,False,False,1,1,green
+Jeremy Clements,595,Chv,51,10,34,57.429,137.909,Jeremy Clements Racing,False,False,34,37,pitting in
+Jesse Love,4463,Chv,2,31,3,57.376,138.038,Richard Childress Racing,False,False,8,5,green
+Austin Hill,4133,Chv,21,31,1,57.313,138.189,Richard Childress Racing,False,False,13,7,green
+Josh Williams,4106,Chv,11,40,17,57.307,138.204,Kaulig Racing,False,False,30,12,restart
+Sheldon Creed,4204,Tyt,18,31,5,57.300,138.220,Joe Gibbs Racing,False,False,37,26,green
+Jesse Love,4463,Chv,2,45,1,57.286,138.253,Richard Childress Racing,False,False,8,5,green
+Sam Mayer,4327,Chv,1,16,9,57.227,138.397,JR Motorsports,False,False,5,19,pitting in
+Matt DiBenedetto,3916,Frd,38,7,36,57.223,138.407,RSS Racing,False,False,26,23,pitting in
+Matt DiBenedetto,3916,Frd,38,31,31,57.185,138.498,RSS Racing,False,False,26,23,pitting in
+Kyle Larson,4030,Chv,17,31,11,57.113,138.672,Hendrick Motorsports,False,True,2,3,green
+Ty Gibbs,4368,Tyt,19,45,2,57.050,138.825,Joe Gibbs Racing,False,True,4,2,green
+Connor Mosack,4433,Chv,88,16,4,57.035,138.862,JR Motorsports,False,True,3,6,green
+Shane Van Gisbergen,4469,Chv,97,45,3,57.016,138.908,Kaulig Racing,False,False,1,1,green
+Sam Mayer,4327,Chv,1,45,4,56.982,138.992,JR Motorsports,False,False,5,19,green
+Kyle Weatherman,4187,Chv,91,40,18,56.941,139.091,DGM Racing,False,False,28,14,restart
+Preston Pardus,4317,Chv,50,14,34,56.926,139.129,Pardus Racing Inc,False,False,17,32,green
+Cole Custer,4104,Frd,00,16,5,56.821,139.384,Stewart-Haas Racing,False,False,10,18,pitting in
+AJ Allmendinger,3774,Chv,16,16,6,56.717,139.641,Kaulig Racing,False,False,11,11,green
+Ty Gibbs,4368,Tyt,19,16,3,56.716,139.644,Joe Gibbs Racing,False,True,4,2,pitting in
+Sheldon Creed,4204,Tyt,18,45,5,56.674,139.746,Joe Gibbs Racing,False,False,37,26,green
+Sage Karam,4409,Tyt,26,16,31,56.634,139.845,Sam Hunt Racing,False,False,38,33,"pitting out,pitting in"
+Blaine Perkins,4376,Frd,29,41,29,56.622,139.875,RSS Racing,False,False,29,24,pitting out
+Parker Kligerman,3914,Chv,48,45,6,56.576,139.989,Big Machine Racing,False,False,7,4,green
+Blaine Perkins,4376,Frd,29,29,35,56.565,140.016,RSS Racing,False,False,29,24,green
+Shane Van Gisbergen,4469,Chv,97,16,1,56.540,140.078,Kaulig Racing,False,False,1,1,green
+Kyle Larson,4030,Chv,17,16,2,56.535,140.089,Hendrick Motorsports,False,True,2,3,green
+Kyle Larson,4030,Chv,17,45,7,56.344,140.564,Hendrick Motorsports,False,True,2,3,green
+Austin Hill,4133,Chv,21,45,9,56.272,140.744,Richard Childress Racing,False,False,13,7,green
+Leland Honeyman Jr.,4449,Chv,42,40,19,56.272,140.746,Young's Motorsports,False,False,21,31,restart
+Connor Mosack,4433,Chv,88,45,8,56.170,141.001,JR Motorsports,False,True,3,6,green
+Brennan Poole,4144,Chv,44,40,20,56.130,141.100,Alpha Prime Racing,False,False,25,20,restart
+Cole Custer,4104,Frd,00,40,21,56.130,141.102,Stewart-Haas Racing,False,False,10,18,restart
+Justin Allgaier,34,Chv,7,45,16,56.102,141.171,JR Motorsports,False,False,36,9,green
+Kyle Weatherman,4187,Chv,91,45,15,56.047,141.310,DGM Racing,False,False,28,14,green
+John Hunter Nemechek,4092,Tyt,20,45,14,56.028,141.358,Joe Gibbs Racing,False,True,6,25,green
+Sammy Smith,4441,Chv,8,45,19,56.007,141.412,JR Motorsports,False,False,14,13,green
+Daniel Suarez,4113,Chv,36,45,13,55.903,141.673,DGM Racing,False,True,31,27,green
+Joey Logano,3859,Frd,15,45,10,55.783,141.979,AM Racing,False,True,15,8,green
+Josh Williams,4106,Chv,11,45,18,55.762,142.033,Kaulig Racing,False,False,30,12,green
+Ryan Sieg,3884,Frd,39,45,17,55.703,142.182,RSS Racing,False,False,22,16,pitting in
+Justin Allgaier,34,Chv,7,40,22,55.649,142.320,JR Motorsports,False,False,36,9,restart
+Anthony Alfredo,4301,Chv,5,31,14,55.640,142.344,Our Motorsports,False,False,18,30,green
+AJ Allmendinger,3774,Chv,16,45,11,55.559,142.550,Kaulig Racing,False,False,11,11,green
+Riley Herbst,4269,Frd,98,45,20,55.551,142.571,Stewart-Haas Racing,False,False,20,28,pitting in
+Austin Green,4479,Chv,32,45,12,55.529,142.629,Jordan Anderson Racing,False,False,19,10,green
+Sammy Smith,4441,Chv,8,40,23,55.380,143.011,JR Motorsports,False,False,14,13,restart
+Jeb Burton,4018,Chv,27,40,24,55.379,143.015,Jordan Anderson Racing,False,False,23,15,restart
+Cole Custer,4104,Frd,00,45,21,55.361,143.062,Stewart-Haas Racing,False,False,10,18,green
+Riley Herbst,4269,Frd,98,31,15,55.348,143.094,Stewart-Haas Racing,False,False,20,28,green
+Brandon Jones,4085,Chv,9,45,22,55.270,143.296,JR Motorsports,False,False,32,17,green
+Brandon Jones,4085,Chv,9,31,16,55.233,143.393,JR Motorsports,False,False,32,17,green
+Ryan Ellis,4029,Chv,43,40,25,55.114,143.702,Alpha Prime Racing,False,False,27,21,restart
+Joey Logano,3859,Frd,15,31,13,55.112,143.707,AM Racing,False,True,15,8,green
+Brennan Poole,4144,Chv,44,45,24,55.109,143.714,Alpha Prime Racing,False,False,25,20,green
+Jeremy Clements,595,Chv,51,15,36,55.078,143.795,Jeremy Clements Racing,False,False,34,37,pitting in
+Jeb Burton,4018,Chv,27,45,23,54.942,144.151,Jordan Anderson Racing,False,False,23,15,green
+Austin Green,4479,Chv,32,31,17,54.792,144.547,Jordan Anderson Racing,False,False,19,10,green
+Ryan Ellis,4029,Chv,43,45,25,54.754,144.647,Alpha Prime Racing,False,False,27,21,green
+Parker Retzlaff,4419,Chv,31,31,18,54.731,144.709,Jordan Anderson Racing,False,False,12,34,pitting in
+Sage Karam,4409,Tyt,26,8,35,54.640,144.948,Sam Hunt Racing,False,False,38,33,pitting in
+Jeb Burton,4018,Chv,27,31,19,54.477,145.383,Jordan Anderson Racing,False,False,23,15,pitting in
+Matt DiBenedetto,3916,Frd,38,45,26,54.441,145.478,RSS Racing,False,False,26,23,green
+Ryan Sieg,3884,Frd,39,31,21,54.333,145.767,RSS Racing,False,False,22,16,green
+Brennan Poole,4144,Chv,44,31,20,54.269,145.940,Alpha Prime Racing,False,False,25,20,green
+Blaine Perkins,4376,Frd,29,45,27,54.180,146.180,RSS Racing,False,False,29,24,green
+Daniel Suarez,4113,Chv,36,31,22,54.157,146.241,DGM Racing,False,True,31,27,green
+Josh Bilicki,4213,Chv,92,31,23,54.132,146.308,DGM Racing,False,False,24,36,pitting in
+Alex Labbe,4225,Chv,07,40,31,54.109,146.370,SS GreenLight Racing,False,False,16,29,restart
+Cole Custer,4104,Frd,00,31,26,54.005,146.652,Stewart-Haas Racing,False,False,10,18,pitting in
+Kyle Sieg,4388,Frd,28,45,28,53.854,147.063,RSS Racing,False,False,35,22,pitting in
+Kyle Sieg,4388,Frd,28,25,29,53.836,147.113,RSS Racing,False,False,35,22,caution
+Ryan Ellis,4029,Chv,43,31,27,53.801,147.209,Alpha Prime Racing,False,False,27,21,green
+Kyle Sieg,4388,Frd,28,31,30,53.728,147.409,RSS Racing,False,False,35,22,green
+Josh Williams,4106,Chv,11,31,24,53.689,147.517,Kaulig Racing,False,False,30,12,green
+Andre Castro,4466,Chv,14,31,25,53.617,147.715,SS GreenLight Racing,False,False,33,35,pitting in
+Leland Honeyman Jr.,4449,Chv,42,31,29,53.499,148.040,Young's Motorsports,False,False,21,31,green
+Preston Pardus,4317,Chv,50,31,28,53.427,148.240,Pardus Racing Inc,False,False,17,32,green
+Matt DiBenedetto,3916,Frd,38,40,26,53.360,148.427,RSS Racing,False,False,26,23,restart
+Kyle Sieg,4388,Frd,28,40,27,53.063,149.256,RSS Racing,False,False,35,22,restart
+Blaine Perkins,4376,Frd,29,39,29,53.048,149.298,RSS Racing,False,False,29,24,caution
+Ryan Ellis,4029,Chv,43,25,28,52.756,150.124,Alpha Prime Racing,False,False,27,21,caution
+AJ Allmendinger,3774,Chv,16,24,34,52.633,150.477,Kaulig Racing,False,False,11,11,pitting out
+Alex Labbe,4225,Chv,07,35,34,52.021,152.247,SS GreenLight Racing,False,False,16,29,restart
+Blaine Perkins,4376,Frd,29,7,37,51.425,154.012,RSS Racing,False,False,29,24,green
+Riley Herbst,4269,Frd,98,25,23,51.099,154.994,Stewart-Haas Racing,False,False,20,28,caution
+Sage Karam,4409,Tyt,26,31,33,50.956,155.429,Sam Hunt Racing,False,False,38,33,"pitting out,pitting in"
+Matt DiBenedetto,3916,Frd,38,10,36,49.874,158.801,RSS Racing,False,False,26,23,caution
+Brandon Jones,4085,Chv,9,40,28,49.809,159.007,JR Motorsports,False,False,32,17,pitting in
+Matt DiBenedetto,3916,Frd,38,8,36,49.600,159.676,RSS Racing,False,False,26,23,"pitting out,pitting in"
+Daniel Suarez,4113,Chv,36,25,24,49.124,161.224,DGM Racing,False,True,31,27,caution
+Jesse Love,4463,Chv,2,36,1,49.047,161.477,Richard Childress Racing,False,False,8,5,green
+Josh Williams,4106,Chv,11,25,22,48.980,161.700,Kaulig Racing,False,False,30,12,caution
+Sheldon Creed,4204,Tyt,18,36,4,48.889,161.999,Joe Gibbs Racing,False,False,37,26,green
+Ty Gibbs,4368,Tyt,19,36,2,48.863,162.086,Joe Gibbs Racing,False,True,4,2,green
+Austin Hill,4133,Chv,21,36,3,48.851,162.125,Richard Childress Racing,False,False,13,7,green
+Sam Mayer,4327,Chv,1,36,5,48.779,162.366,JR Motorsports,False,False,5,19,green
+Parker Kligerman,3914,Chv,48,36,7,48.549,163.135,Big Machine Racing,False,False,7,4,green
+Shane Van Gisbergen,4469,Chv,97,36,6,48.539,163.167,Kaulig Racing,False,False,1,1,green
+Alex Labbe,4225,Chv,07,19,36,48.463,163.422,SS GreenLight Racing,False,False,16,29,restart
+Andre Castro,4466,Chv,14,10,33,48.446,163.481,SS GreenLight Racing,False,False,33,35,caution
+Connor Mosack,4433,Chv,88,36,8,48.426,163.547,JR Motorsports,False,True,3,6,green
+Blaine Perkins,4376,Frd,29,32,35,48.257,164.120,RSS Racing,False,False,29,24,caution
+Kyle Larson,4030,Chv,17,36,9,48.152,164.480,Hendrick Motorsports,False,True,2,3,green
+Sage Karam,4409,Tyt,26,33,34,48.144,164.507,Sam Hunt Racing,False,False,38,33,caution
+Daniel Suarez,4113,Chv,36,10,31,48.122,164.580,DGM Racing,False,True,31,27,caution
+John Hunter Nemechek,4092,Tyt,20,36,10,48.048,164.835,Joe Gibbs Racing,False,True,6,25,green
+Kyle Sieg,4388,Frd,28,47,27,47.999,165.003,RSS Racing,False,False,35,22,caution
+Sage Karam,4409,Tyt,26,9,31,47.972,165.097,Sam Hunt Racing,False,False,38,33,pitting out
+Sage Karam,4409,Tyt,26,34,33,47.792,165.717,Sam Hunt Racing,False,False,38,33,pitting in
+Sage Karam,4409,Tyt,26,25,30,47.538,166.602,Sam Hunt Racing,False,False,38,33,caution
+Joey Logano,3859,Frd,15,36,11,47.350,167.266,AM Racing,False,True,15,8,green
+Connor Mosack,4433,Chv,88,25,18,47.346,167.278,JR Motorsports,False,True,3,6,caution
+Shane Van Gisbergen,4469,Chv,97,25,20,47.309,167.410,Kaulig Racing,False,False,1,1,caution
+Riley Herbst,4269,Frd,98,36,12,47.158,167.945,Stewart-Haas Racing,False,False,20,28,green
+Kyle Weatherman,4187,Chv,91,32,31,47.098,168.159,DGM Racing,False,False,28,14,caution
+Kyle Larson,4030,Chv,17,25,17,46.889,168.910,Hendrick Motorsports,False,True,2,3,caution
+Austin Green,4479,Chv,32,36,13,46.794,169.254,Jordan Anderson Racing,False,False,19,10,green
+Brandon Jones,4085,Chv,9,36,14,46.657,169.751,JR Motorsports,False,False,32,17,green
+Ryan Sieg,3884,Frd,39,36,15,46.549,170.142,RSS Racing,False,False,22,16,green
+Daniel Suarez,4113,Chv,36,36,16,46.515,170.268,DGM Racing,False,True,31,27,green
+Brennan Poole,4144,Chv,44,36,17,46.323,170.973,Alpha Prime Racing,False,False,25,20,green
+Leland Honeyman Jr.,4449,Chv,42,36,18,46.123,171.713,Young's Motorsports,False,False,21,31,green
+Alex Labbe,4225,Chv,07,31,36,46.007,172.149,SS GreenLight Racing,False,False,16,29,green
+Josh Williams,4106,Chv,11,10,29,45.859,172.704,Kaulig Racing,False,False,30,12,caution
+Josh Williams,4106,Chv,11,36,19,45.843,172.765,Kaulig Racing,False,False,30,12,green
+AJ Allmendinger,3774,Chv,16,36,20,45.671,173.415,Kaulig Racing,False,False,11,11,green
+Ryan Ellis,4029,Chv,43,18,25,45.631,173.565,Alpha Prime Racing,False,False,27,21,caution
+Justin Allgaier,34,Chv,7,36,21,45.594,173.707,JR Motorsports,False,False,36,9,green
+Cole Custer,4104,Frd,00,25,19,45.524,173.973,Stewart-Haas Racing,False,False,10,18,caution
+Brennan Poole,4144,Chv,44,25,26,45.504,174.050,Alpha Prime Racing,False,False,25,20,caution
+Andre Castro,4466,Chv,14,25,16,45.504,174.051,SS GreenLight Racing,False,False,33,35,caution
+Preston Pardus,4317,Chv,50,36,22,45.393,174.478,Pardus Racing Inc,False,False,17,32,green
+Ryan Sieg,3884,Frd,39,25,27,45.164,175.361,RSS Racing,False,False,22,16,caution
+Kyle Weatherman,4187,Chv,91,36,23,45.159,175.380,DGM Racing,False,False,28,14,green
+Leland Honeyman Jr.,4449,Chv,42,18,22,45.156,175.393,Young's Motorsports,False,False,21,31,caution
+Preston Pardus,4317,Chv,50,25,31,45.125,175.513,Pardus Racing Inc,False,False,17,32,caution
+Josh Bilicki,4213,Chv,92,25,15,45.081,175.683,DGM Racing,False,False,24,36,caution
+Sammy Smith,4441,Chv,8,36,24,45.056,175.781,JR Motorsports,False,False,14,13,green
+Kyle Weatherman,4187,Chv,91,25,14,44.940,176.235,DGM Racing,False,False,28,14,caution
+Cole Custer,4104,Frd,00,36,25,44.925,176.294,Stewart-Haas Racing,False,False,10,18,green
+Parker Retzlaff,4419,Chv,31,25,25,44.863,176.536,Jordan Anderson Racing,False,False,12,34,caution
+Matt DiBenedetto,3916,Frd,38,25,33,44.699,177.184,RSS Racing,False,False,26,23,caution
+Alex Labbe,4225,Chv,07,20,36,44.691,177.218,SS GreenLight Racing,False,False,16,29,green
+Matt DiBenedetto,3916,Frd,38,36,28,44.662,177.330,RSS Racing,False,False,26,23,green
+Ryan Ellis,4029,Chv,43,36,26,44.573,177.688,Alpha Prime Racing,False,False,27,21,green
+Jeb Burton,4018,Chv,27,25,13,44.572,177.692,Jordan Anderson Racing,False,False,23,15,caution
+Jeb Burton,4018,Chv,27,36,27,44.408,178.346,Jordan Anderson Racing,False,False,23,15,green
+Brandon Jones,4085,Chv,9,25,12,44.334,178.643,JR Motorsports,False,False,32,17,caution
+Anthony Alfredo,4301,Chv,5,25,11,44.093,179.620,Our Motorsports,False,False,18,30,caution
+Joey Logano,3859,Frd,15,25,10,43.871,180.530,AM Racing,False,True,15,8,caution
+Alex Labbe,4225,Chv,07,29,36,43.810,180.781,SS GreenLight Racing,False,False,16,29,green
+Ty Gibbs,4368,Tyt,19,25,9,43.599,181.657,Joe Gibbs Racing,False,True,4,2,caution
+John Hunter Nemechek,4092,Tyt,20,25,7,43.441,182.318,Joe Gibbs Racing,False,True,6,25,caution
+Blaine Perkins,4376,Frd,29,33,35,43.411,182.442,RSS Racing,False,False,29,24,pitting in
+Kyle Sieg,4388,Frd,28,9,30,43.331,182.777,RSS Racing,False,False,35,22,caution
+Cole Custer,4104,Frd,00,34,31,43.308,182.876,Stewart-Haas Racing,False,False,10,18,caution
+Parker Kligerman,3914,Chv,48,25,8,43.173,183.447,Big Machine Racing,False,False,7,4,caution
+Sam Mayer,4327,Chv,1,25,6,43.137,183.600,JR Motorsports,False,False,5,19,caution
+Josh Bilicki,4213,Chv,92,34,32,43.107,183.730,DGM Racing,False,False,24,36,caution
+Sheldon Creed,4204,Tyt,18,25,5,42.995,184.207,Joe Gibbs Racing,False,False,37,26,caution
+Ryan Ellis,4029,Chv,43,9,29,42.918,184.536,Alpha Prime Racing,False,False,27,21,caution
+Andre Castro,4466,Chv,14,34,30,42.874,184.728,SS GreenLight Racing,False,False,33,35,pitting in
+Jesse Love,4463,Chv,2,25,4,42.773,185.163,Richard Childress Racing,False,False,8,5,caution
+Parker Retzlaff,4419,Chv,31,34,29,42.649,185.700,Jordan Anderson Racing,False,False,12,34,caution
+Jeb Burton,4018,Chv,27,34,27,42.571,186.040,Jordan Anderson Racing,False,False,23,15,caution
+Matt DiBenedetto,3916,Frd,38,34,34,42.530,186.221,RSS Racing,False,False,26,23,caution
+Justin Allgaier,34,Chv,7,25,3,42.529,186.227,JR Motorsports,False,False,36,9,caution
+Ryan Sieg,3884,Frd,39,9,28,42.506,186.326,RSS Racing,False,False,22,16,caution
+Parker Retzlaff,4419,Chv,31,36,29,42.483,186.426,Jordan Anderson Racing,False,False,12,34,pitting out
+Austin Hill,4133,Chv,21,25,2,42.479,186.443,Richard Childress Racing,False,False,13,7,caution
+Sammy Smith,4441,Chv,8,25,1,42.435,186.638,JR Motorsports,False,False,14,13,caution
+Sage Karam,4409,Tyt,26,10,35,42.357,186.980,Sam Hunt Racing,False,False,38,33,caution
+Sammy Smith,4441,Chv,8,34,28,42.331,187.097,JR Motorsports,False,False,14,13,caution
+Austin Green,4479,Chv,32,25,21,42.314,187.170,Jordan Anderson Racing,False,False,19,10,caution
+Matt DiBenedetto,3916,Frd,38,9,36,42.288,187.287,RSS Racing,False,False,26,23,pitting out
+Justin Allgaier,34,Chv,7,34,25,42.281,187.320,JR Motorsports,False,False,36,9,caution
+Kyle Weatherman,4187,Chv,91,9,27,42.242,187.490,DGM Racing,False,False,28,14,caution
+Andre Castro,4466,Chv,14,24,18,42.125,188.011,SS GreenLight Racing,False,False,33,35,caution
+Justin Allgaier,34,Chv,7,9,26,42.119,188.040,JR Motorsports,False,False,36,9,caution
+Sam Mayer,4327,Chv,1,18,14,42.068,188.266,JR Motorsports,False,False,5,19,caution
+Kyle Weatherman,4187,Chv,91,34,26,42.016,188.501,DGM Racing,False,False,28,14,caution
+AJ Allmendinger,3774,Chv,16,34,23,41.968,188.715,Kaulig Racing,False,False,11,11,caution
+Justin Allgaier,34,Chv,7,17,23,41.961,188.746,JR Motorsports,False,False,36,9,caution
+Brandon Jones,4085,Chv,9,42,28,41.958,188.761,JR Motorsports,False,False,32,17,caution
+Kyle Sieg,4388,Frd,28,37,29,41.934,188.869,RSS Racing,False,False,35,22,caution
+Josh Bilicki,4213,Chv,92,24,16,41.915,188.953,DGM Racing,False,False,24,36,caution
+Jesse Love,4463,Chv,2,18,12,41.881,189.105,Richard Childress Racing,False,False,8,5,caution
+Anthony Alfredo,4301,Chv,5,40,30,41.799,189.480,Our Motorsports,False,False,18,30,pitting out
+Kyle Sieg,4388,Frd,28,34,24,41.703,189.916,RSS Racing,False,False,35,22,pitting in
+Alex Labbe,4225,Chv,07,42,31,41.672,190.056,SS GreenLight Racing,False,False,16,29,caution
+Alex Labbe,4225,Chv,07,37,33,41.515,190.775,SS GreenLight Racing,False,False,16,29,caution
+Leland Honeyman Jr.,4449,Chv,42,34,22,41.481,190.929,Young's Motorsports,False,False,21,31,caution
+Brandon Jones,4085,Chv,9,9,25,41.457,191.042,JR Motorsports,False,False,32,17,caution
+Sage Karam,4409,Tyt,26,24,27,41.375,191.420,Sam Hunt Racing,False,False,38,33,pitting out
+Preston Pardus,4317,Chv,50,34,20,41.326,191.646,Pardus Racing Inc,False,False,17,32,caution
+Josh Bilicki,4213,Chv,92,9,24,41.304,191.748,DGM Racing,False,False,24,36,caution
+Brennan Poole,4144,Chv,44,9,23,41.298,191.776,Alpha Prime Racing,False,False,25,20,caution
+Sage Karam,4409,Tyt,26,38,31,41.274,191.889,Sam Hunt Racing,False,False,38,33,"pitting out,pitting out"
+Matt DiBenedetto,3916,Frd,38,24,26,41.236,192.065,RSS Racing,False,False,26,23,pitting out
+Kyle Weatherman,4187,Chv,91,24,15,41.191,192.277,DGM Racing,False,False,28,14,caution
+Kyle Sieg,4388,Frd,28,10,32,41.081,192.791,RSS Racing,False,False,35,22,caution
+Kyle Sieg,4388,Frd,28,42,27,41.018,193.084,RSS Racing,False,False,35,22,caution
+Andre Castro,4466,Chv,14,33,30,41.012,193.114,SS GreenLight Racing,False,False,33,35,caution
+Blaine Perkins,4376,Frd,29,47,26,40.976,193.286,RSS Racing,False,False,29,24,caution
+Ryan Ellis,4029,Chv,43,34,21,40.921,193.546,Alpha Prime Racing,False,False,27,21,caution
+Ryan Ellis,4029,Chv,43,10,30,40.919,193.554,Alpha Prime Racing,False,False,27,21,caution
+Josh Williams,4106,Chv,11,34,19,40.823,194.008,Kaulig Racing,False,False,30,12,caution
+Preston Pardus,4317,Chv,50,24,22,40.817,194.039,Pardus Racing Inc,False,False,17,32,pitting out
+Ryan Sieg,3884,Frd,39,10,28,40.799,194.122,RSS Racing,False,False,22,16,caution
+Kyle Weatherman,4187,Chv,91,10,27,40.759,194.311,DGM Racing,False,False,28,14,caution
+Matt DiBenedetto,3916,Frd,38,42,26,40.749,194.360,RSS Racing,False,False,26,23,caution
+Brennan Poole,4144,Chv,44,24,21,40.731,194.447,Alpha Prime Racing,False,False,25,20,pitting out
+Joey Logano,3859,Frd,15,24,11,40.719,194.506,AM Racing,False,True,15,8,caution
+Brandon Jones,4085,Chv,9,24,13,40.693,194.626,JR Motorsports,False,False,32,17,caution
+Matt DiBenedetto,3916,Frd,38,47,25,40.675,194.714,RSS Racing,False,False,26,23,caution
+Jeb Burton,4018,Chv,27,24,14,40.669,194.742,Jordan Anderson Racing,False,False,23,15,caution
+Leland Honeyman Jr.,4449,Chv,42,9,22,40.663,194.774,Young's Motorsports,False,False,21,31,caution
+Anthony Alfredo,4301,Chv,5,24,12,40.629,194.936,Our Motorsports,False,False,18,30,caution
+Preston Pardus,4317,Chv,50,9,21,40.627,194.944,Pardus Racing Inc,False,False,17,32,caution
+Jeb Burton,4018,Chv,27,9,20,40.626,194.947,Jordan Anderson Racing,False,False,23,15,caution
+Justin Allgaier,34,Chv,7,10,25,40.605,195.050,JR Motorsports,False,False,36,9,caution
+Ryan Sieg,3884,Frd,39,24,20,40.593,195.108,RSS Racing,False,False,22,16,pitting out
+Brandon Jones,4085,Chv,9,10,24,40.548,195.323,JR Motorsports,False,False,32,17,caution
+Daniel Suarez,4113,Chv,36,34,17,40.547,195.331,DGM Racing,False,True,31,27,caution
+Anthony Alfredo,4301,Chv,5,36,30,40.466,195.722,Our Motorsports,False,False,18,30,green
+Ryan Ellis,4029,Chv,43,47,24,40.451,195.794,Alpha Prime Racing,False,False,27,21,caution
+Jeb Burton,4018,Chv,27,42,24,40.429,195.900,Jordan Anderson Racing,False,False,23,15,caution
+Anthony Alfredo,4301,Chv,5,9,19,40.429,195.899,Our Motorsports,False,False,18,30,caution
+Ryan Ellis,4029,Chv,43,42,25,40.399,196.044,Alpha Prime Racing,False,False,27,21,caution
+Brennan Poole,4144,Chv,44,47,22,40.374,196.168,Alpha Prime Racing,False,False,25,20,caution
+Justin Allgaier,34,Chv,7,18,10,40.356,196.252,JR Motorsports,False,False,36,9,caution
+John Hunter Nemechek,4092,Tyt,20,9,18,40.314,196.459,Joe Gibbs Racing,False,True,6,25,caution
+Cole Custer,4104,Frd,00,24,19,40.286,196.592,Stewart-Haas Racing,False,False,10,18,pitting out
+Ryan Sieg,3884,Frd,39,34,18,40.285,196.600,RSS Racing,False,False,22,16,caution
+Sammy Smith,4441,Chv,8,42,23,40.283,196.611,JR Motorsports,False,False,14,13,caution
+Josh Bilicki,4213,Chv,92,10,26,40.273,196.656,DGM Racing,False,False,24,36,caution
+Ty Gibbs,4368,Tyt,19,24,10,40.267,196.685,Joe Gibbs Racing,False,True,4,2,caution
+Brennan Poole,4144,Chv,44,34,16,40.204,196.996,Alpha Prime Racing,False,False,25,20,caution
+Justin Allgaier,34,Chv,7,42,21,40.178,197.125,JR Motorsports,False,False,36,9,caution
+Brennan Poole,4144,Chv,44,10,23,40.175,197.136,Alpha Prime Racing,False,False,25,20,caution
+John Hunter Nemechek,4092,Tyt,20,24,9,40.173,197.147,Joe Gibbs Racing,False,True,6,25,caution
+AJ Allmendinger,3774,Chv,16,32,30,40.161,197.206,Kaulig Racing,False,False,11,11,caution
+Joey Logano,3859,Frd,15,9,14,40.156,197.229,AM Racing,False,True,15,8,caution
+Brandon Jones,4085,Chv,9,47,23,40.129,197.363,JR Motorsports,False,False,32,17,caution
+Parker Kligerman,3914,Chv,48,24,8,40.106,197.476,Big Machine Racing,False,False,7,4,caution
+Cole Custer,4104,Frd,00,42,20,40.086,197.573,Stewart-Haas Racing,False,False,10,18,caution
+Jeb Burton,4018,Chv,27,47,21,40.072,197.645,Jordan Anderson Racing,False,False,23,15,caution
+Alex Labbe,4225,Chv,07,9,15,40.062,197.696,SS GreenLight Racing,False,False,16,29,caution
+Parker Retzlaff,4419,Chv,31,24,17,40.049,197.759,Jordan Anderson Racing,False,False,12,34,pitting out
+Leland Honeyman Jr.,4449,Chv,42,10,22,40.046,197.775,Young's Motorsports,False,False,21,31,caution
+Preston Pardus,4317,Chv,50,17,26,40.040,197.802,Pardus Racing Inc,False,False,17,32,pitting out
+Cole Custer,4104,Frd,00,47,20,40.028,197.862,Stewart-Haas Racing,False,False,10,18,caution
+Josh Bilicki,4213,Chv,92,18,28,40.011,197.945,DGM Racing,False,False,24,36,caution
+Austin Green,4479,Chv,32,34,15,39.996,198.021,Jordan Anderson Racing,False,False,19,10,caution
+Leland Honeyman Jr.,4449,Chv,42,42,19,39.969,198.153,Young's Motorsports,False,False,21,31,caution
+Austin Green,4479,Chv,32,9,16,39.953,198.234,Jordan Anderson Racing,False,False,19,10,caution
+Sheldon Creed,4204,Tyt,18,24,5,39.945,198.271,Joe Gibbs Racing,False,False,37,26,caution
+Sammy Smith,4441,Chv,8,47,19,39.944,198.277,JR Motorsports,False,False,14,13,caution
+Sam Mayer,4327,Chv,1,24,6,39.934,198.326,JR Motorsports,False,False,5,19,caution
+Kyle Weatherman,4187,Chv,91,42,16,39.932,198.335,DGM Racing,False,False,28,14,caution
+Alex Labbe,4225,Chv,07,27,36,39.925,198.371,SS GreenLight Racing,False,False,16,29,pitting out
+Preston Pardus,4317,Chv,50,10,21,39.892,198.536,Pardus Racing Inc,False,False,17,32,caution
+Brandon Jones,4085,Chv,9,34,14,39.874,198.628,JR Motorsports,False,False,32,17,caution
+Parker Kligerman,3914,Chv,48,9,17,39.868,198.658,Big Machine Racing,False,False,7,4,caution
+Josh Williams,4106,Chv,11,47,18,39.800,198.996,Kaulig Racing,False,False,30,12,caution
+Matt DiBenedetto,3916,Frd,38,18,31,39.690,199.548,RSS Racing,False,False,26,23,caution
+Jeb Burton,4018,Chv,27,10,20,39.685,199.570,Jordan Anderson Racing,False,False,23,15,caution
+Brennan Poole,4144,Chv,44,42,22,39.681,199.594,Alpha Prime Racing,False,False,25,20,caution
+Riley Herbst,4269,Frd,98,34,13,39.676,199.615,Stewart-Haas Racing,False,False,20,28,caution
+AJ Allmendinger,3774,Chv,16,42,14,39.672,199.637,Kaulig Racing,False,False,11,11,caution
+Josh Williams,4106,Chv,11,42,17,39.657,199.715,Kaulig Racing,False,False,30,12,caution
+Anthony Alfredo,4301,Chv,5,10,19,39.632,199.837,Our Motorsports,False,False,18,30,caution
+Justin Allgaier,34,Chv,7,47,15,39.610,199.950,JR Motorsports,False,False,36,9,caution
+Daniel Suarez,4113,Chv,36,42,15,39.510,200.458,DGM Racing,False,True,31,27,caution
+Anthony Alfredo,4301,Chv,5,34,12,39.507,200.472,Our Motorsports,False,False,18,30,pitting in
+Parker Kligerman,3914,Chv,48,10,15,39.499,200.511,Big Machine Racing,False,False,7,4,caution
+Brandon Jones,4085,Chv,9,18,20,39.454,200.742,JR Motorsports,False,False,32,17,caution
+Jesse Love,4463,Chv,2,24,4,39.450,200.763,Richard Childress Racing,False,False,8,5,caution
+John Hunter Nemechek,4092,Tyt,20,10,17,39.443,200.797,Joe Gibbs Racing,False,True,6,25,caution
+Austin Green,4479,Chv,32,42,13,39.428,200.873,Jordan Anderson Racing,False,False,19,10,caution
+Kyle Weatherman,4187,Chv,91,47,17,39.413,200.949,DGM Racing,False,False,28,14,caution
+Ryan Sieg,3884,Frd,39,18,23,39.390,201.065,RSS Racing,False,False,22,16,caution
+Justin Allgaier,34,Chv,7,24,3,39.386,201.086,JR Motorsports,False,False,36,9,caution
+Kyle Sieg,4388,Frd,28,32,28,39.366,201.190,RSS Racing,False,False,35,22,caution
+Ryan Sieg,3884,Frd,39,42,18,39.353,201.257,RSS Racing,False,False,22,16,caution
+Riley Herbst,4269,Frd,98,42,12,39.328,201.382,Stewart-Haas Racing,False,False,20,28,caution
+Joey Logano,3859,Frd,15,34,11,39.317,201.438,AM Racing,False,True,15,8,caution
+Kyle Weatherman,4187,Chv,91,18,26,39.315,201.451,DGM Racing,False,False,28,14,caution
+John Hunter Nemechek,4092,Tyt,20,47,14,39.305,201.500,Joe Gibbs Racing,False,True,6,25,caution
+Daniel Suarez,4113,Chv,36,47,13,39.288,201.586,DGM Racing,False,True,31,27,caution
+Leland Honeyman Jr.,4449,Chv,42,32,26,39.235,201.863,Young's Motorsports,False,False,21,31,caution
+Preston Pardus,4317,Chv,50,32,25,39.214,201.969,Pardus Racing Inc,False,False,17,32,caution
+Joey Logano,3859,Frd,15,42,10,39.192,202.080,AM Racing,False,True,15,8,caution
+Ryan Ellis,4029,Chv,43,32,23,39.185,202.117,Alpha Prime Racing,False,False,27,21,caution
+Preston Pardus,4317,Chv,50,18,33,39.162,202.238,Pardus Racing Inc,False,False,17,32,caution
+Austin Green,4479,Chv,32,10,18,39.137,202.366,Jordan Anderson Racing,False,False,19,10,caution
+Josh Williams,4106,Chv,11,32,21,39.121,202.447,Kaulig Racing,False,False,30,12,caution
+Austin Green,4479,Chv,32,47,12,39.109,202.512,Jordan Anderson Racing,False,False,19,10,caution
+Ryan Sieg,3884,Frd,39,47,28,39.099,202.565,RSS Racing,False,False,22,16,caution
+Daniel Suarez,4113,Chv,36,18,9,39.084,202.638,DGM Racing,False,True,31,27,caution
+Connor Mosack,4433,Chv,88,34,10,39.082,202.652,JR Motorsports,False,True,3,6,caution
+Alex Labbe,4225,Chv,07,10,16,39.056,202.786,SS GreenLight Racing,False,False,16,29,caution
+Matt DiBenedetto,3916,Frd,38,32,32,39.037,202.884,RSS Racing,False,False,26,23,"pitting in,pitting out"
+AJ Allmendinger,3774,Chv,16,47,11,38.992,203.120,Kaulig Racing,False,False,11,11,caution
+Sheldon Creed,4204,Tyt,18,9,13,38.975,203.207,Joe Gibbs Racing,False,False,37,26,caution
+Kyle Larson,4030,Chv,17,34,9,38.936,203.411,Hendrick Motorsports,False,True,2,3,caution
+Josh Williams,4106,Chv,11,18,7,38.903,203.583,Kaulig Racing,False,False,30,12,caution
+Joey Logano,3859,Frd,15,47,9,38.873,203.742,AM Racing,False,True,15,8,caution
+Jeb Burton,4018,Chv,27,18,18,38.861,203.805,Jordan Anderson Racing,False,False,23,15,caution
+John Hunter Nemechek,4092,Tyt,20,42,11,38.844,203.891,Joe Gibbs Racing,False,True,6,25,caution
+Brennan Poole,4144,Chv,44,18,21,38.820,204.020,Alpha Prime Racing,False,False,25,20,caution
+Joey Logano,3859,Frd,15,10,14,38.809,204.075,AM Racing,False,True,15,8,caution
+Shane Van Gisbergen,4469,Chv,97,34,7,38.781,204.225,Kaulig Racing,False,False,1,1,caution
+Austin Hill,4133,Chv,21,47,10,38.752,204.376,Richard Childress Racing,False,False,13,7,caution
+Parker Retzlaff,4419,Chv,31,18,8,38.716,204.566,Jordan Anderson Racing,False,False,12,34,caution
+Kyle Larson,4030,Chv,17,42,9,38.715,204.572,Hendrick Motorsports,False,True,2,3,caution
+Daniel Suarez,4113,Chv,36,32,19,38.698,204.664,DGM Racing,False,True,31,27,caution
+Riley Herbst,4269,Frd,98,9,12,38.677,204.771,Stewart-Haas Racing,False,False,20,28,caution
+Austin Hill,4133,Chv,21,24,2,38.676,204.780,Richard Childress Racing,False,False,13,7,caution
+Anthony Alfredo,4301,Chv,5,18,19,38.649,204.920,Our Motorsports,False,False,18,30,caution
+Connor Mosack,4433,Chv,88,47,8,38.638,204.982,JR Motorsports,False,True,3,6,caution
+Brennan Poole,4144,Chv,44,32,17,38.606,205.152,Alpha Prime Racing,False,False,25,20,caution
+Parker Kligerman,3914,Chv,48,42,7,38.606,205.152,Big Machine Racing,False,False,7,4,caution
+Sammy Smith,4441,Chv,8,24,1,38.589,205.242,JR Motorsports,False,False,14,13,caution
+Ryan Sieg,3884,Frd,39,32,18,38.579,205.292,RSS Racing,False,False,22,16,caution
+John Hunter Nemechek,4092,Tyt,20,18,16,38.564,205.372,Joe Gibbs Racing,False,True,6,25,caution
+Kyle Larson,4030,Chv,17,47,7,38.541,205.493,Hendrick Motorsports,False,True,2,3,caution
+Austin Green,4479,Chv,32,18,6,38.540,205.501,Jordan Anderson Racing,False,False,19,10,caution
+Sam Mayer,4327,Chv,1,34,5,38.504,205.695,JR Motorsports,False,False,5,19,caution
+Anthony Alfredo,4301,Chv,5,42,30,38.503,205.699,Our Motorsports,False,False,18,30,caution
+John Hunter Nemechek,4092,Tyt,20,34,8,38.502,205.703,Joe Gibbs Racing,False,True,6,25,caution
+Austin Green,4479,Chv,32,24,7,38.478,205.831,Jordan Anderson Racing,False,False,19,10,pitting out
+Cole Custer,4104,Frd,00,32,27,38.442,206.022,Stewart-Haas Racing,False,False,10,18,pitting out
+Ty Gibbs,4368,Tyt,19,34,3,38.431,206.081,Joe Gibbs Racing,False,True,4,2,caution
+Sheldon Creed,4204,Tyt,18,10,13,38.428,206.101,Joe Gibbs Racing,False,False,37,26,caution
+Parker Kligerman,3914,Chv,48,47,6,38.418,206.156,Big Machine Racing,False,False,7,4,caution
+Parker Kligerman,3914,Chv,48,34,6,38.414,206.176,Big Machine Racing,False,False,7,4,caution
+Riley Herbst,4269,Frd,98,10,11,38.400,206.251,Stewart-Haas Racing,False,False,20,28,caution
+Austin Green,4479,Chv,32,32,16,38.379,206.363,Jordan Anderson Racing,False,False,19,10,caution
+Connor Mosack,4433,Chv,88,42,8,38.347,206.535,JR Motorsports,False,True,3,6,caution
+Sheldon Creed,4204,Tyt,18,34,4,38.341,206.566,Joe Gibbs Racing,False,False,37,26,caution
+Joey Logano,3859,Frd,15,18,17,38.338,206.583,AM Racing,False,True,15,8,caution
+Sheldon Creed,4204,Tyt,18,47,5,38.309,206.739,Joe Gibbs Racing,False,False,37,26,caution
+Jesse Love,4463,Chv,2,34,1,38.290,206.844,Richard Childress Racing,False,False,8,5,caution
+Sheldon Creed,4204,Tyt,18,18,15,38.288,206.852,Joe Gibbs Racing,False,False,37,26,caution
+Parker Retzlaff,4419,Chv,31,9,11,38.272,206.938,Jordan Anderson Racing,False,False,12,34,caution
+Brandon Jones,4085,Chv,9,32,15,38.265,206.978,JR Motorsports,False,False,32,17,caution
+Sam Mayer,4327,Chv,1,42,6,38.260,207.006,JR Motorsports,False,False,5,19,caution
+Sammy Smith,4441,Chv,8,18,5,38.240,207.114,JR Motorsports,False,False,14,13,caution
+Sam Mayer,4327,Chv,1,47,4,38.187,207.398,JR Motorsports,False,False,5,19,caution
+Parker Kligerman,3914,Chv,48,18,13,38.167,207.507,Big Machine Racing,False,False,7,4,caution
+Parker Retzlaff,4419,Chv,31,10,12,38.137,207.671,Jordan Anderson Racing,False,False,12,34,caution
+Brandon Jones,4085,Chv,9,41,28,38.132,207.701,JR Motorsports,False,False,32,17,pitting out
+Austin Hill,4133,Chv,21,10,9,38.094,207.908,Richard Childress Racing,False,False,13,7,caution
+Austin Hill,4133,Chv,21,34,2,38.082,207.974,Richard Childress Racing,False,False,13,7,caution
+Riley Herbst,4269,Frd,98,32,14,38.061,208.086,Stewart-Haas Racing,False,False,20,28,caution
+Shane Van Gisbergen,4469,Chv,97,42,5,38.022,208.298,Kaulig Racing,False,False,1,1,caution
+Josh Bilicki,4213,Chv,92,32,24,38.013,208.348,DGM Racing,False,False,24,36,pitting out
+Austin Hill,4133,Chv,21,9,10,38.006,208.387,Richard Childress Racing,False,False,13,7,caution
+Shane Van Gisbergen,4469,Chv,97,47,2,38.003,208.402,Kaulig Racing,False,False,1,1,caution
+Anthony Alfredo,4301,Chv,5,32,13,37.990,208.476,Our Motorsports,False,False,18,30,caution
+AJ Allmendinger,3774,Chv,16,18,4,37.966,208.609,Kaulig Racing,False,False,11,11,caution
+Parker Retzlaff,4419,Chv,31,32,20,37.961,208.634,Jordan Anderson Racing,False,False,12,34,pitting out
+Joey Logano,3859,Frd,15,32,12,37.957,208.656,AM Racing,False,True,15,8,caution
+Sammy Smith,4441,Chv,8,10,10,37.953,208.678,JR Motorsports,False,False,14,13,caution
+Jeb Burton,4018,Chv,27,32,22,37.936,208.774,Jordan Anderson Racing,False,False,23,15,pitting out
+Sammy Smith,4441,Chv,8,9,9,37.909,208.924,JR Motorsports,False,False,14,13,caution
+Sheldon Creed,4204,Tyt,18,42,4,37.894,209.002,Joe Gibbs Racing,False,False,37,26,caution
+Austin Hill,4133,Chv,21,18,11,37.881,209.076,Richard Childress Racing,False,False,13,7,caution
+Connor Mosack,4433,Chv,88,33,10,37.866,209.157,JR Motorsports,False,True,3,6,caution
+AJ Allmendinger,3774,Chv,16,10,8,37.863,209.173,Kaulig Racing,False,False,11,11,caution
+John Hunter Nemechek,4092,Tyt,20,33,7,37.859,209.199,Joe Gibbs Racing,False,True,6,25,caution
+Parker Kligerman,3914,Chv,48,33,5,37.859,209.195,Big Machine Racing,False,False,7,4,caution
+Shane Van Gisbergen,4469,Chv,97,33,8,37.858,209.203,Kaulig Racing,False,False,1,1,caution
+Matt DiBenedetto,3916,Frd,38,41,26,37.838,209.311,RSS Racing,False,False,26,23,caution
+Ty Gibbs,4368,Tyt,19,47,3,37.836,209.322,Joe Gibbs Racing,False,True,4,2,caution
+Sam Mayer,4327,Chv,1,33,6,37.832,209.347,JR Motorsports,False,False,5,19,caution
+Ty Gibbs,4368,Tyt,19,42,3,37.821,209.407,Joe Gibbs Racing,False,True,4,2,caution
+Ty Gibbs,4368,Tyt,19,33,4,37.816,209.434,Joe Gibbs Racing,False,True,4,2,caution
+Jesse Love,4463,Chv,2,47,1,37.803,209.506,Richard Childress Racing,False,False,8,5,caution
+Alex Labbe,4225,Chv,07,36,34,37.798,209.534,SS GreenLight Racing,False,False,16,29,green
+Kyle Sieg,4388,Frd,28,41,27,37.785,209.609,RSS Racing,False,False,35,22,caution
+Kyle Larson,4030,Chv,17,33,9,37.779,209.638,Hendrick Motorsports,False,True,2,3,caution
+Jesse Love,4463,Chv,2,33,2,37.777,209.650,Richard Childress Racing,False,False,8,5,caution
+Connor Mosack,4433,Chv,88,18,3,37.768,209.701,JR Motorsports,False,True,3,6,caution
+Anthony Alfredo,4301,Chv,5,33,12,37.763,209.729,Our Motorsports,False,False,18,30,caution
+Austin Hill,4133,Chv,21,33,1,37.759,209.752,Richard Childress Racing,False,False,13,7,caution
+Sheldon Creed,4204,Tyt,18,33,3,37.758,209.759,Joe Gibbs Racing,False,False,37,26,caution
+Austin Hill,4133,Chv,21,42,2,37.748,209.815,Richard Childress Racing,False,False,13,7,caution
+Joey Logano,3859,Frd,15,33,11,37.742,209.844,AM Racing,False,True,15,8,caution
+Sam Mayer,4327,Chv,1,10,7,37.734,209.888,JR Motorsports,False,False,5,19,caution
+Kyle Larson,4030,Chv,17,18,2,37.733,209.897,Hendrick Motorsports,False,True,2,3,caution
+Riley Herbst,4269,Frd,98,33,13,37.725,209.941,Stewart-Haas Racing,False,False,20,28,caution
+Jesse Love,4463,Chv,2,42,1,37.691,210.129,Richard Childress Racing,False,False,8,5,caution
+Ryan Ellis,4029,Chv,43,33,20,37.684,210.168,Alpha Prime Racing,False,False,27,21,caution
+Cole Custer,4104,Frd,00,10,5,37.684,210.171,Stewart-Haas Racing,False,False,10,18,caution
+Austin Green,4479,Chv,32,33,15,37.598,210.650,Jordan Anderson Racing,False,False,19,10,caution
+Preston Pardus,4317,Chv,50,33,21,37.579,210.754,Pardus Racing Inc,False,False,17,32,caution
+Brandon Jones,4085,Chv,9,33,14,37.569,210.810,JR Motorsports,False,False,32,17,caution
+Jesse Love,4463,Chv,2,10,6,37.566,210.830,Richard Childress Racing,False,False,8,5,caution
+Kyle Weatherman,4187,Chv,91,33,25,37.551,210.914,DGM Racing,False,False,28,14,caution
+Ryan Sieg,3884,Frd,39,33,17,37.549,210.924,RSS Racing,False,False,22,16,caution
+Shane Van Gisbergen,4469,Chv,97,18,1,37.535,211.004,Kaulig Racing,False,False,1,1,caution
+Daniel Suarez,4113,Chv,36,33,18,37.529,211.038,DGM Racing,False,True,31,27,caution
+Leland Honeyman Jr.,4449,Chv,42,33,22,37.528,211.044,Young's Motorsports,False,False,21,31,caution
+Brennan Poole,4144,Chv,44,33,16,37.513,211.129,Alpha Prime Racing,False,False,25,20,caution
+Matt DiBenedetto,3916,Frd,38,17,25,37.502,211.186,RSS Racing,False,False,26,23,pitting out
+Kyle Sieg,4388,Frd,28,33,23,37.479,211.319,RSS Racing,False,False,35,22,caution
+Josh Williams,4106,Chv,11,33,19,37.427,211.612,Kaulig Racing,False,False,30,12,caution
+AJ Allmendinger,3774,Chv,16,33,24,37.422,211.643,Kaulig Racing,False,False,11,11,caution
+Connor Mosack,4433,Chv,88,10,4,37.412,211.695,JR Motorsports,False,True,3,6,caution
+Ty Gibbs,4368,Tyt,19,10,3,37.344,212.081,Joe Gibbs Racing,False,True,4,2,caution
+AJ Allmendinger,3774,Chv,16,9,8,37.339,212.112,Kaulig Racing,False,False,11,11,caution
+Brennan Poole,4144,Chv,44,41,18,37.274,212.481,Alpha Prime Racing,False,False,25,20,caution
+Kyle Larson,4030,Chv,17,10,2,37.257,212.576,Hendrick Motorsports,False,True,2,3,caution
+Sammy Smith,4441,Chv,8,41,23,37.235,212.703,JR Motorsports,False,False,14,13,caution
+Sam Mayer,4327,Chv,1,9,7,37.231,212.724,JR Motorsports,False,False,5,19,caution
+Ryan Ellis,4029,Chv,43,41,25,37.225,212.762,Alpha Prime Racing,False,False,27,21,caution
+Blaine Perkins,4376,Frd,29,38,31,37.210,212.846,RSS Racing,False,False,29,24,caution
+Justin Allgaier,34,Chv,7,41,22,37.206,212.867,JR Motorsports,False,False,36,9,caution
+Cole Custer,4104,Frd,00,41,21,37.194,212.939,Stewart-Haas Racing,False,False,10,18,caution
+Jeb Burton,4018,Chv,27,41,24,37.177,213.036,Jordan Anderson Racing,False,False,23,15,caution
+Ty Gibbs,4368,Tyt,19,18,24,37.175,213.044,Joe Gibbs Racing,False,True,4,2,caution
+Shane Van Gisbergen,4469,Chv,97,10,1,37.146,213.213,Kaulig Racing,False,False,1,1,caution
+Alex Labbe,4225,Chv,07,34,36,37.084,213.567,SS GreenLight Racing,False,False,16,29,caution
+Justin Allgaier,34,Chv,7,33,26,37.032,213.867,JR Motorsports,False,False,36,9,caution
+Josh Williams,4106,Chv,11,41,17,37.018,213.948,Kaulig Racing,False,False,30,12,caution
+Leland Honeyman Jr.,4449,Chv,42,41,20,37.017,213.956,Young's Motorsports,False,False,21,31,caution
+Kyle Weatherman,4187,Chv,91,41,19,37.004,214.033,DGM Racing,False,False,28,14,caution
+AJ Allmendinger,3774,Chv,16,41,16,36.980,214.172,Kaulig Racing,False,False,11,11,caution
+Andre Castro,4466,Chv,14,9,34,36.979,214.175,SS GreenLight Racing,False,False,33,35,pitting out
+Shane Van Gisbergen,4469,Chv,97,41,5,36.965,214.255,Kaulig Racing,False,False,1,1,caution
+Daniel Suarez,4113,Chv,36,41,15,36.957,214.302,DGM Racing,False,True,31,27,caution
+Alex Labbe,4225,Chv,07,28,36,36.950,214.346,SS GreenLight Racing,False,False,16,29,green
+Ryan Sieg,3884,Frd,39,41,14,36.943,214.385,RSS Racing,False,False,22,16,caution
+Sam Mayer,4327,Chv,1,41,6,36.921,214.514,JR Motorsports,False,False,5,19,caution
+Jesse Love,4463,Chv,2,41,1,36.908,214.589,Richard Childress Racing,False,False,8,5,caution
+Austin Green,4479,Chv,32,41,13,36.901,214.628,Jordan Anderson Racing,False,False,19,10,caution
+Kyle Larson,4030,Chv,17,32,10,36.893,214.674,Hendrick Motorsports,False,True,2,3,caution
+Anthony Alfredo,4301,Chv,5,37,30,36.890,214.691,Our Motorsports,False,False,18,30,pitting in
+Austin Hill,4133,Chv,21,41,2,36.889,214.696,Richard Childress Racing,False,False,13,7,caution
+Ty Gibbs,4368,Tyt,19,41,3,36.886,214.714,Joe Gibbs Racing,False,True,4,2,caution
+Connor Mosack,4433,Chv,88,41,7,36.863,214.847,JR Motorsports,False,True,3,6,caution
+Sheldon Creed,4204,Tyt,18,41,4,36.857,214.886,Joe Gibbs Racing,False,False,37,26,caution
+Cole Custer,4104,Frd,00,9,6,36.849,214.930,Stewart-Haas Racing,False,False,10,18,caution
+Matt DiBenedetto,3916,Frd,38,33,32,36.801,215.211,RSS Racing,False,False,26,23,pitting out
+Kyle Sieg,4388,Frd,28,39,28,36.795,215.244,RSS Racing,False,False,35,22,caution
+Connor Mosack,4433,Chv,88,32,11,36.770,215.391,JR Motorsports,False,True,3,6,caution
+Riley Herbst,4269,Frd,98,41,12,36.716,215.708,Stewart-Haas Racing,False,False,20,28,caution
+Joey Logano,3859,Frd,15,41,11,36.677,215.938,AM Racing,False,True,15,8,caution
+Shane Van Gisbergen,4469,Chv,97,9,1,36.669,215.984,Kaulig Racing,False,False,1,1,caution
+Shane Van Gisbergen,4469,Chv,97,32,9,36.664,216.017,Kaulig Racing,False,False,1,1,caution
+Connor Mosack,4433,Chv,88,9,4,36.625,216.247,JR Motorsports,False,True,3,6,caution
+Jesse Love,4463,Chv,2,9,5,36.622,216.262,Richard Childress Racing,False,False,8,5,caution
+Matt DiBenedetto,3916,Frd,38,39,27,36.608,216.348,RSS Racing,False,False,26,23,caution
+Ty Gibbs,4368,Tyt,19,9,3,36.607,216.352,Joe Gibbs Racing,False,True,4,2,caution
+Ryan Ellis,4029,Chv,43,24,31,36.602,216.379,Alpha Prime Racing,False,False,27,21,pitting out
+Kyle Larson,4030,Chv,17,41,9,36.600,216.395,Hendrick Motorsports,False,True,2,3,caution
+Parker Kligerman,3914,Chv,48,41,8,36.587,216.472,Big Machine Racing,False,False,7,4,caution
+John Hunter Nemechek,4092,Tyt,20,32,8,36.557,216.648,Joe Gibbs Racing,False,True,6,25,caution
+Kyle Larson,4030,Chv,17,9,2,36.553,216.672,Hendrick Motorsports,False,True,2,3,caution
+John Hunter Nemechek,4092,Tyt,20,41,10,36.551,216.684,Joe Gibbs Racing,False,True,6,25,caution
+Sam Mayer,4327,Chv,1,32,7,36.526,216.832,JR Motorsports,False,False,5,19,caution
+Kyle Sieg,4388,Frd,28,24,32,36.480,217.104,RSS Racing,False,False,35,22,pitting out
+Sheldon Creed,4204,Tyt,18,32,4,36.457,217.243,Joe Gibbs Racing,False,False,37,26,caution
+Ty Gibbs,4368,Tyt,19,32,5,36.427,217.424,Joe Gibbs Racing,False,True,4,2,caution
+Riley Herbst,4269,Frd,98,24,30,36.426,217.425,Stewart-Haas Racing,False,False,20,28,pitting out
+Parker Kligerman,3914,Chv,48,32,6,36.404,217.559,Big Machine Racing,False,False,7,4,caution
+Jesse Love,4463,Chv,2,32,2,36.401,217.579,Richard Childress Racing,False,False,8,5,caution
+Jeb Burton,4018,Chv,27,39,25,36.334,217.977,Jordan Anderson Racing,False,False,23,15,caution
+Blaine Perkins,4376,Frd,29,34,35,36.277,218.323,RSS Racing,False,False,29,24,pitting out
+Sammy Smith,4441,Chv,8,32,2,36.256,218.445,JR Motorsports,False,False,14,13,pitting out
+Austin Hill,4133,Chv,21,32,1,36.253,218.466,Richard Childress Racing,False,False,13,7,caution
+Ryan Ellis,4029,Chv,43,39,26,36.190,218.844,Alpha Prime Racing,False,False,27,21,caution
+Cole Custer,4104,Frd,00,39,24,36.007,219.960,Stewart-Haas Racing,False,False,10,18,caution
+Cole Custer,4104,Frd,00,33,33,35.985,220.091,Stewart-Haas Racing,False,False,10,18,caution
+Josh Williams,4106,Chv,11,9,32,35.952,220.293,Kaulig Racing,False,False,30,12,pitting out
+Daniel Suarez,4113,Chv,36,17,17,35.936,220.394,DGM Racing,False,True,31,27,caution
+Sammy Smith,4441,Chv,8,39,23,35.927,220.449,JR Motorsports,False,False,14,13,caution
+Daniel Suarez,4113,Chv,36,9,33,35.880,220.733,DGM Racing,False,True,31,27,pitting out
+Cole Custer,4104,Frd,00,18,32,35.865,220.831,Stewart-Haas Racing,False,False,10,18,caution
+Josh Williams,4106,Chv,11,17,15,35.853,220.902,Kaulig Racing,False,False,30,12,caution
+Josh Bilicki,4213,Chv,92,33,31,35.807,221.183,DGM Racing,False,False,24,36,caution
+Kyle Weatherman,4187,Chv,91,39,22,35.788,221.306,DGM Racing,False,False,28,14,caution
+Jeb Burton,4018,Chv,27,33,28,35.777,221.372,Jordan Anderson Racing,False,False,23,15,caution
+Justin Allgaier,34,Chv,7,39,21,35.669,222.042,JR Motorsports,False,False,36,9,caution
+AJ Allmendinger,3774,Chv,16,39,19,35.621,222.343,Kaulig Racing,False,False,11,11,caution
+Josh Bilicki,4213,Chv,92,17,24,35.578,222.607,DGM Racing,False,False,24,36,pitting out
+Parker Retzlaff,4419,Chv,31,33,29,35.555,222.753,Jordan Anderson Racing,False,False,12,34,caution
+Sage Karam,4409,Tyt,26,18,34,35.535,222.879,Sam Hunt Racing,False,False,38,33,caution
+Josh Williams,4106,Chv,11,39,20,35.474,223.265,Kaulig Racing,False,False,30,12,caution
+Leland Honeyman Jr.,4449,Chv,42,39,16,35.353,224.029,Young's Motorsports,False,False,21,31,caution
+Kyle Weatherman,4187,Chv,91,17,22,35.339,224.113,DGM Racing,False,False,28,14,pitting out
+Ryan Sieg,3884,Frd,39,17,21,35.300,224.365,RSS Racing,False,False,22,16,pitting out
+Sage Karam,4409,Tyt,26,17,29,35.298,224.375,Sam Hunt Racing,False,False,38,33,pitting out
+Brennan Poole,4144,Chv,44,39,18,35.204,224.975,Alpha Prime Racing,False,False,25,20,caution
+Daniel Suarez,4113,Chv,36,39,15,35.121,225.506,DGM Racing,False,True,31,27,caution
+Brandon Jones,4085,Chv,9,17,20,35.063,225.879,JR Motorsports,False,False,32,17,pitting out
+Brennan Poole,4144,Chv,44,17,19,34.996,226.311,Alpha Prime Racing,False,False,25,20,pitting out
+Kyle Sieg,4388,Frd,28,35,32,34.939,226.680,RSS Racing,False,False,35,22,pitting out
+Austin Green,4479,Chv,32,17,10,34.889,227.003,Jordan Anderson Racing,False,False,19,10,caution
+Ryan Sieg,3884,Frd,39,39,17,34.850,227.257,RSS Racing,False,False,22,16,caution
+Daniel Suarez,4113,Chv,36,24,29,34.844,227.301,DGM Racing,False,True,31,27,pitting out
+Brandon Jones,4085,Chv,9,39,14,34.822,227.441,JR Motorsports,False,False,32,17,caution
+Austin Green,4479,Chv,32,39,13,34.805,227.553,Jordan Anderson Racing,False,False,19,10,caution
+Jeb Burton,4018,Chv,27,17,18,34.798,227.597,Jordan Anderson Racing,False,False,23,15,pitting out
+Parker Retzlaff,4419,Chv,31,17,12,34.780,227.720,Jordan Anderson Racing,False,False,12,34,caution
+Riley Herbst,4269,Frd,98,39,12,34.759,227.854,Stewart-Haas Racing,False,False,20,28,caution
+Joey Logano,3859,Frd,15,39,11,34.664,228.477,AM Racing,False,True,15,8,caution
+John Hunter Nemechek,4092,Tyt,20,39,10,34.543,229.278,Joe Gibbs Racing,False,True,6,25,caution
+Sammy Smith,4441,Chv,8,17,8,34.522,229.418,JR Motorsports,False,False,14,13,caution
+Anthony Alfredo,4301,Chv,5,17,16,34.521,229.427,Our Motorsports,False,False,18,30,pitting out
+Kyle Larson,4030,Chv,17,39,9,34.401,230.229,Hendrick Motorsports,False,True,2,3,caution
+Josh Williams,4106,Chv,11,24,28,34.359,230.505,Kaulig Racing,False,False,30,12,pitting out
+Joey Logano,3859,Frd,15,17,13,34.357,230.521,AM Racing,False,True,15,8,pitting out
+John Hunter Nemechek,4092,Tyt,20,17,14,34.327,230.722,Joe Gibbs Racing,False,True,6,25,pitting out
+Connor Mosack,4433,Chv,88,39,8,34.297,230.921,JR Motorsports,False,True,3,6,caution
+Sheldon Creed,4204,Tyt,18,17,11,34.257,231.192,Joe Gibbs Racing,False,False,37,26,pitting out
+Austin Hill,4133,Chv,21,17,7,34.249,231.245,Richard Childress Racing,False,False,13,7,pitting out
+AJ Allmendinger,3774,Chv,16,17,5,34.206,231.536,Kaulig Racing,False,False,11,11,caution
+Parker Kligerman,3914,Chv,48,17,9,34.204,231.549,Big Machine Racing,False,False,7,4,pitting out
+Parker Kligerman,3914,Chv,48,39,7,34.204,231.549,Big Machine Racing,False,False,7,4,caution
+Andre Castro,4466,Chv,14,32,33,34.188,231.663,SS GreenLight Racing,False,False,33,35,pitting out
+Connor Mosack,4433,Chv,88,24,24,34.182,231.701,JR Motorsports,False,True,3,6,pitting out
+Shane Van Gisbergen,4469,Chv,97,39,5,34.155,231.885,Kaulig Racing,False,False,1,1,caution
+Kyle Larson,4030,Chv,17,24,23,34.146,231.948,Hendrick Motorsports,False,True,2,3,pitting out
+Cole Custer,4104,Frd,00,17,4,34.144,231.961,Stewart-Haas Racing,False,False,10,18,pitting out
+Shane Van Gisbergen,4469,Chv,97,24,25,34.043,232.647,Kaulig Racing,False,False,1,1,pitting out
+Connor Mosack,4433,Chv,88,17,3,34.017,232.823,JR Motorsports,False,True,3,6,caution
+Shane Van Gisbergen,4469,Chv,97,17,1,33.986,233.037,Kaulig Racing,False,False,1,1,caution
+Sam Mayer,4327,Chv,1,39,6,33.970,233.146,JR Motorsports,False,False,5,19,caution
+Kyle Larson,4030,Chv,17,17,2,33.941,233.348,Hendrick Motorsports,False,True,2,3,caution
+Sheldon Creed,4204,Tyt,18,39,4,33.867,233.856,Joe Gibbs Racing,False,False,37,26,caution
+Austin Hill,4133,Chv,21,39,3,33.816,234.208,Richard Childress Racing,False,False,13,7,caution
+Ty Gibbs,4368,Tyt,19,39,2,33.765,234.564,Joe Gibbs Racing,False,True,4,2,caution
+Sammy Smith,4441,Chv,8,33,27,33.747,234.687,JR Motorsports,False,False,14,13,caution
+Ty Gibbs,4368,Tyt,19,17,6,33.694,235.059,Joe Gibbs Racing,False,True,4,2,pitting out
+Sage Karam,4409,Tyt,26,36,32,33.679,235.163,Sam Hunt Racing,False,False,38,33,"pitting out,pitting in"
+Jesse Love,4463,Chv,2,39,1,33.664,235.269,Richard Childress Racing,False,False,8,5,caution
+Justin Allgaier,34,Chv,7,32,29,33.352,237.468,JR Motorsports,False,False,36,9,pitting out
+Jeremy Clements,595,Chv,51,9,35,32.526,243.498,Jeremy Clements Racing,False,False,34,37,pitting out
+Ryan Ellis,4029,Chv,43,17,32,31.606,250.582,Alpha Prime Racing,False,False,27,21,pitting out
+Alex Labbe,4225,Chv,07,32,36,31.552,251.013,SS GreenLight Racing,False,False,16,29,caution
+Alex Labbe,4225,Chv,07,17,30,31.541,251.101,SS GreenLight Racing,False,False,16,29,pitting out
+Matt DiBenedetto,3916,Frd,38,37,28,31.535,251.152,RSS Racing,False,False,26,23,caution
+Sam Mayer,4327,Chv,1,17,28,31.528,251.209,JR Motorsports,False,False,5,19,pitting out
+Jesse Love,4463,Chv,2,17,27,31.448,251.845,Richard Childress Racing,False,False,8,5,pitting out
+Leland Honeyman Jr.,4449,Chv,42,17,31,31.169,254.099,Young's Motorsports,False,False,21,31,pitting out
+Ryan Ellis,4029,Chv,43,37,26,31.153,254.230,Alpha Prime Racing,False,False,27,21,caution
+Jeb Burton,4018,Chv,27,37,27,31.139,254.345,Jordan Anderson Racing,False,False,23,15,caution
+Cole Custer,4104,Frd,00,37,25,31.029,255.244,Stewart-Haas Racing,False,False,10,18,caution
+Sammy Smith,4441,Chv,8,37,24,30.980,255.648,JR Motorsports,False,False,14,13,caution
+Kyle Weatherman,4187,Chv,91,37,23,30.923,256.124,DGM Racing,False,False,28,14,caution
+Leland Honeyman Jr.,4449,Chv,42,24,33,30.899,256.323,Young's Motorsports,False,False,21,31,pitting out
+Jeremy Clements,595,Chv,51,11,36,30.893,256.365,Jeremy Clements Racing,False,False,34,37,pitting out
+Preston Pardus,4317,Chv,50,37,22,30.840,256.812,Pardus Racing Inc,False,False,17,32,pitting in
+Justin Allgaier,34,Chv,7,37,21,30.828,256.908,JR Motorsports,False,False,36,9,caution
+AJ Allmendinger,3774,Chv,16,37,20,30.818,256.991,Kaulig Racing,False,False,11,11,caution
+Josh Williams,4106,Chv,11,37,19,30.808,257.074,Kaulig Racing,False,False,30,12,caution
+Austin Green,4479,Chv,32,37,13,30.728,257.749,Jordan Anderson Racing,False,False,19,10,caution
+Leland Honeyman Jr.,4449,Chv,42,37,18,30.657,258.344,Young's Motorsports,False,False,21,31,caution
+Brandon Jones,4085,Chv,9,37,14,30.644,258.448,JR Motorsports,False,False,32,17,caution
+Daniel Suarez,4113,Chv,36,37,16,30.644,258.452,DGM Racing,False,True,31,27,caution
+Kyle Sieg,4388,Frd,28,38,29,30.640,258.483,RSS Racing,False,False,35,22,caution
+Brennan Poole,4144,Chv,44,37,17,30.619,258.665,Alpha Prime Racing,False,False,25,20,caution
+Riley Herbst,4269,Frd,98,37,12,30.612,258.721,Stewart-Haas Racing,False,False,20,28,caution
+Joey Logano,3859,Frd,15,37,11,30.594,258.875,AM Racing,False,True,15,8,caution
+Ryan Sieg,3884,Frd,39,37,15,30.578,259.008,RSS Racing,False,False,22,16,caution
+John Hunter Nemechek,4092,Tyt,20,37,10,30.337,261.066,Joe Gibbs Racing,False,True,6,25,caution
+Anthony Alfredo,4301,Chv,5,38,30,30.314,261.269,Our Motorsports,False,False,18,30,pitting out
+Matt DiBenedetto,3916,Frd,38,38,28,30.285,261.518,RSS Racing,False,False,26,23,caution
+Kyle Larson,4030,Chv,17,37,9,30.278,261.579,Hendrick Motorsports,False,True,2,3,caution
+Ryan Sieg,3884,Frd,39,38,15,30.255,261.773,RSS Racing,False,False,22,16,caution
+Sheldon Creed,4204,Tyt,18,38,4,30.248,261.839,Joe Gibbs Racing,False,False,37,26,caution
+Parker Kligerman,3914,Chv,48,37,7,30.240,261.904,Big Machine Racing,False,False,7,4,caution
+Connor Mosack,4433,Chv,88,37,8,30.214,262.134,JR Motorsports,False,True,3,6,caution
+Kyle Weatherman,4187,Chv,91,38,22,30.208,262.186,DGM Racing,False,False,28,14,caution
+Brandon Jones,4085,Chv,9,38,14,30.192,262.322,JR Motorsports,False,False,32,17,caution
+Austin Hill,4133,Chv,21,38,3,30.191,262.327,Richard Childress Racing,False,False,13,7,caution
+Shane Van Gisbergen,4469,Chv,97,37,6,30.181,262.417,Kaulig Racing,False,False,1,1,caution
+Jesse Love,4463,Chv,2,37,1,30.181,262.417,Richard Childress Racing,False,False,8,5,caution
+Sammy Smith,4441,Chv,8,38,23,30.172,262.498,JR Motorsports,False,False,14,13,caution
+Leland Honeyman Jr.,4449,Chv,42,38,18,30.168,262.527,Young's Motorsports,False,False,21,31,caution
+Cole Custer,4104,Frd,00,38,25,30.163,262.569,Stewart-Haas Racing,False,False,10,18,caution
+Ty Gibbs,4368,Tyt,19,37,2,30.162,262.582,Joe Gibbs Racing,False,True,4,2,caution
+Brennan Poole,4144,Chv,44,38,17,30.159,262.610,Alpha Prime Racing,False,False,25,20,caution
+Sam Mayer,4327,Chv,1,38,5,30.156,262.630,JR Motorsports,False,False,5,19,caution
+Ty Gibbs,4368,Tyt,19,38,2,30.152,262.667,Joe Gibbs Racing,False,True,4,2,caution
+Jeb Burton,4018,Chv,27,38,27,30.148,262.705,Jordan Anderson Racing,False,False,23,15,caution
+Alex Labbe,4225,Chv,07,33,36,30.147,262.713,SS GreenLight Racing,False,False,16,29,caution
+Sam Mayer,4327,Chv,1,37,5,30.146,262.718,JR Motorsports,False,False,5,19,caution
+Austin Hill,4133,Chv,21,37,3,30.144,262.739,Richard Childress Racing,False,False,13,7,caution
+Jesse Love,4463,Chv,2,38,1,30.135,262.814,Richard Childress Racing,False,False,8,5,caution
+Daniel Suarez,4113,Chv,36,38,16,30.121,262.941,DGM Racing,False,True,31,27,caution
+Sheldon Creed,4204,Tyt,18,37,4,30.101,263.114,Joe Gibbs Racing,False,False,37,26,caution
+AJ Allmendinger,3774,Chv,16,38,20,30.098,263.143,Kaulig Racing,False,False,11,11,caution
+Shane Van Gisbergen,4469,Chv,97,38,6,30.098,263.137,Kaulig Racing,False,False,1,1,caution
+Kyle Larson,4030,Chv,17,38,9,30.077,263.325,Hendrick Motorsports,False,True,2,3,caution
+Justin Allgaier,34,Chv,7,38,21,30.076,263.335,JR Motorsports,False,False,36,9,caution
+Connor Mosack,4433,Chv,88,38,8,30.074,263.351,JR Motorsports,False,True,3,6,caution
+Ryan Ellis,4029,Chv,43,38,26,30.062,263.452,Alpha Prime Racing,False,False,27,21,caution
+Josh Williams,4106,Chv,11,38,19,30.051,263.550,Kaulig Racing,False,False,30,12,caution
+Parker Kligerman,3914,Chv,48,38,7,30.036,263.682,Big Machine Racing,False,False,7,4,caution
+Austin Green,4479,Chv,32,38,13,30.017,263.851,Jordan Anderson Racing,False,False,19,10,caution
+John Hunter Nemechek,4092,Tyt,20,38,10,30.004,263.968,Joe Gibbs Racing,False,True,6,25,caution
+Riley Herbst,4269,Frd,98,38,12,29.991,264.081,Stewart-Haas Racing,False,False,20,28,caution
+Joey Logano,3859,Frd,15,38,11,29.973,264.242,AM Racing,False,True,15,8,caution
+Preston Pardus,4317,Chv,50,38,24,29.944,264.497,Pardus Racing Inc,False,False,17,32,"pitting in,pitting out"
+Sage Karam,4409,Tyt,26,32,34,29.498,268.492,Sam Hunt Racing,False,False,38,33,pitting out
+Jeb Burton,4018,Chv,27,46,21,28.750,275.475,Jordan Anderson Racing,False,False,23,15,caution
+Ryan Ellis,4029,Chv,43,46,24,28.668,276.267,Alpha Prime Racing,False,False,27,21,caution
+Matt DiBenedetto,3916,Frd,38,46,25,28.667,276.278,RSS Racing,False,False,26,23,caution
+Cole Custer,4104,Frd,00,46,20,28.646,276.476,Stewart-Haas Racing,False,False,10,18,caution
+Brennan Poole,4144,Chv,44,46,23,28.623,276.696,Alpha Prime Racing,False,False,25,20,caution
+Brandon Jones,4085,Chv,9,46,22,28.619,276.741,JR Motorsports,False,False,32,17,caution
+Alex Labbe,4225,Chv,07,41,31,28.597,276.952,SS GreenLight Racing,False,False,16,29,caution
+Blaine Perkins,4376,Frd,29,46,26,28.597,276.948,RSS Racing,False,False,29,24,caution
+Ryan Sieg,3884,Frd,39,46,17,28.581,277.105,RSS Racing,False,False,22,16,pitting out
+Daniel Suarez,4113,Chv,36,46,13,28.575,277.163,DGM Racing,False,True,31,27,caution
+Austin Green,4479,Chv,32,46,12,28.568,277.237,Jordan Anderson Racing,False,False,19,10,caution
+John Hunter Nemechek,4092,Tyt,20,46,14,28.557,277.344,Joe Gibbs Racing,False,True,6,25,caution
+AJ Allmendinger,3774,Chv,16,46,11,28.555,277.355,Kaulig Racing,False,False,11,11,caution
+Kyle Weatherman,4187,Chv,91,46,15,28.550,277.411,DGM Racing,False,False,28,14,caution
+Joey Logano,3859,Frd,15,46,10,28.532,277.583,AM Racing,False,True,15,8,caution
+Justin Allgaier,34,Chv,7,46,16,28.531,277.594,JR Motorsports,False,False,36,9,caution
+Josh Williams,4106,Chv,11,46,18,28.526,277.638,Kaulig Racing,False,False,30,12,caution
+Sammy Smith,4441,Chv,8,46,19,28.519,277.711,JR Motorsports,False,False,14,13,caution
+Shane Van Gisbergen,4469,Chv,97,46,3,28.503,277.863,Kaulig Racing,False,False,1,1,caution
+Ty Gibbs,4368,Tyt,19,46,2,28.486,278.034,Joe Gibbs Racing,False,True,4,2,caution
+Jesse Love,4463,Chv,2,46,1,28.441,278.468,Richard Childress Racing,False,False,8,5,caution
+Connor Mosack,4433,Chv,88,46,8,28.426,278.618,JR Motorsports,False,True,3,6,caution
+Sheldon Creed,4204,Tyt,18,46,5,28.402,278.854,Joe Gibbs Racing,False,False,37,26,caution
+Sam Mayer,4327,Chv,1,46,4,28.397,278.905,JR Motorsports,False,False,5,19,caution
+Kyle Larson,4030,Chv,17,46,7,28.394,278.929,Hendrick Motorsports,False,True,2,3,caution
+Parker Kligerman,3914,Chv,48,46,6,28.390,278.971,Big Machine Racing,False,False,7,4,caution
+Sage Karam,4409,Tyt,26,37,31,28.379,279.079,Sam Hunt Racing,False,False,38,33,"pitting in,pitting out,pitting in"
+Austin Hill,4133,Chv,21,46,9,28.375,279.119,Richard Childress Racing,False,False,13,7,caution
+Anthony Alfredo,4301,Chv,5,45,30,27.983,283.032,Our Motorsports,False,False,18,30,green
+AJ Allmendinger,3774,Chv,16,23,34,27.357,289.509,Kaulig Racing,False,False,11,11,"pitting out,pitting in"
+Kyle Sieg,4388,Frd,28,17,33,27.139,291.833,RSS Racing,False,False,35,22,pitting out
+Kyle Sieg,4388,Frd,28,46,27,26.064,303.863,RSS Racing,False,False,35,22,pitting out
+Andre Castro,4466,Chv,14,17,34,25.895,305.849,SS GreenLight Racing,False,False,33,35,pitting out
+Blaine Perkins,4376,Frd,29,14,37,25.861,306.249,RSS Racing,False,False,29,24,pitting out
+Riley Herbst,4269,Frd,98,16,35,24.955,317.376,Stewart-Haas Racing,False,False,20,28,pitting out
+Riley Herbst,4269,Frd,98,46,28,24.445,323.991,Stewart-Haas Racing,False,False,20,28,"pitting out,pitting in"
+Blaine Perkins,4376,Frd,29,36,33,23.928,330.994,RSS Racing,False,False,29,24,pitting out
+Anthony Alfredo,4301,Chv,5,39,30,20.498,386.383,Our Motorsports,False,False,18,30,pitting in
+Anthony Alfredo,4301,Chv,5,41,30,13.741,576.364,Our Motorsports,False,False,18,30,caution
+Alex Labbe,4225,Chv,07,18,36,10.901,726.546,SS GreenLight Racing,False,False,16,29,caution
