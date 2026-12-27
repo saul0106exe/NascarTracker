@@ -37,7 +37,7 @@ This project is my reworked and expanded version of [NDRS25](https://github.com/
     - Going to be used for asset collecting
 
 ## Looking towards the future (Next Steps)
-- Make more even JSON files to cover the other two seriesin the 2020 season and to cover till present day
+- Make more even JSON files to cover the other two series in the 2020 season and to cover till present day
 - Collect assests
     - Driver Images
     - Driver Numbers
