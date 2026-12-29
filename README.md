@@ -2,7 +2,7 @@
 
 # 🏁NascarTracker🏁
 
-A work in-progress data driven tracker and analytics application for NASCAR's top three national series (Cup Series, O'Reilly Auto Parts Series, and FedEx Freight Truck Series). This project will use 2020 to present day data from [Lap Raptor Data](https://www.lapraptor.com/dashboard/) to generate driver ratings, detailed analytics, AI-powered prediction tool and a special feature that I will be reveal at a later date and more.
+A work in-progress data driven tracker and analytics application for NASCAR's top three national series (Cup Series, O'Reilly Auto Parts Series, and FedEx Freight Truck Series). This project will use 2020 to present day data from [Lap Raptor Data](https://www.lapraptor.com/dashboard/) to generate driver ratings, detailed analytics, AI-powered prediction tool and a special feature that I will be revealing at a later date and more.
 
 This project is my reworked and expanded version of [NDRS25](https://github.com/saul0106exe/NascarDriverRatingSystem2025)
 
