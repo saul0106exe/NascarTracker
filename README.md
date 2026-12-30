@@ -32,16 +32,16 @@ This project is my reworked and expanded version of [NDRS25](https://github.com/
 
 ## Current Progress
 - Downloaded CSV race data files from 2020 season through 2026 seasons
-- Added an event info JSON files for 2020 Cup Series
+- Added an event info JSON files for 2020 and 2021 seasons
 - Built a small utility tool to scrape and extract unique driver names from all CSV files
     - Going to be used for asset collecting
 
 ## Looking towards the future (Next Steps)
-- Make more even JSON files to cover the other two series in the 2020 season and to cover till present day
+- Make more even JSON files to cover 2022 seasons to cover till present day
 - Collect assests
     - Driver Images
     - Driver Numbers
-    - Track Map
+    - Track Map<br>
     & more
 - Begin developing fetures
 - Begin developing main hub/dashboard
