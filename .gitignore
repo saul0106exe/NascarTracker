@@ -1,2 +1,4 @@
 .vscode/
 /driver_temp.json
+*.log
+.env
